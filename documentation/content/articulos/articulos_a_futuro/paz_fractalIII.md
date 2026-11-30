@@ -38,7 +38,7 @@ En las *napkins* anteriores veíamos cómo [construir un fractal clásico](https
   <img src="{static}/images/paz-fractalIII/fig2b.jpeg" 
   alt="Blue Poles">
   <figcaption>
-    Figura 3. Jackson Pollock. <em>Blue Poles: Number 11, 1952</em>, 1952. <a href="https://bluepoles.nga.gov.au/artwork/blue-poles/">National Gallery of Australia</a>. ©Pollock-Krasner Foundation/ARS. Adquirida en 1973 por 1.3 millones de dólares australianos de la época ($\sim$ 2M de dólares estadounidenses), en 2022 su valor estimado superaba los 500 millones de AUD, según el National Museum of Australia.
+    Figura 3. Jackson Pollock. <em>Blue Poles: Number 11, 1952</em>, 1952. <a href="https://bluepoles.nga.gov.au/artwork/blue-poles/">National Gallery of Australia</a>. ©Pollock-Krasner Foundation/ARS. Adquirida en 1973 por 1.3 millones de dólares australianos de la época (\(\sim\) 2M de dólares estadounidenses), en 2022 su valor estimado superaba los 500 millones de AUD, según el National Museum of Australia.
   </figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ En 1999, el físico Richard Taylor, junto con Adam Micolich y David Jonas, publi
 <figure class="nn-article-figure">
   <img src="{static}/images/paz-fractalIII/fig3.jpeg" alt="Dimension fractal">
   <figcaption>
-    Figura 4. Representación gráfica de $-\log N(L)$ frente a $\log L$ para las trayectorias del aluminio de la obra <em>Blue Poles: Number 11 (1952)</em> de Jackson Pollock (Fig. 3). $N(L)$ representa el número de cajas con pintura y $L$ su tamaño en el método de <em>box-counting</em>, ambos logaritmos están en base 10. En la imagen se observa la presencia de dos pendientes distintas para el aluminio, dando lugar a una $D_D\sim 1.63$ (rojo) para pequeñas escalas y una $D_L\sim 1.96$ (azul) a escalas más grandes. La longitud de transición se sitúa en $L_T\sim 1.8\,\text{cm}$. La dimensión fractal del cuadro en su conjunto es de 1.72 a escalas pequeñas y de 1.98 a escalas de longitud mayores. Figura adaptada de <a class="nn-cite" href="#taylor_pw99">[3]</a>, utilizando la reproducción gráfica publicada en <a href="https://plus.maths.org/fractal-expressionism">Plus Magazine (2000).</a>
+    Figura 4. Representación gráfica de \(-\log N(L)\) frente a \(\log L\) para las trayectorias del aluminio de la obra <em>Blue Poles: Number 11 (1952)</em> de Jackson Pollock (Fig. 3). \(N(L)\) representa el número de cajas con pintura y \(L\) su tamaño en el método de <em>box-counting</em>, ambos logaritmos están en base 10. En la imagen se observa la presencia de dos pendientes distintas para el aluminio, dando lugar a una \(D_D\sim 1.63\) (rojo) para pequeñas escalas y una \(D_L\sim 1.96\) (azul) a escalas más grandes. La longitud de transición se sitúa en \(L_T\sim 1.8\,\text{cm}\). La dimensión fractal del cuadro en su conjunto es de 1.72 a escalas pequeñas y de 1.98 a escalas de longitud mayores. Figura adaptada de <a class="nn-cite" href="#taylor_pw99">[3]</a>, utilizando la reproducción gráfica publicada en <a href="https://plus.maths.org/fractal-expressionism">Plus Magazine (2000).</a>
   </figcaption>
 </figure>
 
@@ -67,7 +67,7 @@ Pero el hallazgo de Taylor y su equipo no se quedó ahí. Al analizar decenas de
 <figure class="nn-article-figure">
   <img src="{static}/images/paz-fractalIII/fig4.jpeg" alt="Evolución dimension fractal">
   <figcaption>
-    Figura 5. Evolución de la dimensión fractal $D$ de las pinturas de Jackson Pollock entre 1943 y 1953. Cada punto representa el valor de la dimensión fractal calculado para una obra en función de su año de creación. Se distinguen tres etapas: una fase preliminar (1943–1945), una fase de transición (1945–1947), caracterizada por un aumento pronunciado de $D$, y una fase clásica (1948–1952), en la que el incremento es más gradual. Las imágenes de la derecha muestran reconstrucciones digitales de tres pinturas de Pollock representativas de cada fase. Imagen extraída de <a class="nn-cite" href="#taylor_neuro11">[5]</a>.
+    Figura 5. Evolución de la dimensión fractal \(D\) de las pinturas de Jackson Pollock entre 1943 y 1953. Cada punto representa el valor de la dimensión fractal calculado para una obra en función de su año de creación. Se distinguen tres etapas: una fase preliminar (1943–1945), una fase de transición (1945–1947), caracterizada por un aumento pronunciado de \(D\), y una fase clásica (1948–1952), en la que el incremento es más gradual. Las imágenes de la derecha muestran reconstrucciones digitales de tres pinturas de Pollock representativas de cada fase. Imagen extraída de <a class="nn-cite" href="#taylor_neuro11">[5]</a>.
   </figcaption>
 </figure>
 
