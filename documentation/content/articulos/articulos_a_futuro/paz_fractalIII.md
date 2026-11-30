@@ -10,8 +10,8 @@ tags:
   - fractales
   - matemáticas
 summary: ¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, en esta servilleta te contamos cómo los fractales ayudaron a destapar casos de fraude artístico. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson Pollock.
-image: images/banner_fractalesIII.jpeg
-certificate: true
+image: images/paz-fractalIII/banner_fractalesIII.jpeg
+certificate: false
 ---
 
 [TOC]
