@@ -20,21 +20,21 @@ Jackson Pollock (1912-1956) fue un pintor estadounidense de mediados del siglo X
 
 En las *napkins* anteriores veíamos cómo [construir un fractal clásico](https://napkinnotes.es/la-rebelion-de-los-fractales-i-y-si-las-dimensiones-tuvieran-decimales) y cómo [jugar con sus dimensiones no enteras](https://napkinnotes.es/la-rebelion-de-los-fractales-i-i-crea-tu-propio-fractal-y-descubre-su-dimension). En esta tercera entrega nos centraremos en ver qué ocurre cuando nuestra mirada matemática analiza los lienzos de este artista e intenta atrapar su firma. Antes de continuar, detengámonos un momento para observar al artista y su obra:
 
-<figure class="nn-article-figure">
+<figure class="nn-article-figure" id="fig-1">
   <img src="{static}/images/paz-fractalIII/fig1.jpeg" alt="Jackson Pollock working on a painting">
   <figcaption>
     Figura 1. Rudy Burckhardt. <em>Jackson Pollock working on a painting</em>, 1950. Jackson Pollock and Lee Krasner papers, circa 1914-1984. <a href="https://www.si.edu/object/jackson-pollock-working-painting:AAADCD_item_3910">Archives of American Art, Smithsonian Institution</a>.
   </figcaption>
 </figure>
 
-<figure class="nn-article-figure">
+<figure class="nn-article-figure" id="fig-2">
   <img src="{static}/images/paz-fractalIII/fig2a.jpeg" alt="Number 1A">
   <figcaption>
     Figura 2. Jackson Pollock. <em>Number 1A, 1948</em>, 1948. <a href="https://www.moma.org/collection/works/78699">MoMA, New York</a>. ©Pollock-Krasner Foundation/ARS. Una de las obras más representativas y reconocidas del artista, pertenece a la colección permanente del MoMA.
   </figcaption>
 </figure>
 
-<figure class="nn-article-figure">
+<figure class="nn-article-figure" id="fig-3">
   <img src="{static}/images/paz-fractalIII/fig2b.jpeg" 
   alt="Blue Poles">
   <figcaption>
@@ -46,15 +46,15 @@ En las *napkins* anteriores veíamos cómo [construir un fractal clásico](https
 
 Si observamos los cuadros de Pollock, encontramos una maraña de líneas, salpicaduras y ramificaciones que se entrelazan por todo el lienzo. Y si además miramos a distintas escalas, nos damos cuenta de que estos patrones siguen apareciendo con características similares. No se trata de formas concretas idénticas que se repiten, sino de estructuras que tienen un aspecto parecido al observarlas desde cerca o desde lejos. A esto se le conoce como **autosimilaridad estadística**. Y nuestro instinto matemático ya empieza a decirnos que aquí hay algo fractal.
 
-En 1999, el físico Richard Taylor, junto con Adam Micolich y David Jonas, publicó en la revista *Nature* un artículo titulado "Fractal Analysis of Pollock's Drip Paintings" <a class="nn-cite" href="#taylor">[1]</a>. Este trabajo fue el punto de partida de una serie de investigaciones en las que Taylor y sus colaboradores estudiaron las propiedades matemáticas de las pinturas de Pollock empleando el método de *box-counting* <a class="nn-cite" href="#mandelbrot">[2]</a>, técnica ya conocida en esta revista de nuestras [anteriores servilletas](https://napkinnotes.es/la-rebelion-de-los-fractales-i-i-crea-tu-propio-fractal-y-descubre-su-dimension). Taylor y su equipo filtraron digitalmente los cuadros, aislando cada capa de color, y estudiaron cada una por separado. Tras el análisis, ¡los resultados mostraban que cada capa de color tenía por sí misma una estructura fractal! <a class="nn-cite" href="#taylor_pw99">[3]</a>. Nuestra intuición era acertada. Además, los investigadores se encontraron con otra sorpresa: los datos no seguían una única línea recta en todo el rango de tamaños, sino que aparecían dos pendientes distintas, diferenciadas por una longitud de transición crítica $L_T\sim 1-5\,\text{cm}$ cuyo valor dependía de la pintura y de la capa estudiada, tal y como se muestra en la Figura 4. Es decir, sus obras no tienen una sola dimensión fractal, sino dos, dependiendo de la escala a la que miremos:
+En 1999, el físico Richard Taylor, junto con Adam Micolich y David Jonas, publicó en la revista *Nature* un artículo titulado "Fractal Analysis of Pollock's Drip Paintings" <a class="nn-cite" href="#taylor">[1]</a>. Este trabajo fue el punto de partida de una serie de investigaciones en las que Taylor y sus colaboradores estudiaron las propiedades matemáticas de las pinturas de Pollock empleando el método de *box-counting* <a class="nn-cite" href="#mandelbrot">[2]</a>, técnica ya conocida en esta revista de nuestras [anteriores servilletas](https://napkinnotes.es/la-rebelion-de-los-fractales-i-i-crea-tu-propio-fractal-y-descubre-su-dimension). Taylor y su equipo filtraron digitalmente los cuadros, aislando cada capa de color, y estudiaron cada una por separado. Tras el análisis, ¡los resultados mostraban que cada capa de color tenía por sí misma una estructura fractal! <a class="nn-cite" href="#taylor_pw99">[3]</a>. Nuestra intuición era acertada. Además, los investigadores se encontraron con otra sorpresa: los datos no seguían una única línea recta en todo el rango de tamaños, sino que aparecían dos pendientes distintas, diferenciadas por una longitud de transición crítica $L_T\sim 1-5\,\text{cm}$ cuyo valor dependía de la pintura y de la capa estudiada, tal y como se muestra en la <a class="nn-cite" href="#fig-4">Figura 4</a>. Es decir, sus obras no tienen una sola dimensión fractal, sino dos, dependiendo de la escala a la que miremos:
 
 - **Escalas grandes ($L>L_T$)**: se obtiene una dimensión fractal alta de aproximadamente $D_L\sim 1.7-2.0$. Esta escala refleja los movimientos amplios del cuerpo del artista desplazándose alrededor del lienzo y lanzando la pintura desde lejos.
 - **Escalas pequeñas ($L<L_T$)**: aparece una dimensión fractal menor, $D_D\sim 1.1-1.6$. Este régimen está dominado por la dinámica de la pintura al caer, el goteo libre y las propiedades de dispersión del pigmento sobre el lienzo.
 
-<figure class="nn-article-figure">
+<figure class="nn-article-figure" id="fig-4">
   <img src="{static}/images/paz-fractalIII/fig3.jpeg" alt="Dimension fractal">
   <figcaption>
-    Figura 4. Representación gráfica de \(-\log N(L)\) frente a \(\log L\) para las trayectorias del aluminio de la obra <em>Blue Poles: Number 11 (1952)</em> de Jackson Pollock (Fig. 3). \(N(L)\) representa el número de cajas con pintura y \(L\) su tamaño en el método de <em>box-counting</em>, ambos logaritmos están en base 10. En la imagen se observa la presencia de dos pendientes distintas para el aluminio, dando lugar a una \(D_D\sim 1.63\) (rojo) para pequeñas escalas y una \(D_L\sim 1.96\) (azul) a escalas más grandes. La longitud de transición se sitúa en \(L_T\sim 1.8\,\text{cm}\). La dimensión fractal del cuadro en su conjunto es de 1.72 a escalas pequeñas y de 1.98 a escalas de longitud mayores. Figura adaptada de <a class="nn-cite" href="#taylor_pw99">[3]</a>, utilizando la reproducción gráfica publicada en <a href="https://plus.maths.org/fractal-expressionism">Plus Magazine (2000).</a>
+    Figura 4. Representación gráfica de \(-\log N(L)\) frente a \(\log L\) para las trayectorias del aluminio de la obra <em>Blue Poles: Number 11 (1952)</em> de Jackson Pollock (<a class="nn-cite" href="#fig-3">Fig. 3</a>). \(N(L)\) representa el número de cajas con pintura y \(L\) su tamaño en el método de <em>box-counting</em>, ambos logaritmos están en base 10. En la imagen se observa la presencia de dos pendientes distintas para el aluminio, dando lugar a una \(D_D\sim 1.63\) (rojo) para pequeñas escalas y una \(D_L\sim 1.96\) (azul) a escalas más grandes. La longitud de transición se sitúa en \(L_T\sim 1.8\,\text{cm}\). La dimensión fractal del cuadro en su conjunto es de 1.72 a escalas pequeñas y de 1.98 a escalas de longitud mayores. Figura adaptada de <a class="nn-cite" href="#taylor_pw99">[3]</a>, utilizando la reproducción gráfica publicada en <a href="https://plus.maths.org/fractal-expressionism">Plus Magazine (2000).</a>
   </figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Esta doble estructura demuestra que un cuadro de Pollock no es una simple acumul
 
 Pero el hallazgo de Taylor y su equipo no se quedó ahí. Al analizar decenas de obras de Pollock pintadas en diferentes etapas de su vida, descubrieron que su dimensión fractal no era un número fijo, sino que ¡fue aumentando a lo largo de su carrera! <a class="nn-cite" href="#taylor_sa02">[4]</a> <a class="nn-cite" href="#taylor_neuro11">[5]</a>.
 
-<figure class="nn-article-figure">
+<figure class="nn-article-figure" id="fig-5">
   <img src="{static}/images/paz-fractalIII/fig4.jpeg" alt="Evolución dimension fractal">
   <figcaption>
     Figura 5. Evolución de la dimensión fractal \(D\) de las pinturas de Jackson Pollock entre 1943 y 1953. Cada punto representa el valor de la dimensión fractal calculado para una obra en función de su año de creación. Se distinguen tres etapas: una fase preliminar (1943–1945), una fase de transición (1945–1947), caracterizada por un aumento pronunciado de \(D\), y una fase clásica (1948–1952), en la que el incremento es más gradual. Las imágenes de la derecha muestran reconstrucciones digitales de tres pinturas de Pollock representativas de cada fase. Imagen extraída de <a class="nn-cite" href="#taylor_neuro11">[5]</a>.
