@@ -1,7 +1,7 @@
 ---
 title: "¿Por qué la nieve es blanca si el agua es transparente?"
 author: David Figueruelo Hernán
-date: 2026-11-13
+date: 2026-11-10
 layout: articles
 slug: prueba-figuer
 status: hidden
@@ -20,7 +20,7 @@ certificate: false
 
 [TOC]
 
-Esta mañana, tras despertarme, antes de abrir las cortinas había algo diferente. Un silencio especial, una luz más blanca de lo habitual que se colaba por las dobleces de las cortinas. O, quizá, esa extraña sensación que uno tiene a veces de que algo había cambiado durante la noche mientras el mundo dormía.
+Esta mañana, tras despertarme, antes de abrir las cortinas había algo diferente. Un silencio especial, una luz más blanca de lo habitual que se colaba por las dobleces de las cortinas. O, quizá, esa extraña sensación que a veces nos asalta diciendonos que la noche había movido en secreto sus hilos y algo había cambiado mientras el mundo dormía.
 
 Había nevado. La primera nevada del año. Pero no había sido una de esas nevadas tímidas que apenas consiguen cubrir los tejados antes de desaparecer. No no. Había caído una nevada de las de verdad. De esas que entierran los caminos bajo centímetros y centímetros de nieve, que borran los límites entre el parterre y la calle, que cubren los árboles y los tejados hasta convertirlo todo en un inmenso paisaje blanco, que dejan acequias, antes secas, llenas de agua congelada y estática.
 Durante unos instantes me quedé mirando. Resultaba curioso cómo algo tan sencillo como una nevada podía transformar por completo el paisaje desde mi ventana. Los árboles seguían siendo los mismos, las casas no se habían movido y, sin embargo, todo parecía diferente. Como si alguien hubiera decidido borrar los colores del mundo durante la noche y enterrarlos bajo un blanco puro.
