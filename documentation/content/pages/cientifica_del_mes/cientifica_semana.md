@@ -30,38 +30,39 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   box-sizing: border-box;
 }
 
-.nn-scientist-intro {
+.nn-scientist-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  align-items: center;
   max-width: 640px;
-  margin: 0 auto 22px;
+  margin: 0 auto 8px;
+  padding: 0 8px;
+}
+
+.nn-scientist-rules-main,
+.nn-scientist-rules-structure {
+  margin: 0;
+  color: var(--nn-muted);
+  line-height: 1.35;
+}
+
+.nn-scientist-rules-main {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.nn-scientist-rules-structure {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  font-size: .82rem;
   text-align: center;
 }
 
-.nn-scientist-kicker {
-  margin: 0 0 7px;
-  color: var(--nn-red);
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-
-.nn-scientist-intro p {
-  margin: 7px 0;
-}
-
-.nn-scientist-rules {
-  color: var(--nn-muted);
-  font-size: .94rem;
-}
 .nn-scientist-hint-box {
-  max-width: 560px;
-  margin: -4px auto 24px;
-  padding: 0;
-  border: 2px solid var(--nn-red);
-  border-radius: 10px;
-  background: #fff8f8;
-  overflow: hidden;
-  box-shadow: 0 3px 12px rgba(184, 20, 36, .10);
+  display: contents;
 }
 
 .nn-scientist-hint-box[hidden] {
@@ -69,15 +70,16 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-hint-button {
-  width: 100%;
-  padding: 14px 18px;
-  border: 0;
-  background: transparent;
+  grid-column: 2;
+  grid-row: 1;
+  padding: 5px 11px;
+  border: 1px solid var(--nn-red);
+  border-radius: 999px;
+  background: #fff;
   color: var(--nn-red);
   font: inherit;
-  font-size: 1rem;
+  font-size: .82rem;
   font-weight: 700;
-  text-align: center;
   cursor: pointer;
 }
 
@@ -85,31 +87,37 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   background: rgba(184, 20, 36, .05);
 }
 
-.nn-scientist-hint-icon {
-  margin-right: 6px;
+.nn-scientist-hint-button:disabled {
+  cursor: default;
+  opacity: .55;
 }
 
 .nn-scientist-hint-text {
-  margin: 0;
-  padding: 0 20px 16px;
+  grid-column: 1 / -1;
+  grid-row: 4;
+  margin: 2px 0 0;
+  padding: 8px 10px;
+  border-left: 2px solid var(--nn-red);
+  background: #fff8f8;
   color: var(--nn-text);
-  font-size: .94rem;
+  font-size: .82rem;
   font-style: italic;
-  line-height: 1.5;
-  text-align: center;
+  line-height: 1.4;
 }
 
 .nn-scientist-hint-text[hidden] {
   display: none;
 }
 .nn-scientist-legend {
+  grid-column: 1 / -1;
+  grid-row: 3;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px 18px;
-  margin: 18px 0 22px;
+  gap: 5px 14px;
+  margin: 2px 0 0;
   color: var(--nn-muted);
-  font-size: .82rem;
+  font-size: .75rem;
 }
 
 .nn-scientist-legend-item {
@@ -119,8 +127,8 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-legend-box {
-  width: 20px;
-  height: 20px;
+  width: 14px;
+  height: 14px;
   border-radius: 3px;
 }
 
@@ -211,7 +219,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
   color: #244b78;
 
-  font-size: clamp(.82rem, 3vw, 1.25rem);
+  font-size: clamp(.58rem, calc(var(--cell-size) * .48), 1.2rem);
   line-height: 1;
   font-weight: 800;
   text-transform: uppercase;
@@ -352,9 +360,15 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-label {
-  display: block;
-  margin-bottom: 7px;
-  font-weight: 700;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .nn-scientist-input-row {
@@ -382,14 +396,16 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-submit {
-  min-width: 104px;
+  width: 48px;
+  min-width: 48px;
   height: 44px;
-  padding: 0 17px;
+  padding: 0;
   border: 2px solid var(--nn-red);
   border-radius: 6px;
   background: var(--nn-red);
   color: #fff;
   font: inherit;
+  font-size: 1.35rem;
   font-weight: 700;
   cursor: pointer;
 }
@@ -528,16 +544,23 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     font-size: .72rem;
   }
 
-  .nn-scientist-cell {
-    font-size: clamp(.72rem, 3.7vw, 1rem);
+  .nn-scientist-summary {
+    gap: 5px 8px;
+    padding: 0 4px;
   }
 
-  .nn-scientist-input-row {
-    flex-direction: column;
+  .nn-scientist-rules-main {
+    font-size: .82rem;
   }
 
-  .nn-scientist-submit {
-    width: 100%;
+  .nn-scientist-rules-structure,
+  .nn-scientist-hint-text {
+    font-size: .76rem;
+  }
+
+  .nn-scientist-legend {
+    gap: 4px 9px;
+    font-size: .69rem;
   }
 
   .nn-scientist-profile {
@@ -556,49 +579,47 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 </style>
 
 <div class="nn-scientist-game" id="nnScientistGame">
-  <div class="nn-scientist-intro">
-  <p><strong>Adivina el nombre de la científica.</strong></p>
-  <p class="nn-scientist-rules" id="nnScientistRules"></p>
+  <div class="nn-scientist-summary">
+    <p class="nn-scientist-rules-main" id="nnScientistRules"></p>
 
-  
-</div>
+    <div
+      class="nn-scientist-hint-box"
+      id="nnScientistHintBox"
+      hidden
+    >
+      <button
+        class="nn-scientist-hint-button"
+        id="nnScientistHintButton"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nnScientistHintText"
+      >¿Pista?</button>
 
-  <div class="nn-scientist-legend" aria-label="Leyenda de colores">
-    <span class="nn-scientist-legend-item">
-      <span class="nn-scientist-legend-box correct" aria-hidden="true"></span>
-      letra y posición correctas
-    </span>
-    <span class="nn-scientist-legend-item">
-      <span class="nn-scientist-legend-box present" aria-hidden="true"></span>
-      letra en otra posición
-    </span>
-    <span class="nn-scientist-legend-item">
-      <span class="nn-scientist-legend-box absent" aria-hidden="true"></span>
-      letra ausente
-    </span>
+      <p
+        class="nn-scientist-hint-text"
+        id="nnScientistHintText"
+        hidden>
+      </p>
+    </div>
+
+    <p class="nn-scientist-rules-structure" id="nnScientistStructure"></p>
+
+    <div class="nn-scientist-legend" aria-label="Leyenda de colores">
+      <span class="nn-scientist-legend-item">
+        <span class="nn-scientist-legend-box correct" aria-hidden="true"></span>
+        letra y posición correctas
+      </span>
+      <span class="nn-scientist-legend-item">
+        <span class="nn-scientist-legend-box present" aria-hidden="true"></span>
+        letra en otra posición
+      </span>
+      <span class="nn-scientist-legend-item">
+        <span class="nn-scientist-legend-box absent" aria-hidden="true"></span>
+        letra ausente
+      </span>
+    </div>
   </div>
-<div
-  class="nn-scientist-hint-box"
-  id="nnScientistHintBox"
-  hidden
->
-  <button
-    class="nn-scientist-hint-button"
-    id="nnScientistHintButton"
-    type="button"
-    aria-expanded="false"
-    aria-controls="nnScientistHintText"
-  >
-    <span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>
-    ¿Quieres una pista?
-  </button>
 
-  <p
-    class="nn-scientist-hint-text"
-    id="nnScientistHintText"
-    hidden>
-  </p>
-</div>
 <div class="nn-scientist-napkin">
   <div
     class="nn-scientist-board"
@@ -620,7 +641,13 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
         maxlength="60"
         aria-describedby="nnScientistMessage"
       >
-      <button class="nn-scientist-submit" id="nnScientistSubmit" type="submit">Probar</button>
+      <button
+        class="nn-scientist-submit"
+        id="nnScientistSubmit"
+        type="submit"
+        aria-label="Probar"
+        title="Probar"
+      >↵</button>
     </div>
     <p class="nn-scientist-message" id="nnScientistMessage" aria-live="polite"></p>
     <p class="nn-scientist-counter" id="nnScientistCounter">Intento 1 de 5</p>
@@ -658,6 +685,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   const message = document.getElementById("nnScientistMessage");
   const counter = document.getElementById("nnScientistCounter");
   const rules = document.getElementById("nnScientistRules");
+  const structure = document.getElementById("nnScientistStructure");
   const result = document.getElementById("nnScientistResult");
   const hintBox = document.getElementById("nnScientistHintBox");
   const hintButton = document.getElementById("nnScientistHintButton");
@@ -764,13 +792,9 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
       hintButton.setAttribute("aria-expanded", "true");
 
-      if (visibleHintCount < cleanHints.length) {
-        hintButton.innerHTML =
-          '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>Otra pista';
-      } else {
-        hintButton.innerHTML =
-          '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>No hay más pistas';
+      if (visibleHintCount >= cleanHints.length) {
         hintButton.disabled = true;
+        hintButton.title = "No hay más pistas";
       }
     });
   }
@@ -796,19 +820,18 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   function formatStructure() {
     return wordLengths
       .map(function (length) {
-        return "<strong>" + length + " letras</strong>";
+        return length + (length === 1 ? " letra" : " letras");
       })
       .join(" + ");
   }
 
-  rules.innerHTML =
-    "Tienes " +
+  rules.textContent =
     MAX_ATTEMPTS +
-    " intentos. El nombre tiene " +
+    " intentos // " +
     answerWords.length +
-    (answerWords.length === 1 ? " palabra: " : " palabras: ") +
-    formatStructure() +
-    ". Las tildes no cuentan.";
+    (answerWords.length === 1 ? " palabra" : " palabras");
+
+  structure.textContent = formatStructure() + " // No tildes";
 
   input.placeholder = wordLengths
     .map(function (length) {
@@ -821,12 +844,14 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
       return sum + value;
     }, 0);
 
-    const viewport = Math.min(window.innerWidth || 800, 780);
-    const spacesWidth = Math.max(0, answerWords.length - 1) * 15;
-    const gapsWidth = Math.max(0, totalLetters - answerWords.length) * 4;
-    const available = Math.max(220, viewport - 70 - spacesWidth - gapsWidth);
+    const isMobile = (window.innerWidth || 800) <= 620;
+    const boardWidth = board.clientWidth || Math.min(window.innerWidth || 800, 780);
+    const spacesWidth = Math.max(0, answerWords.length - 1) * (isMobile ? 8 : 15);
+    const gapsWidth = Math.max(0, totalLetters - answerWords.length) * (isMobile ? 2 : 4);
+    const available = Math.max(160, boardWidth - 24 - spacesWidth - gapsWidth);
+    const minimum = isMobile ? 12 : 18;
 
-    return Math.max(22, Math.min(46, Math.floor(available / totalLetters)));
+    return Math.max(minimum, Math.min(42, Math.floor(available / totalLetters)));
   }
 
   function applyCellSize() {
