@@ -65,9 +65,6 @@ Para montar nuestro espectrógrafo casero necesitaremos:
 - Cúter y tijeras.
 - Papel negro u oscuro.
 
-<!-- AQUÍ INSERTAR FIGURA DIY-->
-![Procedimiento para construir nuestro espectrógrafo casero.](/images/maria-espectro/DIY%20Spectroscope%20Craft%20and%20Spectra.png)
-
 <figure class="nn-article-figure">
     <img src="{static}/images/maria-espectro/DIY Spectroscope Craft and Spectra.png"
          alt="Procedimiento para construir nuestro espectrógrafo casero.">
@@ -76,7 +73,7 @@ Para montar nuestro espectrógrafo casero necesitaremos:
     </figcaption>
 </figure>
 
-¡Manos a la obra!
+**¡Manos a la obra!**
 
 Primero, retiraremos la capa reflectante del CD o DVD con ayuda de cinta americana, hasta dejar una parte transparente por la que pueda pasar la luz. Después, recortaremos un pequeño fragmento del disco. A continuación, en uno de los extremos del tubo de cartón, cortaremos un pequeño rectángulo que servirá como ventana de observación. Colocaremos el fragmento de CD o DVD sobre esta abertura y lo fijaremos con cinta americana. El CD o DVD actúa como red de difracción gracias a las pequeñísimas muescas que hay en su superficie.
 
@@ -87,9 +84,6 @@ Ya podemos cerrar el tubo y orientarlo hacia una fuente de luz. Al mirar por la 
 Ahora toca experimentar. Prueba con diferentes fuentes de luz: la pantalla del móvil, un tubo fluorescente, una bombilla LED o incluso la luz del Sol reflejada en una pared.
 
 **¡Importante!** Nunca mires directamente al Sol a través del espectrógrafo. Si quieres experimentar con luz solar, utiliza únicamente luz reflejada y evita apuntar el instrumento directamente hacia el Sol.
-
-<!-- AQUÍ INSERTAR FIGURA ESPECTROS-->
-![Diferentes espectros a través del espectrógrafo casero. De arriba hacia abajo: el espectro con las líneas de emisión emitidas por una luz fluorescente, el espectro RGB de la pantalla del móvil y el espectro continuo de una bombilla LED.](/images/maria-espectro/espectros.jpeg)
 
 <figure class="nn-article-figure">
     <img src="{static}/images/maria-espectro/espectros.jpeg"
