@@ -549,6 +549,16 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   margin: 2px 0;
 }
 
+.nn-scientist-project-credits a {
+  color: var(--nn-red);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nn-scientist-project-credits a:hover {
+  text-decoration: underline;
+}
+
 
 
 .nn-scientist-unavailable {
@@ -708,8 +718,8 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
     <div class="nn-scientist-project-credits">
       <p class="nn-scientist-project-credits-title">Créditos del proyecto</p>
-      <p>Selección de científicas y elaboración de la base de datos: Paz Albares Vicente.</p>
-      <p>Desarrollo técnico, programación del juego e implementación web: David Figueruelo Hernán.</p>
+      <p><a href="/autor/paz-albares-vicente">Paz Albares Vicente</a>: selección de científicas y elaboración de la base de datos.</p>
+      <p><a href="/autor/david-figueruelo-hernan">David Figueruelo Hernán</a>: desarrollo técnico, programación del juego e implementación web.</p>
     </div>
   </section>
 
