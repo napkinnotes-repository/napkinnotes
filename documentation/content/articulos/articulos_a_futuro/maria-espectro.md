@@ -27,7 +27,16 @@ El espectro de la luz contiene información sobre los elementos químicos de la 
 
 <!-- AQUÍ INSERTAR FIGURA QUÍMICAS-->
 ![Tabla periódica de los elementos con sus espectros en la facultad de Ciencias de la Universidad de Salamanca.](/images/maria-espectro/quimicas_Salamanca.jpg)
-**Figura 1.** Tabla periódica de los elementos químicos en la que se representa, dentro de la casilla correspondiente a cada elemento, su respectivo espectro de emisión. 
+
+
+<figure class="nn-article-figure">
+    <img src="{static}/images/maria-espectro/quimicas_Salamanca.jpg"
+         alt="Tabla periódica de los elementos con sus espectros en la Facultad de Ciencias de la Universidad de Salamanca.">
+    <figcaption>
+        Figura 1. Tabla periódica de los elementos químicos en la que se representa, dentro de la casilla correspondiente a cada elemento, su respectivo espectro de emisión.
+    </figcaption>
+</figure>
+
 
 ## Tipos de espectros
 
