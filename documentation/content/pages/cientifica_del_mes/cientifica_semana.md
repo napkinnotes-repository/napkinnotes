@@ -722,7 +722,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   </section>
 
   <div class="nn-scientist-project-credits">
-    <p class="nn-scientist-project-credits-title">Créditos del proyecto</p>
+    <p class="nn-scientist-project-credits-title">Autores</p>
     <p><a href="/autor/paz-albares-vicente">Paz Albares Vicente</a>: creadora, selección de científicas y elaboración de la base de datos.</p>
     <p><a href="/autor/david-figueruelo-hernan">David Figueruelo Hernán</a>: desarrollo técnico e implementación web.</p>
   </div>
