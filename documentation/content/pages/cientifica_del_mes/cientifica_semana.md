@@ -530,8 +530,9 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-project-credits {
-  margin: 20px 0 0;
-  padding: 14px 0 0;
+  max-width: 640px;
+  margin: 20px auto 0;
+  padding: 14px 12px 0;
   border-top: 1px solid #dfe3e8;
   color: var(--nn-muted);
   font-size: .75rem;
@@ -716,12 +717,13 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
       </div>
     </div>
 
-    <div class="nn-scientist-project-credits">
-      <p class="nn-scientist-project-credits-title">Créditos del proyecto</p>
-      <p><a href="/autor/paz-albares-vicente">Paz Albares Vicente</a>: creadora, selección de científicas y elaboración de la base de datos.</p>
-      <p><a href="/autor/david-figueruelo-hernan">David Figueruelo Hernán</a>: desarrollo técnico e implementación web.</p>
-    </div>
   </section>
+
+  <div class="nn-scientist-project-credits">
+    <p class="nn-scientist-project-credits-title">Créditos del proyecto</p>
+    <p><a href="/autor/paz-albares-vicente">Paz Albares Vicente</a>: creadora, selección de científicas y elaboración de la base de datos.</p>
+    <p><a href="/autor/david-figueruelo-hernan">David Figueruelo Hernán</a>: desarrollo técnico e implementación web.</p>
+  </div>
 
   
 </div>
