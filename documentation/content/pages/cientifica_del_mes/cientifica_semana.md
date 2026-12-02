@@ -667,22 +667,27 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     ));
   }
 
-  function getCurrentWeekMonday() {
-    const date = getMadridCalendarDate();
-    const day = date.getUTCDay();
-    const daysSinceMonday = day === 0 ? 6 : day - 1;
+  function getActiveScientistPeriod() {
+    const today = getMadridCalendarDate().toISOString().slice(0, 10);
+    const calendar = window.NN_SCIENTIST_WEEKS || {};
 
-    date.setUTCDate(date.getUTCDate() - daysSinceMonday);
+    const activationDate = Object.keys(calendar)
+      .filter(function (date) {
+        return date <= today;
+      })
+      .sort()
+      .pop();
 
-    return date.toISOString().slice(0, 10);
+    return {
+      today: today,
+      activationDate: activationDate || null,
+      scientistKey: activationDate ? calendar[activationDate] : null
+    };
   }
 
-  const weekStart = getCurrentWeekMonday();
-
- 
-  const scientistKey =
-    window.NN_SCIENTIST_WEEKS &&
-    window.NN_SCIENTIST_WEEKS[weekStart];
+  const activePeriod = getActiveScientistPeriod();
+  const activationDate = activePeriod.activationDate;
+  const scientistKey = activePeriod.scientistKey;
 
   const scientist =
     scientistKey &&
@@ -693,31 +698,56 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     game.innerHTML =
       '<div class="nn-scientist-unavailable">' +
       "<strong>No hay una científica configurada para esta semana.</strong><br>" +
-      "Lunes de la semana: " + weekStart +
+      "Fecha en Madrid: " + activePeriod.today +
       "</div>";
     return;
   }
-if (
-  typeof scientist.pista === "string" &&
-  scientist.pista.trim() !== ""
-) {
-  hintText.textContent = scientist.pista.trim();
-  hintBox.hidden = false;
 
-  hintButton.addEventListener("click", function () {
-    const isHidden = hintText.hidden;
+  const hints = Array.isArray(scientist.pista)
+    ? scientist.pista
+    : typeof scientist.pista === "string"
+      ? [scientist.pista]
+      : [];
 
-    hintText.hidden = !isHidden;
-    hintButton.setAttribute(
-      "aria-expanded",
-      isHidden ? "true" : "false"
-    );
+  const cleanHints = hints
+    .map(function (hint) {
+      return String(hint).trim();
+    })
+    .filter(function (hint) {
+      return hint !== "";
+    });
 
-    hintButton.innerHTML = isHidden
-      ? '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>Pista'
-      : '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>¿Quieres una pista?';
-  });
-}
+  if (cleanHints.length > 0) {
+    let visibleHintCount = 0;
+
+    hintBox.hidden = false;
+
+    hintButton.addEventListener("click", function () {
+      visibleHintCount += 1;
+      hintText.hidden = false;
+      hintText.textContent = "";
+
+      cleanHints
+        .slice(0, visibleHintCount)
+        .forEach(function (hint, index) {
+          const line = document.createElement("span");
+          line.innerHTML = (index + 1) + ". " + hint;
+          line.style.display = "block";
+          hintText.appendChild(line);
+        });
+
+      hintButton.setAttribute("aria-expanded", "true");
+
+      if (visibleHintCount < cleanHints.length) {
+        hintButton.innerHTML =
+          '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>Otra pista';
+      } else {
+        hintButton.innerHTML =
+          '<span class="nn-scientist-hint-icon" aria-hidden="true">💡</span>No hay más pistas';
+        hintButton.disabled = true;
+      }
+    });
+  }
   function normalizeName(value) {
     return String(value)
       .trim()
@@ -735,7 +765,7 @@ if (
   const answerLetters = answerWords.join("");
 
   const storageKey =
-    "nn_scientist_" + weekStart + "_" + scientistKey;
+    "nn_scientist_" + activationDate + "_" + scientistKey;
 
   function formatStructure() {
     return wordLengths
@@ -944,7 +974,7 @@ if (
     photo.src = scientist.image;
     photo.alt = scientist.fullName;
     scientistName.textContent = scientist.fullName;
-    bio.textContent = scientist.bio;
+    bio.innerHTML = scientist.bio;
     more.href = scientist.url;
   }
 
