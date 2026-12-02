@@ -24,16 +24,11 @@ Un espectrógrafo o espectrómetro óptico es un instrumento que permite descomp
 
 El espectro de la luz contiene información sobre los elementos químicos de la fuente. Digamos que cada elemento químico deja una especie de huella dactilar en el espectro. Incluso podemos representar la tabla periódica de los elementos utilizando los espectros de emisión (veáse la siguiente imagen). Al analizar las líneas que aparecen en él, podemos identificar qué elementos están presentes en una estrella o galaxia. Además, el espectro nos proporciona información sobre otras propiedades físicas, como la temperatura, la densidad o el movimiento del objeto mediante el efecto Doppler. Es, por tanto, un instrumento fundamental y muy empleado en astrofísica. Por ejemplo, el telescopio espacial Hubble cuenta con varios espectrógrafos diseñados para capturar luz de las galaxias desde el ultravioleta hasta el infrarrojo cercano.
 
-
-<!-- AQUÍ INSERTAR FIGURA QUÍMICAS-->
-![Tabla periódica de los elementos con sus espectros en la facultad de Ciencias de la Universidad de Salamanca.](/images/maria-espectro/quimicas_Salamanca.jpg)
-
-
 <figure class="nn-article-figure">
     <img src="{static}/images/maria-espectro/quimicas_Salamanca.jpg"
          alt="Tabla periódica de los elementos con sus espectros en la Facultad de Ciencias de la Universidad de Salamanca.">
     <figcaption>
-        Figura 1. Tabla periódica de los elementos químicos en la que se representa, dentro de la casilla correspondiente a cada elemento, su respectivo espectro de emisión.
+        Figura 1. Tabla periódica de los elementos químicos en la que se representa, dentro de la casilla correspondiente a cada elemento, su espectro de emisión. Facultad de Ciencias, Universidad de Salamanca.
     </figcaption>
 </figure>
 
@@ -54,6 +49,7 @@ Finalmente, el espectro de emisión es el resultado de átomos y moléculas exci
     <source src="https://napkinnotes.es/images/maria-espectro/hubble-spectrum-to-spectrogram240p.mp4" type="video/mp4">
   </video>
   <figcaption>
+    Representación de la intensidad de la luz absorbida en un espectro. Cada pico de la gráfica corresponde a la zona de máxima absorción, que se manifiesta como una línea oscura en el espectro de absorción.
     Vídeo: NASA Goddard/Shireen Dooling.
     Fuente: <a href="https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-spectroscopy/">NASA – Hubble Spectroscopy</a>.
   </figcaption>
