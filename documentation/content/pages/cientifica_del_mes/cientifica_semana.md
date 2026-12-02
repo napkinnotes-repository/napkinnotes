@@ -710,8 +710,8 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   }
 
   .nn-scientist-help-dialog {
-    max-height: 78vh;
-    max-height: 78dvh;
+    max-height: 70vh;
+    max-height: 70dvh;
     padding: 22px 18px;
   }
 
