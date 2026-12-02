@@ -108,6 +108,15 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 .nn-scientist-hint-text[hidden] {
   display: none;
 }
+
+.nn-scientist-hint-counter {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--nn-red);
+  font-style: normal;
+  font-weight: 700;
+}
+
 .nn-scientist-legend {
   grid-column: 1;
   grid-row: 3;
@@ -627,6 +636,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
       <p
         class="nn-scientist-hint-text"
         id="nnScientistHintText"
+        aria-live="polite"
         hidden>
       </p>
     </div>
@@ -815,6 +825,12 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
       visibleHintCount += 1;
       hintText.hidden = false;
       hintText.textContent = "";
+
+      const hintCounterLine = document.createElement("span");
+      hintCounterLine.className = "nn-scientist-hint-counter";
+      hintCounterLine.textContent =
+        "Pistas: " + visibleHintCount + " de " + cleanHints.length;
+      hintText.appendChild(hintCounterLine);
 
       cleanHints
         .slice(0, visibleHintCount)
