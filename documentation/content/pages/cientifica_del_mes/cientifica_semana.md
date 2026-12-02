@@ -520,6 +520,26 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   text-decoration: underline;
 }
 
+.nn-scientist-project-credits {
+  margin: 20px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid #dfe3e8;
+  color: var(--nn-muted);
+  font-size: .75rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.nn-scientist-project-credits-title {
+  margin: 0 0 5px;
+  color: var(--nn-text);
+  font-weight: 700;
+}
+
+.nn-scientist-project-credits p:not(.nn-scientist-project-credits-title) {
+  margin: 2px 0;
+}
+
 
 
 .nn-scientist-unavailable {
@@ -674,6 +694,12 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
         <p id="nnScientistBio"></p>
         <a class="nn-scientist-more" id="nnScientistMore" href="">Conoce más →</a>
       </div>
+    </div>
+
+    <div class="nn-scientist-project-credits">
+      <p class="nn-scientist-project-credits-title">Créditos del proyecto</p>
+      <p>Selección de científicas y elaboración de la base de datos: Paz Albares Vicente.</p>
+      <p>Desarrollo técnico, programación del juego e implementación web: David Figueruelo Hernán.</p>
     </div>
   </section>
 
