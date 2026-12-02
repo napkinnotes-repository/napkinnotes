@@ -444,9 +444,14 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
 .nn-scientist-profile {
   display: grid;
-  grid-template-columns: 118px 1fr;
+  grid-template-columns: 150px 1fr;
   gap: 18px;
   align-items: start;
+}
+
+.nn-scientist-photo-block {
+  width: 150px;
+  text-align: center;
 }
 
 .nn-scientist-photo {
@@ -455,6 +460,19 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   object-fit: cover;
   border-radius: 10px;
   display: block;
+  margin: 0 auto;
+}
+
+.nn-scientist-photo-credit {
+  margin: 7px 0 0;
+  color: var(--nn-muted);
+  font-size: .68rem;
+  line-height: 1.35;
+}
+
+.nn-scientist-photo-credit a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 .nn-scientist-profile h3 {
@@ -525,6 +543,10 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   .nn-scientist-profile {
     grid-template-columns: 1fr;
     text-align: center;
+  }
+
+  .nn-scientist-photo-block {
+    margin: 0 auto;
   }
 
   .nn-scientist-photo {
@@ -607,7 +629,10 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   <section class="nn-scientist-result" id="nnScientistResult" hidden aria-live="polite">
     <p class="nn-scientist-result-heading" id="nnScientistResultHeading"></p>
     <div class="nn-scientist-profile">
-      <img class="nn-scientist-photo" id="nnScientistPhoto" src="" alt="">
+      <div class="nn-scientist-photo-block">
+        <img class="nn-scientist-photo" id="nnScientistPhoto" src="" alt="">
+        <p class="nn-scientist-photo-credit" id="nnScientistPhotoCredit" hidden></p>
+      </div>
       <div>
         <h3 id="nnScientistName"></h3>
         <p id="nnScientistBio"></p>
@@ -639,6 +664,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   const hintText = document.getElementById("nnScientistHintText");
   const resultHeading = document.getElementById("nnScientistResultHeading");
   const photo = document.getElementById("nnScientistPhoto");
+  const photoCredit = document.getElementById("nnScientistPhotoCredit");
   const scientistName = document.getElementById("nnScientistName");
   const bio = document.getElementById("nnScientistBio");
   const more = document.getElementById("nnScientistMore");
@@ -976,6 +1002,46 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     scientistName.textContent = scientist.fullName;
     bio.innerHTML = scientist.bio;
     more.href = scientist.url;
+
+    photoCredit.textContent = "";
+
+    if (scientist.imageCredit) {
+      photoCredit.appendChild(
+        document.createTextNode("Imagen: " + scientist.imageCredit)
+      );
+
+      if (scientist.imageLicense) {
+        photoCredit.appendChild(document.createTextNode(" · "));
+
+        if (scientist.imageLicenseUrl) {
+          const licenseLink = document.createElement("a");
+          licenseLink.href = scientist.imageLicenseUrl;
+          licenseLink.target = "_blank";
+          licenseLink.rel = "noopener noreferrer";
+          licenseLink.textContent = scientist.imageLicense;
+          photoCredit.appendChild(licenseLink);
+        } else {
+          photoCredit.appendChild(
+            document.createTextNode(scientist.imageLicense)
+          );
+        }
+      }
+
+      if (scientist.imageSourceUrl) {
+        photoCredit.appendChild(document.createTextNode(" · "));
+
+        const sourceLink = document.createElement("a");
+        sourceLink.href = scientist.imageSourceUrl;
+        sourceLink.target = "_blank";
+        sourceLink.rel = "noopener noreferrer";
+        sourceLink.textContent = "Fuente";
+        photoCredit.appendChild(sourceLink);
+      }
+
+      photoCredit.hidden = false;
+    } else {
+      photoCredit.hidden = true;
+    }
   }
 
   function showResult(status, attempts) {
