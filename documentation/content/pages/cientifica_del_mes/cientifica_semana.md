@@ -30,6 +30,132 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   box-sizing: border-box;
 }
 
+.nn-scientist-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  max-width: 640px;
+  margin: 0 auto 10px;
+  padding: 0 8px;
+}
+
+.nn-scientist-intro-text {
+  margin: 0;
+  color: var(--nn-text);
+  font-size: clamp(.95rem, 2.4vw, 1.12rem);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.nn-scientist-help-button {
+  display: inline-flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 2px solid var(--nn-red);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--nn-red);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nn-scientist-help-button:hover {
+  background: rgba(184, 20, 36, .05);
+}
+
+.nn-scientist-help-modal {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, .62);
+}
+
+.nn-scientist-help-modal[hidden] {
+  display: none;
+}
+
+.nn-scientist-help-dialog {
+  position: relative;
+  width: min(720px, 100%);
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  padding: 24px 26px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 18px 55px rgba(15, 23, 42, .3);
+}
+
+.nn-scientist-help-title {
+  margin: 0 42px 16px 0;
+  color: var(--nn-red);
+  font-size: 1.25rem;
+}
+
+.nn-scientist-help-close {
+  position: absolute;
+  top: 13px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--nn-soft);
+  color: var(--nn-text);
+  font: inherit;
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nn-scientist-help-dialog p {
+  margin: 0 0 13px;
+  line-height: 1.55;
+}
+
+.nn-scientist-help-dialog a {
+  color: var(--nn-red);
+  font-weight: 700;
+}
+
+.nn-scientist-help-legend {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.nn-scientist-help-legend-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  line-height: 1.45;
+}
+
+.nn-scientist-help-legend-row .nn-scientist-legend-box {
+  flex: 0 0 14px;
+  margin-top: 3px;
+}
+
+.nn-scientist-help-warning {
+  margin-bottom: 0 !important;
+  padding: 10px 12px;
+  border-left: 3px solid var(--nn-red);
+  background: #fff8f8;
+}
+
 .nn-scientist-summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -575,6 +701,18 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 @media (max-width: 620px) {
+  .nn-scientist-intro {
+    align-items: flex-start;
+  }
+
+  .nn-scientist-help-dialog {
+    padding: 22px 18px;
+  }
+
+  .nn-scientist-help-title {
+    font-size: 1.1rem;
+  }
+
   .nn-scientist-row {
     gap: 5px;
   }
@@ -630,6 +768,61 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 </style>
 
 <div class="nn-scientist-game" id="nnScientistGame">
+  <div class="nn-scientist-intro">
+    <p class="nn-scientist-intro-text">Adivina nuestra científica oculta siguiendo la misma dinámica de Wordle</p>
+    <button
+      class="nn-scientist-help-button"
+      id="nnScientistHelpButton"
+      type="button"
+      aria-label="Cómo jugar"
+      aria-haspopup="dialog"
+      aria-controls="nnScientistHelpModal"
+    >?</button>
+  </div>
+
+  <div class="nn-scientist-help-modal" id="nnScientistHelpModal" hidden>
+    <div
+      class="nn-scientist-help-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="nnScientistHelpTitle"
+    >
+      <button
+        class="nn-scientist-help-close"
+        id="nnScientistHelpClose"
+        type="button"
+        aria-label="Cerrar"
+      >×</button>
+
+      <h2 class="nn-scientist-help-title" id="nnScientistHelpTitle">Cómo jugar</h2>
+
+      <p>El objetivo es sencillo: adivina el nombre de nuestra científica oculta en un máximo de 5 intentos, siguiendo la misma mecánica de juegos como <a href="https://www.nytimes.com/games/wordle/index.html" target="_blank" rel="noopener noreferrer">Wordle</a> o <a href="https://lapalabradeldia.com/" target="_blank" rel="noopener noreferrer">La palabra del día</a>.</p>
+
+      <p>La científica aparecerá generalmente con un nombre y un apellido, escritos en su idioma original, tal y como se la conoce popularmente, sin tildes ni caracteres especiales. Por ejemplo, si tuvieras que adivinar a Emma Charlotte Duerre Watson (Hermione Granger para los amigos), tendrías que escribir Emma Watson. Para ayudarte, te proporcionamos hasta 4 pistas que podrás ir desbloqueando una a una.</p>
+
+      <p>En cada intento, sabrás de antemano cuántas palabras componen el nombre de la científica y el número de letras que tiene cada una. Puedes probar cualquier combinación de letras, en cualquier idioma o inventada, siempre que completes todas las casillas de cada una de las palabras.</p>
+
+      <p>Después de cada intento, el color de las casillas cambiará para indicarte cómo de cerca estás de acertar:</p>
+
+      <div class="nn-scientist-help-legend">
+        <div class="nn-scientist-help-legend-row">
+          <span class="nn-scientist-legend-box correct" aria-hidden="true"></span>
+          <span><strong>Verde:</strong> la letra está en esa palabra y está en la posición correcta.</span>
+        </div>
+        <div class="nn-scientist-help-legend-row">
+          <span class="nn-scientist-legend-box present" aria-hidden="true"></span>
+          <span><strong>Amarillo:</strong> la letra está en esa palabra, pero no está en la posición correcta; se encuentra en otro sitio.</span>
+        </div>
+        <div class="nn-scientist-help-legend-row">
+          <span class="nn-scientist-legend-box absent" aria-hidden="true"></span>
+          <span><strong>Gris:</strong> la letra no aparece en esa palabra.</span>
+        </div>
+      </div>
+
+      <p class="nn-scientist-help-warning"><strong>Atención:</strong> nombre y apellido se comprueban por separado. Una letra amarilla en el apellido indica que esta letra está en otra posición del apellido, no del nombre. Una letra gris solo descarta esa letra en esa palabra concreta.</p>
+    </div>
+  </div>
+
   <div class="nn-scientist-summary">
     <p class="nn-scientist-rules-main" id="nnScientistRules"></p>
 
@@ -737,6 +930,9 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   const MAX_ATTEMPTS = 5;
 
   const game = document.getElementById("nnScientistGame");
+  const helpButton = document.getElementById("nnScientistHelpButton");
+  const helpModal = document.getElementById("nnScientistHelpModal");
+  const helpClose = document.getElementById("nnScientistHelpClose");
   const board = document.getElementById("nnScientistBoard");
   const form = document.getElementById("nnScientistForm");
   const input = document.getElementById("nnScientistGuess");
@@ -755,6 +951,40 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   const scientistName = document.getElementById("nnScientistName");
   const bio = document.getElementById("nnScientistBio");
   const more = document.getElementById("nnScientistMore");
+
+  let previousBodyOverflow = "";
+
+  function openHelp() {
+    previousBodyOverflow = document.body.style.overflow;
+    helpModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    helpClose.focus();
+  }
+
+  function closeHelp() {
+    if (helpModal.hidden) {
+      return;
+    }
+
+    helpModal.hidden = true;
+    document.body.style.overflow = previousBodyOverflow;
+    helpButton.focus();
+  }
+
+  helpButton.addEventListener("click", openHelp);
+  helpClose.addEventListener("click", closeHelp);
+
+  helpModal.addEventListener("click", function (event) {
+    if (event.target === helpModal) {
+      closeHelp();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !helpModal.hidden) {
+      closeHelp();
+    }
+  });
 
 
   function getMadridCalendarDate() {
