@@ -123,7 +123,9 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
 .nn-scientist-help-dialog p {
   margin: 0 0 13px;
+  hyphens: auto;
   line-height: 1.55;
+  text-align: justify;
 }
 
 .nn-scientist-help-dialog a {
