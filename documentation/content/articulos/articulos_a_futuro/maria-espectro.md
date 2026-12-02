@@ -10,7 +10,7 @@ tags:
   - física
   - astronomía
   - óptica
-summary: ¿Y si te digo que con un tubo de cartón, cinta americana y un CD puedes construir uno de los instrumentos más importante en astronomía? Con motivo de la semana de la ciencia celebrada este mes de noviembre, hoy en napkin notes vemos cómo con materiales muy sencillos podemos construir un espectrógrafo casero. ¡Manos a la obra!
+summary: ¿Y si te digo que con un tubo de cartón, cinta americana y un CD puedes construir uno de los instrumentos más importantes en astronomía? Con motivo de la semana de la ciencia celebrada este mes de noviembre, hoy en napkin notes vemos cómo con materiales muy sencillos podemos construir un espectrógrafo casero. ¡Manos a la obra!
 image: images/maria-espectro/portada.jpeg
 certificate: false
 ---
@@ -20,9 +20,9 @@ certificate: false
 
 ## ¿Qué es y para qué sirve un espectrógrafo?
 
-Un espectrógrafo o espectrómetro óptico es un instrumento que permite descomponer la luz en sus diferentes longitudes de onda, obteniendo lo que conocemos como *espectro*. Las diferentes longitudes de onda de la luz son separadas mediante refracción en un prisma o mediante difracción mediante un rejilla de difracción (un CD o DVD en nuestro caso).
+Un espectrógrafo o espectrómetro óptico es un instrumento que permite descomponer la luz en sus diferentes longitudes de onda, obteniendo lo que conocemos como *espectro*. Las diferentes longitudes de onda de la luz son separadas mediante refracción en un prisma o difracción a través de un rejilla de difracción (un CD o DVD en nuestro caso).
 
-El espectro de la luz contiene información sobre los elementos químicos de la fuente. Digamos que cada elemento químico deja una especie de huella dactilar en el espectro. Incluso podemos representar la tabla periódica de los elementos utilizando los espectros de emisión (veáse la siguiente imagen). Al analizar las líneas que aparecen en él, podemos identificar qué elementos están presentes en una estrella o galaxia. Además, el espectro nos proporciona información sobre otras propiedades físicas, como la temperatura, la densidad o el movimiento del objeto mediante el efecto Doppler. Es, por tanto, un instrumento fundamental y muy empleado en astrofísica. Por ejemplo, el telescopio espacial Hubble cuenta con varios espectrógrafos diseñados para capturar luz de las galaxias desde el ultravioleta hasta el infrarrojo cercano.
+El espectro de la luz contiene información sobre los elementos químicos de la fuente. Digamos que cada elemento químico deja una especie de huella dactilar en el espectro. Incluso podemos representar la tabla periódica de los elementos utilizando los espectros de emisión (véase la imagen siguiente). Al analizar las líneas que aparecen en él, podemos identificar qué elementos están presentes en una estrella o galaxia. Además, el espectro nos proporciona información sobre otras propiedades físicas, como la temperatura, la densidad o el movimiento del objeto mediante el efecto Doppler. Es, por tanto, un instrumento fundamental y muy empleado en astrofísica. Por ejemplo, el telescopio espacial Hubble cuenta con varios espectrógrafos diseñados para capturar luz de las galaxias desde el ultravioleta hasta el infrarrojo cercano.
 
 <figure class="nn-article-figure">
     <img src="{static}/images/maria-espectro/quimicas_Salamanca.jpg"
@@ -68,6 +68,14 @@ Para montar nuestro espectrógrafo casero necesitaremos:
 <!-- AQUÍ INSERTAR FIGURA DIY-->
 ![Procedimiento para construir nuestro espectrógrafo casero.](/images/maria-espectro/DIY%20Spectroscope%20Craft%20and%20Spectra.png)
 
+<figure class="nn-article-figure">
+    <img src="{static}/images/maria-espectro/DIY Spectroscope Craft and Spectra.png"
+         alt="Procedimiento para construir nuestro espectrógrafo casero.">
+    <figcaption>
+        Figura 2. Materiales y procedimiento para construir un espectrógrafo casero utilizando un tubo de cartón y un fragmento de CD o DVD como red de difracción.
+    </figcaption>
+</figure>
+
 ¡Manos a la obra!
 
 Primero, retiraremos la capa reflectante del CD o DVD con ayuda de cinta americana, hasta dejar una parte transparente por la que pueda pasar la luz. Después, recortaremos un pequeño fragmento del disco. A continuación, en uno de los extremos del tubo de cartón, cortaremos un pequeño rectángulo que servirá como ventana de observación. Colocaremos el fragmento de CD o DVD sobre esta abertura y lo fijaremos con cinta americana. El CD o DVD actúa como red de difracción gracias a las pequeñísimas muescas que hay en su superficie.
@@ -81,7 +89,15 @@ Ahora toca experimentar. Prueba con diferentes fuentes de luz: la pantalla del m
 **¡Importante!** Nunca mires directamente al Sol a través del espectrógrafo. Si quieres experimentar con luz solar, utiliza únicamente luz reflejada y evita apuntar el instrumento directamente hacia el Sol.
 
 <!-- AQUÍ INSERTAR FIGURA ESPECTROS-->
-![Diferentes espectros a través del espectrógrafo casero. De arriba hacia abajo: el espectro con las líneas de emisión emitidas por una luz fluorescente, el espectro RGB de la pantalla del móvil y el espectro contínuo de una bombilla LED.](/images/maria-espectro/espectros.jpeg)
+![Diferentes espectros a través del espectrógrafo casero. De arriba hacia abajo: el espectro con las líneas de emisión emitidas por una luz fluorescente, el espectro RGB de la pantalla del móvil y el espectro continuo de una bombilla LED.](/images/maria-espectro/espectros.jpeg)
+
+<figure class="nn-article-figure">
+    <img src="{static}/images/maria-espectro/espectros.jpeg"
+         alt="Diferentes espectros observados a través del espectrógrafo casero. De arriba abajo, espectros de distintas fuentes de luz.">
+    <figcaption>
+        Figura 3. Diferentes espectros observados con el espectrógrafo casero. Se muestran los espectros obtenidos al observar distintas fuentes de luz, entre ellas una lámpara fluorescente, una pantalla y una bombilla LED.
+    </figcaption>
+</figure>
 
 Fijaos en que, si observamos la luz emitida por un tubo fluorescente, veremos varias líneas de emisión discretas, características de los gases que contiene. Si observamos una pantalla, como la del ordenador o la del teléfono móvil, encontraremos tres bandas de colores: rojo, verde y azul. ¡Son los colores que utilizan los píxeles de nuestras pantallas para formar todas las imágenes que vemos! Por último, si observamos la luz de una bombilla LED blanca o la luz solar, encontraremos un espectro mucho más continuo.
 
