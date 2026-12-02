@@ -41,8 +41,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 .nn-scientist-rules-main,
-.nn-scientist-rules-structure,
-.nn-scientist-rules-accents {
+.nn-scientist-rules-structure {
   margin: 0;
   color: var(--nn-muted);
   line-height: 1.35;
@@ -62,12 +61,6 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   font-size: .82rem;
 }
 
-.nn-scientist-rules-accents {
-  grid-column: 1 / -1;
-  grid-row: 3;
-  font-size: .78rem;
-}
-
 .nn-scientist-hint-box {
   display: contents;
 }
@@ -78,7 +71,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
 .nn-scientist-hint-button {
   grid-column: 2;
-  grid-row: 4;
+  grid-row: 3;
   padding: 5px 11px;
   border: 1px solid var(--nn-red);
   border-radius: 999px;
@@ -101,7 +94,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
 .nn-scientist-hint-text {
   grid-column: 1 / -1;
-  grid-row: 5;
+  grid-row: 4;
   margin: 2px 0 0;
   padding: 8px 10px;
   border-left: 2px solid var(--nn-red);
@@ -117,7 +110,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 .nn-scientist-legend {
   grid-column: 1;
-  grid-row: 4;
+  grid-row: 3;
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
@@ -570,7 +563,6 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   }
 
   .nn-scientist-rules-structure,
-  .nn-scientist-rules-accents,
   .nn-scientist-hint-text {
     font-size: .76rem;
   }
@@ -620,7 +612,6 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     </div>
 
     <p class="nn-scientist-rules-structure" id="nnScientistStructure"></p>
-    <p class="nn-scientist-rules-accents" id="nnScientistAccents">No tildes</p>
 
     <div class="nn-scientist-legend" aria-label="Leyenda de colores">
       <span class="nn-scientist-legend-item">
@@ -849,7 +840,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     answerWords.length +
     (answerWords.length === 1 ? " palabra" : " palabras");
 
-  structure.textContent = formatStructure();
+  structure.textContent = formatStructure() + " · No tildes";
 
   input.placeholder = wordLengths
     .map(function (length) {
@@ -866,7 +857,11 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     const boardWidth = board.clientWidth || Math.min(window.innerWidth || 800, 780);
     const spacesWidth = Math.max(0, answerWords.length - 1) * (isMobile ? 8 : 15);
     const gapsWidth = Math.max(0, totalLetters - answerWords.length) * (isMobile ? 2 : 4);
-    const available = Math.max(160, boardWidth - 24 - spacesWidth - gapsWidth);
+    const horizontalSafety = isMobile ? 64 : 32;
+    const available = Math.max(
+      160,
+      boardWidth - horizontalSafety - spacesWidth - gapsWidth
+    );
     const minimum = isMobile ? 12 : 18;
 
     return Math.max(minimum, Math.min(42, Math.floor(available / totalLetters)));
