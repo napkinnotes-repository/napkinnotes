@@ -705,7 +705,13 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     align-items: flex-start;
   }
 
+  .nn-scientist-help-modal {
+    padding: 38px 14px;
+  }
+
   .nn-scientist-help-dialog {
+    max-height: 78vh;
+    max-height: 78dvh;
     padding: 22px 18px;
   }
 
