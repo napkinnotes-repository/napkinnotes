@@ -875,7 +875,6 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   const wordLengths = answerWords.map(function (word) {
     return word.length;
   });
-  const answerLetters = answerWords.join("");
 
   const storageKey =
     "nn_scientist_" + activationDate + "_" + scientistKey;
@@ -1036,25 +1035,25 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     };
   }
 
-  function scoreGuess(guessLetters) {
-    const states = new Array(answerLetters.length).fill("absent");
+  function scoreWord(guessWord, answerWord) {
+    const states = new Array(answerWord.length).fill("absent");
     const remaining = Object.create(null);
 
-    for (let i = 0; i < answerLetters.length; i++) {
-      if (guessLetters[i] === answerLetters[i]) {
+    for (let i = 0; i < answerWord.length; i++) {
+      if (guessWord[i] === answerWord[i]) {
         states[i] = "correct";
       } else {
-        const letter = answerLetters[i];
+        const letter = answerWord[i];
         remaining[letter] = (remaining[letter] || 0) + 1;
       }
     }
 
-    for (let i = 0; i < guessLetters.length; i++) {
+    for (let i = 0; i < guessWord.length; i++) {
       if (states[i] === "correct") {
         continue;
       }
 
-      const letter = guessLetters[i];
+      const letter = guessWord[i];
 
       if (remaining[letter] > 0) {
         states[i] = "present";
@@ -1065,6 +1064,16 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     return states;
   }
 
+  function scoreGuess(guess) {
+    const guessWords = guess.split(" ");
+
+    return answerWords.reduce(function (states, answerWord, wordIndex) {
+      return states.concat(
+        scoreWord(guessWords[wordIndex] || "", answerWord)
+      );
+    }, []);
+  }
+
   function paintRow(rowIndex, guess, animate) {
     const row = board.querySelector('[data-row="' + rowIndex + '"]');
 
@@ -1073,7 +1082,7 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
     }
 
     const letters = guess.replace(/ /g, "");
-    const scores = scoreGuess(letters);
+    const scores = scoreGuess(guess);
     const cells = row.querySelectorAll(".nn-scientist-cell");
 
     cells.forEach(function (cell, index) {
