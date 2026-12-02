@@ -548,6 +548,8 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 
 .nn-scientist-project-credits p:not(.nn-scientist-project-credits-title) {
   margin: 2px 0;
+  padding-left: 18px;
+  text-align: left;
 }
 
 .nn-scientist-project-credits a {
