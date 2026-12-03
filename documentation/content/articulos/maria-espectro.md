@@ -4,7 +4,6 @@ author: María Pérez Garrote
 date: 2026-12-03 
 layout: articles
 status: published 
-slug: prueba-maria
 category: Física 
 tags:  
   - física
