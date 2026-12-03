@@ -13,7 +13,7 @@ window.NN_SCIENTISTS = {
   "sci-000a": {
     answer: "NAPKIN NOTES",
     fullName: "Napkin notes - Científica de la semana",
-    image: "/pages/cientifica_del_mes/imagenes/Logo(2).jpg", // Imagen propia
+    image: "/pages/cientifica_del_mes/imagenes/logo_1(1).png", // Imagen propia
     imageCredit: "Imagen propia de Napkin Notes",
     bio: "Napkin Notes es una pequeña revista nacida de un grupo de amigos curiosos, fans profesionales de las preguntas improbables y expertos en cálculos relámpago ejecutados lo mismo en una computadora que en una servilleta. Nuestro propósito es simple: pasarla bien mientras descubrimos cómo las matemáticas y la física nos revelan esos misterios cotidianos que nunca nos atrevimos a googlear.",
     url: "https://napkinnotes.es/",
