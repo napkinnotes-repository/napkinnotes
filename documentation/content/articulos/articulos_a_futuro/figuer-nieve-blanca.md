@@ -75,10 +75,8 @@ Pero con esto solo hemos resuelto la mitad del misterio. Ya sabemos por qué no 
 </figure>
 
 Para entenderlo tenemos que recordar que la luz del Sol, aunque a nuestros ojos nos parezca blanca, está formada por una mezcla de diferentes colores. Los mismos que podemos observar cuando esa luz se separa en los colores del arcoíris. Cuando la luz solar llega a la nieve, todos esos colores comienzan a recorrer aquel laberinto de cristales de hielo y aire. Aunque no todos se comportan exactamente igual, la nieve dispersa de forma muy eficaz la luz de prácticamente todo el espectro visible y, además, el hielo absorbe relativamente poca luz en esas longitudes de onda (¡claro el hielo es prácticamente transparente!). Esto hace que una gran parte de la luz que vuelve a salir de la nieve conserve una mezcla de colores bastante parecida a la que tenía cuando llegó.
-
 Y como nuestros ojos interpretan esa mezcla de colores como luz blanca, vemos la nieve blanca.
 
-De hecho, podéis comprobarlo con algo tan sencillo como coger un puñado de nieve y dejar que se derrita entre las manos. Poco a poco, los cristales desaparecen, los espacios de aire dejan de separar unos fragmentos de hielo de otros y aquella pequeña montaña blanca acaba convirtiéndose en unas cuantas gotas de agua transparente. Las moléculas siguen siendo las mismas. Lo único que ha cambiado es cómo están dispuestas y, con ello, la manera en la que la luz se encuentra con ellas.
 
 ## Un mundo cubierto de blanco
 
