@@ -13,15 +13,13 @@ window.NN_SCIENTISTS = {
   "sci-000a": {
     answer: "NAPKIN NOTES",
     fullName: "Napkin notes - Científica de la semana",
-    image: "/pages/cientifica_del_mes/imagenes/gretel-1.avif", // Imagen propia
+    image: "/pages/cientifica_del_mes/imagenes/Logo(2).jpg", // Imagen propia
     imageCredit: "Imagen propia de Napkin Notes",
-    bio: "Nuestra científica de hoy no es Gretel y en el enlace web es el de Marie Curie porque no tengo ganas de preparar otra cosa, las pistas son las de Hipatia ",
-    url: "https://es.wikipedia.org/wiki/Marie_Curie",
+    bio: "Napkin Notes es una pequeña revista nacida de un grupo de amigos curiosos, fans profesionales de las preguntas improbables y expertos en cálculos relámpago ejecutados lo mismo en una computadora que en una servilleta. Nuestro propósito es simple: pasarla bien mientras descubrimos cómo las matemáticas y la física nos revelan esos misterios cotidianos que nunca nos atrevimos a googlear.",
+    url: "https://napkinnotes.es/",
     pista: [
-      "Filósofa y matemática de la Antigüedad.",
-      "Vivió en Alejandría.",
-      "Su nombre contiene 4 vocales y 3 consonantes.",
-      "Hay 2 vocales diferentes que aparecen repetidas."
+      "Gran revista.",
+      "En Español",
     ]
   },
 
