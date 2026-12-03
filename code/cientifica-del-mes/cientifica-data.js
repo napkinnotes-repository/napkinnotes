@@ -11,8 +11,8 @@
 
 window.NN_SCIENTISTS = {
   "sci-000a": {
-    answer: "NAPKIN NOTES A",
-    fullName: "Napkin notes - primera prueba",
+    answer: "NAPKIN NOTES",
+    fullName: "Napkin notes - Científica de la semana",
     image: "/pages/cientifica_del_mes/imagenes/gretel-1.avif", // Imagen propia
     imageCredit: "Imagen propia de Napkin Notes",
     bio: "Nuestra científica de hoy no es Gretel y en el enlace web es el de Marie Curie porque no tengo ganas de preparar otra cosa, las pistas son las de Hipatia ",
@@ -26,7 +26,7 @@ window.NN_SCIENTISTS = {
   },
 
   "sci-000b": {
-    answer: "NAPKIN NOTES B",
+    answer: "NAPKIN NOTES",
     fullName: "Napkin notes - segunda prueba",
     image: "/pages/cientifica_del_mes/imagenes/paz(2).jpg", // Imagen propia
     imageCredit: "Imagen propia de Napkin Notes",
