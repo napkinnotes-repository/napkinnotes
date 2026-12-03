@@ -30,6 +30,14 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
   box-sizing: border-box;
 }
 
+.nn-scientist-brand-logo {
+  display: block;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 8px;
+  object-fit: contain;
+}
+
 .nn-scientist-intro {
   display: flex;
   align-items: center;
@@ -703,6 +711,11 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 }
 
 @media (max-width: 620px) {
+  .nn-scientist-brand-logo {
+    width: 84px;
+    height: 84px;
+  }
+
   .nn-scientist-intro {
     align-items: flex-start;
   }
@@ -776,6 +789,14 @@ Image: pages/cientifica_del_mes/imagenes/servilleta_cientifica.jpeg
 </style>
 
 <div class="nn-scientist-game" id="nnScientistGame">
+  <img
+    class="nn-scientist-brand-logo"
+    src="/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png"
+    alt="Logo de Científica de la semana"
+    width="110"
+    height="110"
+  >
+
   <div class="nn-scientist-intro">
     <p class="nn-scientist-intro-text">Adivina nuestra científica oculta siguiendo la misma dinámica de Wordle</p>
     <button
