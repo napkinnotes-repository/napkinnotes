@@ -18,8 +18,8 @@ window.NN_SCIENTISTS = {
     bio: "Napkin Notes es una pequeña revista nacida de un grupo de amigos curiosos, fans profesionales de las preguntas improbables y expertos en cálculos relámpago ejecutados lo mismo en una computadora que en una servilleta. Nuestro propósito es simple: pasarla bien mientras descubrimos cómo las matemáticas y la física nos revelan esos misterios cotidianos que nunca nos atrevimos a googlear.",
     url: "https://napkinnotes.es/",
     pista: [
-      "Gran revista.",
-      "En Español",
+      "Gran revista de divulgacion de ciencia.",
+      "Ciencia en español",
     ]
   },
 
