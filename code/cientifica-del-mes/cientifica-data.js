@@ -19,9 +19,9 @@ window.NN_SCIENTISTS = {
     url: "https://napkinnotes.es/",
     pista: [
       "Gran revista de divulgacion de ciencia.",
-      "Ciencia en español",
-      "Ciencia que cabe en una \"servilleta\"",
-      "Con unas \"notas\" de humor",
+      "Ciencia en español.",
+      "Ciencia que cabe en una \"servilleta\".",
+      "Con unas \"notas\" de humor.",
     ]
   },
 
