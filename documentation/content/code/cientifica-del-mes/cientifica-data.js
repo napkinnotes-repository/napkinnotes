@@ -27,16 +27,16 @@ window.NN_SCIENTISTS = {
 
   "sci-000b": {
     answer: "NAPKIN NOTES",
-    fullName: "Napkin notes - segunda prueba",
-    image: "/pages/cientifica_del_mes/imagenes/paz(2).jpg", // Imagen propia
+    fullName: "Napkin notes - Científica de la semana",
+    image: "/pages/cientifica_del_mes/imagenes/logo_1(1).png", // Imagen propia
     imageCredit: "Imagen propia de Napkin Notes",
-    bio: "Nuestra científica de hoy no es Paz y en el enlace web es el del su colegio, las pistas son las de tambien ",
-    url: "https://es.wikipedia.org/wiki/Maria_Montessori",
+    bio: "Napkin Notes es una pequeña revista nacida de un grupo de amigos curiosos, fans profesionales de las preguntas improbables y expertos en cálculos relámpago ejecutados lo mismo en una computadora que en una servilleta. Nuestro propósito es simple: pasarla bien mientras descubrimos cómo las matemáticas y la física nos revelan esos misterios cotidianos que nunca nos atrevimos a googlear.",
+    url: "https://napkinnotes.es/",
     pista: [
-      "Revolucionó la educación infantil con un método educativo que lleva su apellido.",
-      "Su nombre es muy popular.",
-      "La 6ª y la 7ª letra del apellido coinciden, es una consonante repetida.",
-      "Su apellido da nombre a colegios de todo el mundo."
+      "Gran revista de divulgacion de ciencia.",
+      "Ciencia en español.",
+      "Ciencia que cabe en una \"servilleta\".",
+      "Con unas \"notas\" de humor.",
     ]
   },
 
