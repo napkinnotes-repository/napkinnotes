@@ -4833,7 +4833,8 @@ a.nn-squad-hero__metric {
 }
 
 .site-nav__instagram,
-.site-mobile-instagram {
+.site-mobile-instagram,
+.site-mobile-scientist {
   display: none;
 }
 
@@ -4864,7 +4865,8 @@ a.nn-squad-hero__metric {
     width: 210px;
   }
 
-  .site-nav__instagram {
+  .site-nav__instagram,
+  .site-nav__scientist {
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
@@ -4879,15 +4881,24 @@ a.nn-squad-hero__metric {
     transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
   }
 
-  .site-nav__instagram:hover {
+  .site-nav__instagram:hover,
+  .site-nav__scientist:hover {
     transform: translateY(-1px);
     border-color: rgba(196, 154, 102, 0.55);
     background: #f8ecdf;
     color: var(--richcarmine) !important;
   }
 
-  .site-nav__instagram::after {
+  .site-nav__instagram::after,
+  .site-nav__scientist::after {
     display: none !important;
+  }
+
+  .site-nav__scientist img {
+    display: block;
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
   }
 }
 
@@ -4917,7 +4928,8 @@ a.nn-squad-hero__metric {
 
 @media (max-width: 980px) {
   .site-nav__instagram,
-  .site-nav__x {
+  .site-nav__x,
+  .site-nav__scientist {
     display: none !important;
   }
 
@@ -4931,7 +4943,8 @@ a.nn-squad-hero__metric {
   }
 
   .site-mobile-instagram,
-  .site-mobile-x {
+  .site-mobile-x,
+  .site-mobile-scientist {
     display: inline-flex !important;
     align-items: center;
     justify-content: center;
@@ -4946,7 +4959,8 @@ a.nn-squad-hero__metric {
   }
 
   .site-mobile-instagram:hover,
-  .site-mobile-x:hover {
+  .site-mobile-x:hover,
+  .site-mobile-scientist:hover {
     background: #f8ecdf;
     color: var(--richcarmine) !important;
   }
@@ -4960,6 +4974,48 @@ a.nn-squad-hero__metric {
     box-sizing: border-box;
     width: min(210px, calc(100vw - 128px)) !important;
     min-width: 0 !important;
+  }
+
+  .site-search-row--with-scientist .site-search input {
+    width: min(190px, calc(100vw - 172px)) !important;
+  }
+
+  .site-mobile-scientist img {
+    display: block;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+  }
+}
+
+.nn-player-card__link--scientist {
+  gap: 7px;
+}
+
+.nn-player-card__link--scientist img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+@media (min-width: 981px) {
+  .site-search-row--with-scientist .site-search input {
+    width: 170px;
+    min-width: 170px;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1120px) {
+  .site-search-row--with-scientist .site-search input {
+    width: 72px;
+    min-width: 72px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .site-header__inner--with-scientist .site-nav__list {
+    gap: 7px;
   }
 }
 

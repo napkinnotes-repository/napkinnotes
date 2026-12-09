@@ -1,3 +1,9 @@
+{% set scientist_page = namespace(url=false) %}
+{% for candidate_page in pages|default([]) %}
+    {% if candidate_page.slug == "cientifica_de_la_semana" and candidate_page.status == "published" %}
+        {% set scientist_page.url = candidate_page.url %}
+    {% endif %}
+{% endfor %}
 <!DOCTYPE html>
 <html lang="{{ DEFAULT_LANG }}">
     <head>
@@ -10,7 +16,7 @@
         {% include '_includes/minify_css.html' with context %}
         {% else %}
         <link rel="stylesheet" type="text/css" href="{{ SITEURL }}/theme/css/elegant.prod.9e9d5ce754.css" media="screen">
-        <link rel="stylesheet" type="text/css" href="{{ SITEURL }}/theme/css/custom.css?v=20261104-news-popover2" media="screen">
+        <link rel="stylesheet" type="text/css" href="{{ SITEURL }}/theme/css/custom.css?v=20261209-scientist-ready" media="screen">
         {% endif %}
         {% endblock head_links %}
 
@@ -83,7 +89,7 @@
     <body>
         <div class="site-shell">
             <header class="site-header">
-                <div class="site-header__inner">
+                <div class="site-header__inner{% if scientist_page.url %} site-header__inner--with-scientist{% endif %}">
                     <a class="site-brand" href="{% if SITEURL %}{{ SITEURL }}{% else %}/{% endif %}">
                              <img class="site-brand__logo" src="{{ SITEURL }}/images/Logo.jpg" alt="Logo de Napkin Notes">
                              <span class="site-brand__name">{{ SITENAME }}</span>
@@ -134,10 +140,19 @@
                 📱
             </a>
         </li>
+        {% if scientist_page.url %}
+        <li class="site-nav__social-item">
+            <a class="site-nav__scientist"
+               href="{{ SITEURL }}/{{ scientist_page.url }}"
+               aria-label="Jugar a Científica de la semana">
+                <img src="{{ SITEURL }}/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png" alt="">
+            </a>
+        </li>
+        {% endif %}
     </ul>
 </nav>
 
-                    <div class="site-search-row">
+                    <div class="site-search-row{% if scientist_page.url %} site-search-row--with-scientist{% endif %}">
     <a class="site-mobile-instagram"
        href="https://www.instagram.com/napk.innotes"
        target="_blank"
@@ -159,6 +174,14 @@
        aria-label="Descargar la app de Napkin Notes en Google Play">
         📱
     </a>
+
+    {% if scientist_page.url %}
+    <a class="site-mobile-scientist"
+       href="{{ SITEURL }}/{{ scientist_page.url }}"
+       aria-label="Jugar a Científica de la semana">
+        <img src="{{ SITEURL }}/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png" alt="">
+    </a>
+    {% endif %}
 </div>
                 </div>
             </header>

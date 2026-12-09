@@ -336,6 +336,13 @@
         Ver artículos
     </a>
     {% endif %}
+
+    {% if scientist_page.url and author_name in ["Paz Albares Vicente", "David Figueruelo Hernán"] %}
+    <a class="nn-player-card__link nn-player-card__link--scientist" href="{{ SITEURL }}/{{ scientist_page.url }}">
+        <img src="{{ SITEURL }}/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png" alt="">
+        Científica de la semana
+    </a>
+    {% endif %}
 </div>
                 </div>
             </div>
