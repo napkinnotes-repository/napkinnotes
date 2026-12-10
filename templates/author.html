@@ -12,13 +12,26 @@ Artículos escritos por {{ author }} en {{ SITENAME|striptags|e }}.
 <div class="container-archives">
 
 {% set author_data = AUTHORS.get(author|string) %}
-
+{% set author_name = author|string %}
 <section class="nn-author-hero">
   <div class="nn-author-hero__inner">
     <div class="nn-author-hero__text">
       <div class="nn-kicker">Autor</div>
 
-      <h1 class="nn-author-hero__title">{{ author }}</h1>
+      <div class="nn-author-hero__heading">
+  <h1 class="nn-author-hero__title">{{ author }}</h1>
+
+  {% if scientist_page.url and
+        (author_name == "Paz Albares Vicente" or
+         author_name == "David Figueruelo Hernán") %}
+  <a class="nn-author-hero__scientist"
+     href="{{ SITEURL }}/{{ scientist_page.url }}">
+    <img src="{{ SITEURL }}/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png"
+         alt="">
+    <span>Científica de la semana</span>
+  </a>
+  {% endif %}
+</div>
 
       {% if author_data and author_data.blurb %}
       <div class="nn-author-hero__subtitle">
