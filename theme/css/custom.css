@@ -5545,3 +5545,47 @@ a.nn-squad-hero__metric {
     font-size: 0.74rem;
   }
 }
+.nn-author-hero__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+
+.nn-author-hero__heading .nn-author-hero__title {
+  margin: 0;
+}
+
+.nn-author-hero__scientist {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: #fbf5ee;
+  color: var(--richcarmine) !important;
+  font-family: "Inter", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none !important;
+}
+
+.nn-author-hero__scientist img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.nn-author-hero__scientist:hover {
+  transform: translateY(-1px);
+  background: #fff;
+}
+
+@media (max-width: 760px) {
+  .nn-author-hero__heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
