@@ -24,6 +24,7 @@ noticias:
 
   - fecha: "2026-12-10"
     titulo: "Lanzamiento de Científica de la Semana"
+    link: "https://napkinnotes.es/cientifica_de_la_semana"
     texto: >-
       Os traemos un nuevo juego para ir descubriendo a las mujeres científicas
       de la historia. Cada semana tendréis que adivinar quién está detrás de
