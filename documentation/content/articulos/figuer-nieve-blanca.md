@@ -1,7 +1,7 @@
 ---
 title: "¿Por qué la nieve es blanca si el agua es transparente?"
 author: David Figueruelo Hernán
-date: 2026-11-10
+date: 2026-12-10
 layout: articles
 status: published
 category: Física
