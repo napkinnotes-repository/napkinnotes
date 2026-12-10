@@ -308,16 +308,16 @@ AUTHORS = {
 
 AUTHOR_TOP_FIXED = [
     "Duvier Suárez Fontanella",
+    "David Figueruelo Hernán",
+    "Gretel Quintero Angulo",
 ]
 
 AUTHOR_TOP_DYNAMIC = [
-    "Gretel Quintero Angulo",
-    "David Figueruelo Hernán",
     "Gabriel Sánchez Pérez",
+    "Paz Albares Vicente",
 ]
 
 AUTHOR_BOTTOM_DYNAMIC = [
-    "Paz Albares Vicente",
     "María Pérez Garrote",
     "Ruchika",
     "David Barba González",
