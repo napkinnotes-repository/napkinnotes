@@ -23,7 +23,7 @@ Esta mañana, tras despertarme, antes de abrir las cortinas sentí que había al
 
 Había nevado. La primera nevada del año. Pero no había sido una de esas nevadas tímidas que apenas consiguen cubrir los tejados antes de desaparecer, no. Anoche hubo una nevada de verdad, de esas que entierran los caminos bajo centímetros y centímetros de nieve, que borran los límites entre el parterre y la calle, que cubren los árboles y los tejados hasta convertirlo todo en un inmenso paisaje blanco. 
 
-Durante unos instantes me quedé mirando. Me eesultaba curioso cómo algo tan sencillo podía transformar por completo el paisaje desde mi ventana. Los árboles seguían siendo los mismos, las casas no se habían movido y, sin embargo, todo parecía diferente. Como si alguien hubiera decidido borrar los colores del mundo durante la noche y enterrarlos bajo un blanco puro.
+Durante unos instantes me quedé mirando. Me resultaba curioso cómo algo tan sencillo podía transformar por completo el paisaje desde mi ventana. Los árboles seguían siendo los mismos, las casas no se habían movido y, sin embargo, todo parecía diferente. Como si alguien hubiera decidido borrar los colores del mundo durante la noche y enterrarlos bajo un blanco puro.
 
 Siendo la primera nevada desde hace meses, me decidí a salir al jardín. La nieve crujía bajo mis pies y cada paso dejaba una huella profunda en aquella superficie que, hasta hace unos segundos, estaba intacta. Me agaché, cogí un puñado entre las manos y, sin pensármelo demasiado, acabé dejándome caer de espaldas sobre ella. Allí me quedé un momento, mirando al cielo, rodeado de aquel frío que se colaba por la ropa y de ese silencio acolchado que hay después de una gran nevada. Pero hubo algo que me sacó de esa tranquilidad: era blanca.
 
