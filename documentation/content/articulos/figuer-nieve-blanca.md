@@ -3,8 +3,7 @@ title: "¿Por qué la nieve es blanca si el agua es transparente?"
 author: David Figueruelo Hernán
 date: 2026-11-10
 layout: articles
-slug: prueba-figuer
-status: hidden
+status: published
 category: Física
 tags:
   - nieve
