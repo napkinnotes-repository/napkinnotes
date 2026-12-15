@@ -85,7 +85,7 @@ Sin embargo, la historia no terminó con una victoria absoluta para los fractale
 
 Hoy en día, la comunidad científica coincide en que el análisis fractal no es un arma infalible para autenticar obras de arte. Sin embargo, combinado con estudios químicos o con el criterio de los historiadores del arte, se ha convertido en una herramienta valiosa para detectar falsificaciones. Porque aunque cualquiera pueda lanzar pintura sobre un lienzo, falsificar a mano alzada la huella matemática que Pollock perfeccionó a lo largo de su carrera es más difícil de lo que parece a simple vista.
 
-Con este artículo damos por finalizadas las entregas sobre fractales. Desde *Napkin Notes* esperamos que os hayan parecido interesantes. Si te han llamado la atención el arte y las pinturas de Pollock, tú también puedes intentar crear tu propia obra con una firma fractal única a través de sitios web como [JacksonPollock.org](https://www.jacksonpollock.org/) (proyecto artístico de Miltos Manetas, 2003). ¡Nos vemos en la próxima servilleta!
+Con este artículo damos por finalizadas las entregas sobre fractales, desde *Napkin Notes* esperamos que os hayan parecido interesantes. Y si te han llamado la atención el arte y las pinturas de Pollock, tú también puedes intentar crear tu propia obra con una firma fractal única a través de sitios web como [JacksonPollock.org](https://www.jacksonpollock.org/) (proyecto artístico de Miltos Manetas, 2003). ¡Nos vemos en la próxima servilleta!
 
 
 
