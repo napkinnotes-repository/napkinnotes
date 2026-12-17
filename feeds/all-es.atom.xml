@@ -1,5 +1,177 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Napkin Notes</title><link href="https://napkinnotes.es/" rel="alternate"/><link href="https://napkinnotes.es/feeds/all-es.atom.xml" rel="self"/><id>https://napkinnotes.es/</id><updated>2026-12-10T00:00:00+01:00</updated><entry><title>¿Por qué la nieve es blanca si el agua es transparente?</title><link href="https://napkinnotes.es/por-que-la-nieve-es-blanca-si-el-agua-es-transparente" rel="alternate"/><published>2026-12-10T00:00:00+01:00</published><updated>2026-12-10T00:00:00+01:00</updated><author><name>David Figueruelo Hernán</name></author><id>tag:napkinnotes.es,2026-12-10:/por-que-la-nieve-es-blanca-si-el-agua-es-transparente</id><summary type="html">&lt;p&gt;El agua es transparente. El hielo también. Entonces, ¿por qué cuando nieva todo se vuelve&amp;nbsp;blanco?&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Napkin Notes</title><link href="https://napkinnotes.es/" rel="alternate"/><link href="https://napkinnotes.es/feeds/all-es.atom.xml" rel="self"/><id>https://napkinnotes.es/</id><updated>2026-12-17T00:00:00+01:00</updated><entry><title>Detectando falsificaciones… ¿con ayuda de fractales? (La rebelión de los fractales III)</title><link href="https://napkinnotes.es/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-iii" rel="alternate"/><published>2026-12-17T00:00:00+01:00</published><updated>2026-12-17T00:00:00+01:00</updated><author><name>Paz Albares Vicente</name></author><id>tag:napkinnotes.es,2026-12-17:/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-iii</id><summary type="html">&lt;p&gt;¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, los fractales han ayudado también a destapar casos de fraude artístico; en esta servilleta te contamos cómo. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson&amp;nbsp;Pollock.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#la-huella-fractal-de-pollock"&gt;La huella fractal de&amp;nbsp;Pollock&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#la-evolucion-de-una-firma-matematica"&gt;La evolución de una firma&amp;nbsp;matemática&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#un-pollock-autentico-o-falso"&gt;Un Pollock, ¿auténtico o&amp;nbsp;falso?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#conclusiones"&gt;Conclusiones&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#referencias"&gt;Referencias&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;p&gt;Jackson Pollock (1912-1956) fue un pintor estadounidense de mediados del siglo &lt;span class="caps"&gt;XX&lt;/span&gt; considerado uno de los máximos representantes del expresionismo abstracto. Fue una figura destacada de la corriente artística del &lt;em&gt;action painting&lt;/em&gt; (pintura de acción) y se hizo famoso por revolucionar el arte moderno con su nueva técnica del &lt;em&gt;dripping&lt;/em&gt; (goteo). En lugar de utilizar el pincel de manera tradicional, Pollock colocaba los lienzos directamente en el suelo y dejaba caer, salpicaba o derramaba pintura sobre ellos utilizando palos, pinceles endurecidos o recipientes agujereados. Estas nuevas técnicas daban lugar a composiciones abstractas formadas por numerosas líneas, salpicaduras y ramificaciones que se entrelazaban entre sí, creando estructuras de gran complejidad visual. Estas formas, aparentemente caóticas, presentan patrones que pueden observarse a diferentes escalas, lo que ha despertado el interés por estudiar sus obras desde el punto de vista de la geometría&amp;nbsp;fractal.&lt;/p&gt;
+&lt;p&gt;En las &lt;em&gt;napkins&lt;/em&gt; anteriores vimos cómo &lt;a href="https://napkinnotes.es/la-rebelion-de-los-fractales-i-y-si-las-dimensiones-tuvieran-decimales"&gt;construir un fractal clásico&lt;/a&gt; y cómo &lt;a href="https://napkinnotes.es/la-rebelion-de-los-fractales-i-i-crea-tu-propio-fractal-y-descubre-su-dimension"&gt;jugar con sus dimensiones no enteras&lt;/a&gt;. En esta tercera entrega nos centraremos en lo que ocurre cuando nuestra mirada matemática analiza los lienzos de Pollock e intenta atrapar su firma. Pero antes de continuar, detengámonos un momento para observar al artista y su&amp;nbsp;obra:&lt;/p&gt;
+&lt;figure class="nn-article-figure" id="fig-1"&gt;
+  &lt;img src="https://napkinnotes.es/images/paz-fractalIII/fig1.jpeg" alt="Jackson Pollock working on a painting"&gt;
+  &lt;figcaption&gt;
+    Figura 1. Rudy Burckhardt. &lt;em&gt;Jackson Pollock working on a painting&lt;/em&gt;, 1950. Jackson Pollock and Lee Krasner papers, circa 1914-1984. &lt;a href="https://www.si.edu/object/jackson-pollock-working-painting:AAADCD_item_3910"&gt;Archives of American Art, Smithsonian Institution&lt;/a&gt;.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure class="nn-article-figure" id="fig-2"&gt;
+  &lt;img src="https://napkinnotes.es/images/paz-fractalIII/fig2a.jpeg" alt="Number 1A"&gt;
+  &lt;figcaption&gt;
+    Figura 2. Jackson Pollock. &lt;em&gt;Number 1A, 1948&lt;/em&gt;, 1948. &lt;a href="https://www.moma.org/collection/works/78699"&gt;MoMA, New York&lt;/a&gt;. ©Pollock-Krasner Foundation/&lt;span class="caps"&gt;ARS&lt;/span&gt;. Una de las obras más representativas y reconocidas del artista, pertenece a la colección permanente del MoMA.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;figure class="nn-article-figure" id="fig-3"&gt;
+  &lt;img src="https://napkinnotes.es/images/paz-fractalIII/fig2b.jpeg" 
+  alt="Blue Poles"&gt;
+  &lt;figcaption&gt;
+    Figura 3. Jackson Pollock. &lt;em&gt;Blue Poles: Number 11, 1952&lt;/em&gt;, 1952. &lt;a href="https://bluepoles.nga.gov.au/artwork/blue-poles/"&gt;National Gallery of Australia&lt;/a&gt;. ©Pollock-Krasner Foundation/&lt;span class="caps"&gt;ARS&lt;/span&gt;. Adquirida en 1973 por 1.3 millones de dólares australianos de la época (\(\sim\) 2M de dólares estadounidenses), en 2022 su valor estimado superaba los 500 millones de &lt;span class="caps"&gt;AUD&lt;/span&gt;, según el National Museum of Australia.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id="la-huella-fractal-de-pollock"&gt;La huella fractal de Pollock&lt;a class="headerlink" href="#la-huella-fractal-de-pollock" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Si observamos los cuadros de Pollock, encontramos una maraña de líneas, salpicaduras y ramificaciones que se entrelazan por todo el lienzo. Y si además miramos a distintas escalas, nos damos cuenta de que estos patrones siguen apareciendo con características similares. No se trata de formas concretas idénticas que se repiten, sino de estructuras que tienen un aspecto parecido al observarlas desde cerca o desde lejos. A esto se le conoce como &lt;strong&gt;autosimilaridad estadística&lt;/strong&gt;. Y nuestro instinto matemático ya empieza a decirnos que aquí hay algo&amp;nbsp;fractal.&lt;/p&gt;
+&lt;p&gt;En 1999, el físico Richard Taylor, junto con Adam Micolich y David Jonas, publicó en la revista &lt;em&gt;Nature&lt;/em&gt; un artículo titulado &amp;#8220;Fractal Analysis of Pollock&amp;#8217;s Drip Paintings&amp;#8221; &lt;a class="nn-cite" href="#taylor"&gt;[1]&lt;/a&gt;. Este trabajo fue el punto de partida de una serie de investigaciones en las que Taylor y sus colaboradores estudiaron las propiedades matemáticas de las pinturas de Pollock empleando el método de &lt;em&gt;box-counting&lt;/em&gt; &lt;a class="nn-cite" href="#mandelbrot"&gt;[2]&lt;/a&gt;, técnica ya explicada en &lt;a href="https://napkinnotes.es/la-rebelion-de-los-fractales-i-i-crea-tu-propio-fractal-y-descubre-su-dimension"&gt;servilletas anteriores&lt;/a&gt;. Taylor y su equipo filtraron digitalmente los cuadros, aislando cada capa de color, y estudiaron cada una por separado. Tras el análisis, los resultados mostraban que cada capa de color tenía por sí misma una estructura fractal &lt;a class="nn-cite" href="#taylor_pw99"&gt;[3]&lt;/a&gt;. Nuestra intuición era acertada. Además, los investigadores se encontraron con otra sorpresa: los datos no seguían una única línea recta en todo el rango de tamaños, sino que aparecían dos pendientes distintas, diferenciadas por una longitud de transición&amp;nbsp;crítica &lt;span class="math"&gt;\(L_T\sim 1-5\,\text{cm}\)&lt;/span&gt; cuyo valor dependía de la pintura y de la capa estudiada, tal y como se muestra en la &lt;a class="nn-cite" href="#fig-4"&gt;Figura 4&lt;/a&gt;. Es decir, sus obras no tienen una sola dimensión fractal, sino dos, dependiendo de la escala a la que&amp;nbsp;miremos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Escalas grandes&amp;nbsp;(&lt;span class="math"&gt;\(L&amp;gt;L_T\)&lt;/span&gt;)&lt;/strong&gt;: se obtiene una dimensión fractal alta de&amp;nbsp;aproximadamente &lt;span class="math"&gt;\(D_L\sim 1.7-2.0\)&lt;/span&gt;. Esta escala refleja los movimientos amplios del cuerpo del artista desplazándose alrededor del lienzo y lanzando la pintura desde&amp;nbsp;lejos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Escalas pequeñas&amp;nbsp;(&lt;span class="math"&gt;\(L&amp;lt;L_T\)&lt;/span&gt;)&lt;/strong&gt;: aparece una dimensión fractal&amp;nbsp;menor, &lt;span class="math"&gt;\(D_D\sim 1.1-1.6\)&lt;/span&gt;. Este régimen está dominado por la dinámica de la pintura al caer, el goteo libre y las propiedades de dispersión del pigmento sobre el&amp;nbsp;lienzo.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;figure class="nn-article-figure" id="fig-4"&gt;
+  &lt;img src="https://napkinnotes.es/images/paz-fractalIII/fig3.jpeg" alt="Dimension fractal"&gt;
+&lt;br /&gt;
+&lt;figcaption&gt;
+    Figura 4. Representación gráfica de \(-\log N(L)\) frente a \(\log L\) para las trayectorias del aluminio de la obra &lt;em&gt;Blue Poles: Number 11 (1952)&lt;/em&gt; de Jackson Pollock (&lt;a class="nn-cite" href="#fig-3"&gt;Fig. 3&lt;/a&gt;). \(N(L)\) representa el número de cajas con pintura y \(L\) su tamaño en el método de &lt;em&gt;box-counting&lt;/em&gt;, ambos logaritmos están en base 10. En la imagen se observa la presencia de dos pendientes distintas para el aluminio, dando lugar a una \(D_D\sim 1.63\) (rojo) para pequeñas escalas y una \(D_L\sim 1.96\) (azul) a escalas más grandes. La longitud de transición se sitúa en \(L_T\sim 1.8\,\text{cm}\). La dimensión fractal del cuadro en su conjunto es de 1.72 a escalas pequeñas y de 1.98 a escalas de longitud mayores. Figura adaptada de &lt;a class="nn-cite" href="#taylor_pw99"&gt;[3]&lt;/a&gt;, utilizando la reproducción gráfica publicada en &lt;a href="https://plus.maths.org/fractal-expressionism"&gt;Plus Magazine (2000).&lt;/a&gt;
+  &lt;/figcaption&gt;&lt;/p&gt;
+&lt;/figure&gt;
+&lt;p&gt;Esta doble estructura demuestra que un cuadro de Pollock no es una simple acumulación aleatoria de manchas. Si alguien salpica pintura al azar sin más, no obtiene este comportamiento bifractal tan marcado. Sus cuadros combinan dos dinámicas diferentes: el movimiento del pintor a gran escala y la propia física del goteo de la&amp;nbsp;pintura.&lt;/p&gt;
+&lt;h2 id="la-evolucion-de-una-firma-matematica"&gt;La evolución de una firma matemática&lt;a class="headerlink" href="#la-evolucion-de-una-firma-matematica" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Pero el hallazgo de Taylor y su equipo no se quedó ahí. Al analizar decenas de obras de Pollock pintadas en diferentes etapas de su vida, descubrieron que su dimensión fractal no era un número fijo, sino que ¡fue aumentando a lo largo de su carrera! &lt;a class="nn-cite" href="#taylor_sa02"&gt;[4]&lt;/a&gt; &lt;a class="nn-cite" href="#taylor_neuro11"&gt;[5]&lt;/a&gt;.&lt;/p&gt;
+&lt;figure class="nn-article-figure" id="fig-5"&gt;
+  &lt;img src="https://napkinnotes.es/images/paz-fractalIII/fig4.jpeg" alt="Evolución dimension fractal"&gt;
+  &lt;figcaption&gt;
+    Figura 5. Evolución de la dimensión fractal \(D\) de las pinturas de Jackson Pollock entre 1943 y 1953. Cada punto representa el valor de la dimensión fractal calculado para una obra en función de su año de creación. Se distinguen tres etapas: una fase preliminar (1943–1945), una fase de transición (1945–1947), caracterizada por un aumento pronunciado de \(D\), y una fase clásica (1948–1952), en la que el incremento es más gradual. Las imágenes de la derecha muestran reconstrucciones digitales de tres pinturas de Pollock representativas de cada fase. Imagen extraída de &lt;a class="nn-cite" href="#taylor_neuro11"&gt;[5]&lt;/a&gt;.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;En sus primeros cuadros con la técnica del goteo (alrededor de 1943–1945), los trazos eran más sencillos y dejaban bastante espacio vacío en el lienzo, lo que se traducía en una dimensión fractal cercana&amp;nbsp;a &lt;span class="math"&gt;\(D \sim 1.1\)&lt;/span&gt;. Con el paso de los años, a medida que Pollock perfeccionaba su técnica, sus obras se volvieron más complejas, hasta alcanzar valores próximos&amp;nbsp;a &lt;span class="math"&gt;\(D \sim 1.7\)&lt;/span&gt; en sus trabajos más maduros (1950–1952). En 1950, el artista llegó a realizar una pintura sobre vidrio con una dimensión fractal cercana&amp;nbsp;a &lt;span class="math"&gt;\(D \sim 1.9\)&lt;/span&gt;, pero decidió descartar la obra porque consideró que había perdido el equilibrio visual y resultaba demasiado recargada &lt;a class="nn-cite" href="#taylor_sa02"&gt;[4]&lt;/a&gt;. La interpretación de Taylor sugiere que, de algún modo intuitivo, Pollock buscaba mantener sus composiciones en ese rango intermedio&amp;nbsp;de &lt;span class="math"&gt;\(D \sim 1.1-1.7\)&lt;/span&gt;, una franja que, curiosamente, coincide con las dimensiones fractales que más abundan en la&amp;nbsp;naturaleza.&lt;/p&gt;
+&lt;h2 id="un-pollock-autentico-o-falso"&gt;Un Pollock, ¿auténtico o falso?&lt;a class="headerlink" href="#un-pollock-autentico-o-falso" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Es evidente que la técnica de Pollock deja una huella fractal muy específica. Y es precisamente por esto que podemos utilizar esta mirada fractal para analizar sus obras. La prueba de fuego llegó en 2005, cuando Alex Matter anunció el descubrimiento de un conjunto de 32 pinturas atribuidas a Pollock, halladas aproximadamente dos años antes entre las pertenencias de sus padres, en un almacén de Long Island &lt;a class="nn-cite" href="#taylor_prl07"&gt;[6]&lt;/a&gt;. El hallazgo revolucionó el mundo del arte, pero también despertó muchas dudas sobre su&amp;nbsp;autenticidad.&lt;/p&gt;
+&lt;p&gt;Para resolver el misterio, la Fundación Pollock-Krasner recurrió a Richard Taylor y a su equipo. Los investigadores analizaron seis de estas pinturas con el mismo método que habían usado con los Pollock auténticos. El resultado fue contundente: ninguna de las seis obras mostraba la firma fractal característica del artista &lt;a class="nn-cite" href="#taylor_prl07"&gt;[6]&lt;/a&gt;. En algunos casos los puntos no seguían una ley potencial clara, no aparecían las dos pendientes separadas por la longitud crítica, o los valores de las dimensiones fractales no encajaban con la etapa histórica en la que supuestamente habían sido pintadas. Posteriormente, los análisis químicos de los pigmentos confirmaron las sospechas de las matemáticas: varios cuadros contenían pinturas sintéticas que no existían cuando Pollock falleció en 1956. Estos hallazgos zanjaron definitivamente el debate sobre la autenticidad de estas&amp;nbsp;obras.&lt;/p&gt;
+&lt;p&gt;Sin embargo, la historia no terminó con una victoria absoluta para los fractales. Poco después de publicarse estos resultados, otros físicos, como Katherine Jones-Smith y Harsh Mathur, pusieron en duda que este método sirviera por sí solo como prueba definitiva de autenticidad &lt;a class="nn-cite" href="#js06"&gt;[7]&lt;/a&gt;. Para demostrarlo, generaron figuras sencillas por ordenador y comprobaron que también podían presentar características de escalado similares a las de Pollock al aplicar el algoritmo de &lt;em&gt;box-counting&lt;/em&gt;. Además, señalaron que el rango de escalas de los cuadros es limitado y que pequeños cambios en el filtrado de colores podían alterar los&amp;nbsp;resultados.&lt;/p&gt;
+&lt;h2 id="conclusiones"&gt;Conclusiones&lt;a class="headerlink" href="#conclusiones" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Hoy en día, la comunidad científica coincide en que el análisis fractal no es un arma infalible para autenticar obras de arte. Sin embargo, combinado con estudios químicos o con el criterio de los historiadores del arte, se ha convertido en una herramienta valiosa para detectar falsificaciones. Porque aunque cualquiera pueda lanzar pintura sobre un lienzo, falsificar a mano alzada la huella matemática que Pollock perfeccionó a lo largo de su carrera es más difícil de lo que parece a simple&amp;nbsp;vista.&lt;/p&gt;
+&lt;p&gt;Con este artículo damos por finalizadas las entregas sobre fractales, desde &lt;em&gt;Napkin Notes&lt;/em&gt; esperamos que os hayan parecido interesantes. Y si te han llamado la atención el arte y las pinturas de Pollock, tú también puedes intentar crear tu propia obra con una firma fractal única a través de sitios web como &lt;a href="https://www.jacksonpollock.org/"&gt;JacksonPollock.org&lt;/a&gt; (proyecto artístico de Miltos Manetas, 2003). ¡Nos vemos en la próxima&amp;nbsp;servilleta!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Disclaimer&lt;/strong&gt;: todas las imágenes y gráficas incluidas en este artículo se utilizan con fines educativos y divulgativos. Todas ellas se encuentran debidamente referenciadas, con indicación de la autoría y del titular de los derechos de&amp;nbsp;autor.&lt;/p&gt;
+&lt;h2 id="referencias"&gt;Referencias&lt;a class="headerlink" href="#referencias" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;ol class="nn-references"&gt;
+  &lt;li id="taylor"&gt;
+    Taylor, R. P., Micolich, A. P., Jonas, D. (1999).
+    Fractal analysis of Pollock&amp;#8217;s drip paintings.
+    &lt;em&gt;Nature&lt;/em&gt;, &lt;strong&gt;399&lt;/strong&gt;,&amp;nbsp;422.
+  &lt;/li&gt;
+
+  &lt;li id="mandelbrot"&gt;
+    Mandelbrot, &lt;span class="caps"&gt;B. B.&lt;/span&gt;(1982).
+    &lt;em&gt;The Fractal Geometry of Nature&lt;/em&gt;.
+    &lt;span class="caps"&gt;W. H.&lt;/span&gt; Freeman and Company, New&amp;nbsp;York.
+  &lt;/li&gt;
+
+  &lt;li id="taylor_pw99"&gt;
+    Taylor, R. P., Micolich, A. P., Jonas, D. (1999).
+    Fractal expressionism.
+    &lt;em&gt;Physics World&lt;/em&gt;, &lt;strong&gt;12&lt;/strong&gt;(10),&amp;nbsp;25–28.
+  &lt;/li&gt;
+
+  &lt;li id="taylor_sa02"&gt;
+    Taylor, &lt;span class="caps"&gt;R. P.&lt;/span&gt;(2002).
+    Order in Pollock&amp;#8217;s chaos.
+    &lt;em&gt;Scientific American&lt;/em&gt;, &lt;strong&gt;287&lt;/strong&gt;(6),&amp;nbsp;116–121.
+  &lt;/li&gt;
+
+  &lt;li id="taylor_neuro11"&gt;
+    Taylor, R. P., Spehar, B., Van Donkelaar, P., Hagerhall, &lt;span class="caps"&gt;C. M.&lt;/span&gt;(2011).
+    Perceptual and physiological responses to Jackson Pollock&amp;#8217;s fractals.
+    &lt;em&gt;Frontiers in Human Neuroscience&lt;/em&gt;, &lt;strong&gt;5&lt;/strong&gt;,&amp;nbsp;60.
+  &lt;/li&gt;
+
+  &lt;li id="taylor_prl07"&gt;
+    Taylor, R. P., et al. (2007).
+    Authenticating Pollock paintings using fractal geometry.
+    &lt;em&gt;Pattern Recognition Letters&lt;/em&gt;, &lt;strong&gt;28&lt;/strong&gt;(6),&amp;nbsp;695–702.
+  &lt;/li&gt;
+
+  &lt;li id="js06"&gt;
+    Jones-Smith, K., Mathur, H. (2006).
+    Revisiting Pollock&amp;#8217;s drip paintings.
+    &lt;em&gt;Nature&lt;/em&gt;, &lt;strong&gt;444&lt;/strong&gt;,&amp;nbsp;E9–E10.
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;script type="text/javascript"&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width &lt; 768) ? "left" : align;
+        indent = (screen.width &lt; 768) ? "0em" : indent;
+        linebreak = (screen.width &lt; 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'STIX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+&lt;/script&gt;</content><category term="Matemáticas"/><category term="fractales"/><category term="matemáticas"/></entry><entry><title>¿Por qué la nieve es blanca si el agua es transparente?</title><link href="https://napkinnotes.es/por-que-la-nieve-es-blanca-si-el-agua-es-transparente" rel="alternate"/><published>2026-12-10T00:00:00+01:00</published><updated>2026-12-10T00:00:00+01:00</updated><author><name>David Figueruelo Hernán</name></author><id>tag:napkinnotes.es,2026-12-10:/por-que-la-nieve-es-blanca-si-el-agua-es-transparente</id><summary type="html">&lt;p&gt;El agua es transparente. El hielo también. Entonces, ¿por qué cuando nieva todo se vuelve&amp;nbsp;blanco?&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="#cuando-la-luz-se-encuentra-con-la-nieve"&gt;Cuando la luz se encuentra con la&amp;nbsp;nieve&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="#ahora-si-por-que-es-blanca"&gt;Ahora sí: ¿por qué es&amp;nbsp;blanca?&lt;/a&gt;&lt;/li&gt;
