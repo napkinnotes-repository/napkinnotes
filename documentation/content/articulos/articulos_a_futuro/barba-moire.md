@@ -12,7 +12,7 @@ tags:                     # tags con minúscula inicial
   - fotografía
 summary: "Al fotografiar una pantalla aparecen franjas de colores que nuestros ojos no ven. En esta servilleta descubrimos de dónde salen: dos rejillas, una encima de otra, y un fenómeno llamado patrón de moiré."
 image: images/barba-moire/cientifica.jpeg # imagen principal del artículo  ¡¡¡¡¡¡¡¡TIENE QUE SER JPEG EL FORMATO!!!!!
-certificate: true
+certificate: false
 ---
 
 [TOC]
