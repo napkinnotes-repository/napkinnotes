@@ -3,8 +3,7 @@ title: Detectando falsificaciones... ¿con ayuda de fractales? (La rebelión de 
 author: Paz Albares Vicente
 date: 2026-12-17          
 layout: articles
-slug: prueba-paz
-status: hidden            
+status: published            
 category: Matemáticas
 tags:                     
   - fractales
