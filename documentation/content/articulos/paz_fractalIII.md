@@ -1,5 +1,5 @@
 ---
-title: Detectando falsificaciones... ¿con ayuda de fractales? (La rebelión de los fractales III)                
+title: Detectando falsificaciones... ¿con ayuda de fractales? (La rebelión de los fractales I&#8202;I&#8202;I)                
 author: Paz Albares Vicente
 date: 2026-12-17          
 layout: articles
