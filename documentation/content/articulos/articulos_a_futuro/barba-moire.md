@@ -10,27 +10,28 @@ tags:                     # tags con minúscula inicial
   - óptica
   - pantallas
   - fotografía
-summary: "Al fotografiar una pantalla aparecen franjas de colores que nuestros ojos no ven. En esta servilleta descubrimos de dónde salen: dos rejillas, una encima de otra, y un fenómeno llamado patrón de moiré."
+summary: "Al fotografiar una pantalla aparecen franjas de colores que nuestros ojos no ven. En esta servilleta descubrimos de dónde salen."
 image: images/barba-moire/cientifica.jpeg # imagen principal del artículo  ¡¡¡¡¡¡¡¡TIENE QUE SER JPEG EL FORMATO!!!!!
 certificate: false
 ---
 
 [TOC]
 
-El otro día le saqué una foto a la página web de Napkin Notes, para fardar de que había acertado a la primera la [Científica de la Semana](https://napkinnotes.es/cientifica_de_la_semana). Al hacerlo, me di cuenta de que en la foto se veían franjas de colores, que yo con mis ojos no veía en la pantalla.  ¿Podría haber hecho una captura de pantalla? Sí. Pero si lo hubiese hecho no se me habría ocurrido el tema de este artículo. En esta servilleta vamos a aprender sobre los patrones de moiré.
+El otro día le saqué una foto a la página web de Napkin Notes, para fardar de que había acertado a la primera la [Científica de la Semana](https://napkinnotes.es/cientifica_de_la_semana). Al hacerlo, me di cuenta de que en la foto se veían franjas de colores, que yo con mis ojos no veía en la pantalla.  ¿Podría haber hecho una captura de pantalla? Sí. Pero si lo hubiese hecho no se me habría ocurrido el tema de este artículo: los patrones de moiré.
 
 
 
 ## Pantallas y cámaras
-El mercado actual de monitores está dominado por las pantallas LCD (_liquid crystal display_) <a class="nn-cite" href="#trendforce">[1]</a>. A diferencia de las antiguas teles de culo gordo, basadas en rayos catódicos, un LCD no genera la imagen emitiendo luz, sino filtrándola. Detrás de la pantalla, una fuente de luz (hoy en día, LEDs) ilumina de forma continua. Esa luz atraviesa primero un polarizador, que solo deja pasar la luz que oscila en una dirección concreta. Después cruza una capa de cristal líquido, cuyas moléculas se reorientan al aplicarles un voltaje y, con ello, giran más o menos la polarización de la luz. Al final espera un segundo polarizador, que solo deja salir la luz con la polarización adecuada. Así, ajustando el voltaje en cada punto de la pantalla, se decide cuánta luz sale por él. Esos puntos son los píxeles: pequeñas celdas idénticas, separadas por un fino marco opaco y ordenadas en una cuadrícula perfectamente regular.
 
-En cambio, una cámara es una pantalla invertida. En vez de emitir luz desde cada píxel, 
-el objetivo proyecta la imagen de la escena sobre el sensor, y la digitaliza contando cuántos fotones le llegan. Y, como en la pantalla, esos píxeles son celdas idénticas ordenadas en una cuadrícula regular. Al fotografiar una pantalla tenemos, por tanto, dos rejillas una encima de la otra. 
+El mercado actual de monitores está dominado por las pantallas LCD (_liquid crystal display_) <a class="nn-cite" href="#trendforce">[1]</a>. A diferencia de las antiguas teles de culo gordo, basadas en rayos catódicos, un LCD no genera la imagen emitiendo luz, sino filtrándola. Detrás de la pantalla, una fuente de luz (hoy en día, LEDs) ilumina de forma continua. Esa luz atraviesa primero un polarizador, que solo deja pasar la luz que oscila en una dirección concreta. Después cruza una capa de cristal líquido cuyas moléculas se reorientan al aplicarles un voltaje y, con ello, giran más o menos la dirección de polarización de la luz. Al final espera un segundo polarizador que solo deja salir la luz con la polarización adecuada. Así, ajustando el voltaje en cada punto de la pantalla, se decide cuánta luz sale por él. Esos puntos son los píxeles: pequeñas celdas idénticas separadas por un fino marco opaco y ordenadas en una cuadrícula perfectamente regular.
+
+Una cámara, en cambio, es una pantalla invertida. En vez de emitir luz desde cada píxel, el objetivo proyecta la imagen de la escena sobre el sensor y la digitaliza contando cuántos fotones le llegan. Como en la pantalla esos píxeles son celdas idénticas ordenadas en una cuadrícula regular, al fotografiarla tenemos dos rejillas una encima de la otra. 
 
 ## Patrones de moiré
-Al hacer una foto con nuestro teléfono a una pantalla LCD, lo que en realidad estamos haciendo es superponer dos rejillas de píxeles. Y es justo esta superposición la que produce los patrones extraños que vemos en la fotografía. El periodo de cada rejilla, el ángulo entre las líneas que atraviesan los píxeles y la perspectiva de la imagen que tomamos son los factores que determinan la forma y frecuencia de los patrones.
 
-Estamos observando los llamados patrones de moiré, que toman su nombre de la palabra en francés que designa a un tipo de tejido que posee la propiedad de mostrar estos mismos patrones visuales repetitivos. Nacen al superponer dos rejillas de hilo de seda ligeramente giradas entre sí. Estos patrones no aparecen solamente en tejidos o en fotos, los podemos ver en muchísimos objetos de nuestra vida cotidiana, como los de la figura 2.
+Al hacer una foto con nuestro teléfono a una pantalla LCD, lo que en realidad estamos haciendo es superponer dos rejillas de píxeles. Y es justo esta superposición la que produce los patrones extraños que vemos en la fotografía. El período de cada rejilla, el ángulo entre las líneas que atraviesan los píxeles y la perspectiva de la imagen que tomamos son los factores que determinan la forma y frecuencia de estas líneas conocidad como patrones de moiré.
+
+Los patrones de moiré toman su nombre del término francés moiré, que designa un tipo de tejido caracterizado por presentar efectos visuales ondulados y repetitivos, similares a los que se producen en este fenómeno óptico. Estos patrones no aparecen solamente en tejidos o en fotos, los podemos ver en muchísimos objetos de nuestra vida cotidiana, como los de la Figura 1.
 
 <figure class="nn-article-figure">
   <div style="display: flex; gap: 8px; align-items: flex-start;">
@@ -39,24 +40,25 @@ Estamos observando los llamados patrones de moiré, que toman su nombre de la pa
     <img src="{static}/images/barba-moire/jaula-zoo-moire.jpeg" style="flex: 1.4995 1 0; min-width: 0; width: 100%; height: auto;" alt="Mono ardilla en una jaula cuya doble malla metálica forma franjas onduladas.">
   </div>
   <figcaption>
-    Figura 2. Patrones de moiré en la vida cotidiana. Izquierda: vestido de luto de seda moiré, Estados Unidos, década de 1860; las aguas de la tela dan nombre al fenómeno. Centro: dos paneles de chapa perforada superpuestos en una parada de autobús. Derecha: la doble malla de una jaula del zoo de San Francisco.
+    Figura 1. Patrones de moiré en la vida cotidiana. Izquierda: vestido de luto de seda moiré, Estados Unidos, década de 1860; las aguas de la tela dan nombre al fenómeno. Centro: dos paneles de chapa perforada superpuestos en una parada de autobús. Derecha: la doble malla de una jaula del zoológico de San Francisco.
   </figcaption>
 </figure>
 
 ## Las matemáticas de moiré: ecuación indicial
-Recopilemos lo aprendido antes de pasar al modelo matemático más sencillo de los patrones. Sabemos que tenemos una fuente de luz continua, y que estamos poniendo entre la luz y el detector (nuestros ojos) dos rejillas superpuestas, giradas entre sí, que taponan la luz. Ahora vamos a ver matemáticamente por qué se forman estos patrones de una manera sencilla, a través de la conocida como ecuación indicial <a class="nn-cite" href="#saveljev">[2]</a>.
 
-Asumamos, para simplificar el problema, que en vez de tener una cuadrícula de píxeles, tenemos dos familias de rectas paralelas, superpuestas en un plano formando un ángulo $\alpha$ entre ellas (ver figura <a href="#fig-geometria">3</a>). La familia de rectas horizontales tiene un periodo espacial $T_1$ y la de rectas oblicuas un periodo espacial $T_2$. Imaginamos pues que detrás de esta rejilla de líneas rectas hay una fuente de luz, y que dichas rectas la bloquean. ¿Cuál es la razón por la que se van a formar franjas de moiré en este sencillo sistema? En los puntos de corte de las rectas, el bloqueo de la luz es ineficiente, porque ambas rectas que se cortan están bloqueando el mismo punto. En promedio, por tanto, hay más intensidad lumínica en las zonas donde se cortan las líneas que forman las rejillas que en las zonas donde estas no se solapan y cada una tapa su propio trozo.
+Recopilemos lo aprendido antes de pasar al modelo matemático más sencillo de los patrones. Sabemos que tenemos una fuente de luz continua, y que entre la luz y el detector (nuestros ojos) estamos poniendo dos rejillas superpuestas, giradas entre sí, que taponan la luz. Ahora vamos a ver matemáticamente por qué se forman estos patrones de una manera sencilla, a través de la conocida como ecuación indicial <a class="nn-cite" href="#saveljev">[2]</a>.
+
+Asumamos, para simplificar el problema, que en vez de tener una cuadrícula de píxeles, tenemos dos familias de rectas paralelas, superpuestas en un plano formando un ángulo $\alpha$ entre ellas (ver Figura <a href="#fig-geometria">2</a>). La familia de rectas horizontales tiene un periodo espacial $T_1$ y la de rectas oblicuas un periodo espacial $T_2$. Imaginemos pues, que detrás de esta rejilla de líneas rectas hay una fuente de luz y que dichas rectas la bloquean. ¿Cuál es la razón por la que se van a formar franjas de moiré en este sencillo sistema? En los puntos de corte de las rectas, el bloqueo de la luz es ineficiente, porque ambas rectas que se cortan están bloqueando el mismo punto. En promedio, por tanto, hay más intensidad lumínica en las zonas donde se cortan las líneas que forman las rejillas que en las zonas donde estas no se solapan y cada una tapa su propio trozo.
 
 
 <figure class="nn-article-figure" id="fig-geometria">
     <img src="{static}/images/barba-moire/geometria-moire-pedro.jpeg" alt="Dos familias de rectas paralelas superpuestas, una horizontal y otra girada un ángulo alfa, y las líneas de moiré que forman.">
   <figcaption>
-    Figura 3. Geometría del moiré: dos familias de rectas paralelas, de periodos $T_1$ y $T_2$, que forman un ángulo $\alpha$, generan líneas de moiré de periodo $T_m$.
-  </figcaption>
+  Figura 2. Geometría del moiré: dos familias de rectas paralelas, de periodos \(T_1\) y \(T_2\), que forman un ángulo \(\alpha\), generan líneas de moiré de periodo \(T_m\).
+</figcaption>
 </figure>
 
-¿Cómo percibe esto el ojo? Nosotros no somos capaces de distinguir cada línea (no podemos distinguir píxeles individuales en una pantalla), así que lo que hacemos es promediar la luz que llega de pequeñas zonas, cuyo tamaño $R$ es mucho mayor que los periodos espaciales de la rejilla, $T_1, \ T_2$. Así, y centrándonos en el ejemplo de la figura <a href="#fig-geometria">3</a>, esperamos ver franjas de claridad a lo largo de las rectas con línea discontinua. Pero solo vamos a poder ver estas franjas si su periodo espacial $T_m$ es mucho más grande que el de las rejillas, de forma que no se pierda al promediar. Fijaos en que, en la figura <a href="#fig-geometria">3</a>, los puntos de corte también se alinean en la dirección perpendicular a las líneas discontinuas. Sin embargo, en esa dirección están tan juntos, a una distancia incluso menor que $T_1$ y $T_2$, que el ojo los promedia igual que hace con las propias rectas, y esas franjas no llegan a verse. 
+¿Cómo percibe esto el ojo? Nosotros no somos capaces de distinguir cada línea (no podemos distinguir píxeles individuales en una pantalla), así que lo que hacemos es promediar la luz que llega de pequeñas zonas, cuyo tamaño $R$ es mucho mayor que los periodos espaciales de la rejilla, $T_1, \ T_2$. Así, y centrándonos en el ejemplo de la Figura <a href="#fig-geometria">2</a>, esperamos ver franjas de claridad a lo largo de las rectas representadas con línesa discontinuas. Pero solo vamos a poder ver estas franjas si su periodo espacial $T_m$ es mucho más grande que el de las rejillas, de forma que no se pierda al promediar. Fijaos en que, en la Figura <a href="#fig-geometria">2</a>, los puntos de corte también se alinean en la dirección perpendicular a las líneas discontinuas. Sin embargo, en esa dirección están tan juntos, a una distancia incluso menor que $T_1$ y $T_2$, que el ojo los promedia igual que hace con las propias rectas, y esas franjas no llegan a verse. 
 
 Calculemos $T_m$ en función de $T_1, \ T_2, \alpha$. Para ello, vamos a escribir las ecuaciones para ambas familias de rectas,
 $$
