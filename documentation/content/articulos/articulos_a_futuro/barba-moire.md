@@ -29,7 +29,7 @@ Una cámara, en cambio, es una pantalla invertida. En vez de emitir luz desde ca
 
 ## Patrones de moiré
 
-Al hacer una foto con nuestro teléfono a una pantalla LCD, lo que en realidad estamos haciendo es superponer dos rejillas de píxeles. Y es justo esta superposición la que produce los patrones extraños que vemos en la fotografía. El período de cada rejilla, el ángulo entre las líneas que atraviesan los píxeles y la perspectiva de la imagen que tomamos son los factores que determinan la forma y frecuencia de estas líneas conocidad como patrones de moiré.
+Al hacer una foto con nuestro teléfono a una pantalla LCD, lo que en realidad estamos haciendo es superponer dos rejillas de píxeles. Y es justo esta superposición la que produce los patrones extraños que vemos en la fotografía. El periodo de cada rejilla, el ángulo entre las líneas que atraviesan los píxeles y la perspectiva de la imagen que tomamos son los factores que determinan la forma y frecuencia de estas líneas conocidad como patrones de moiré.
 
 Los patrones de moiré toman su nombre del término francés moiré, que designa un tipo de tejido caracterizado por presentar efectos visuales ondulados y repetitivos, similares a los que se producen en este fenómeno óptico. Estos patrones no aparecen solamente en tejidos o en fotos, los podemos ver en muchísimos objetos de nuestra vida cotidiana, como los de la Figura 1.
 
@@ -60,32 +60,32 @@ Asumamos, para simplificar el problema, que en vez de tener una cuadrícula de p
 
 ¿Cómo percibe esto el ojo? Nosotros no somos capaces de distinguir cada línea (no podemos distinguir píxeles individuales en una pantalla), así que lo que hacemos es promediar la luz que llega de pequeñas zonas, cuyo tamaño $R$ es mucho mayor que los periodos espaciales de la rejilla, $T_1, \ T_2$. Así, y centrándonos en el ejemplo de la Figura <a href="#fig-geometria">2</a>, esperamos ver franjas de claridad a lo largo de las rectas representadas con línesa discontinuas. Pero solo vamos a poder ver estas franjas si su periodo espacial $T_m$ es mucho más grande que el de las rejillas, de forma que no se pierda al promediar. Fijaos en que, en la Figura <a href="#fig-geometria">2</a>, los puntos de corte también se alinean en la dirección perpendicular a las líneas discontinuas. Sin embargo, en esa dirección están tan juntos, a una distancia incluso menor que $T_1$ y $T_2$, que el ojo los promedia igual que hace con las propias rectas, y esas franjas no llegan a verse. 
 
-Calculemos $T_m$ en función de $T_1, \ T_2, \alpha$. Para ello, vamos a escribir las ecuaciones para ambas familias de rectas,
+Calculemos $T_m$ en función de $T_1, \ T_2, \alpha$. Para ello, vamos a escribir las ecuaciones para ambas familias de rectas:
 $$
 \begin{aligned}
 y = m T_1 \\
 -x \sin \alpha + y \cos \alpha &= n T_2,
 \end{aligned}
 $$
-donde $n$ y $m$ son enteros. Hemos escrito estas rectas en su forma normal, igualando a la distancia de cada recta al origen el producto escalar entre el vector de posición $\vec{r}=(x,y)$ de un punto perteneciente a una de las rectas, con los vectores normales unitarios de ambas familias, $\vec{d}_1=(0,1)$ y $\vec{d}_2=(-\sin \alpha, \cos \alpha)$ respectivamente.
+donde $n$ y $m$ son enteros. Hemos escrito estas rectas en su forma normal, igualando la distancia de cada recta al origen con el producto escalar entre el vector de posición $\vec{r}=(x,y)$ de uno de sus puntos y el vector normal unitario correspondiente ($\vec{d}_1=(0,1)$ o $\vec{d}_2=(-\sin \alpha, \cos \alpha)$ en dependencia de si la familia de rectas es $T_1$ o $T_2$).
 
-El siguiente paso es darnos cuenta de cómo varían $m$ y $n$ al movernos a lo largo de las diagonales de los rombos en la figura <a href="#fig-geometria">3</a>, es decir a lo largo de las líneas discontinuas. Al saltar de un punto de corte al siguiente, hacia arriba, $m$ y $n$ crecen una unidad, de tal forma que
+El siguiente paso es darnos cuenta de cómo varían $m$ y $n$ al movernos a lo largo de las diagonales de los rombos en la Figura <a href="#fig-geometria">2</a>, es decir a lo largo de las líneas discontinuas. Al saltar hacia arriba de un punto de corte al siguiente, $m$ y $n$ crecen una unidad, de forma que:
 $$
 m-n=q
 $$
-es constante, con $q$ también entero. Esta es la ecuación indicial. El valor de $q$ no es más que un índice que etiqueta las líneas de moiré, que siguen a las franjas que nuestro ojo detectará como zonas luminosas. Podemos obtener la ecuación de estas rectas de moiré combinando esta última expresión con las ecuaciones de las familias de rectas que forman la rejilla. Así,
+es constante, con $q$ también entero. Esta es la ecuación indicial. El valor de $q$ no es más que un índice que etiqueta las líneas de moiré, que siguen a las franjas que nuestro ojo detectará como zonas luminosas. Podemos obtener la ecuación de estas rectas de moiré combinando esta última expresión con las ecuaciones de las familias de rectas que forman la rejilla. Así:
 $$
 xT_1 \sin \alpha + y \left(T_2 -T_1 \cos \alpha\right)=T_1 T_2 q,
 $$
-que es una familia de rectas con vector normal unitario 
+que es una familia de rectas con vector normal unitario: 
 $$
 \vec{d}_{\rm moiré}=\frac{\left(T_1 \sin \alpha, T_2-T_1 \cos \alpha\right)}{\sqrt{T_1^2+T_2^2-2T_1 T_2\cos \alpha}},
 $$
-por lo que la distancia entre las rectas moiré y, por tanto, el periodo espacial de las mismas, es 
+por lo que la distancia entre las rectas moiré y, por tanto, el periodo espacial de las mismas, es:
 $$
 T_m = \frac{T_1 T_2}{\sqrt{T_1^2 + T_2^2 - 2 T_1 T_2 \cos\alpha}}.
 $$
-A su vez, el ángulo de orientación $\theta$ con la horizontal de las rectas de moiré viene dado por
+A su vez, el ángulo de orientación $\theta$ con la horizontal de las rectas de moiré viene dado por:
 $$
 \tan \theta=\frac{-T_1 \sin \alpha}{T_2 - T_1 \cos \alpha}.
 $$
@@ -94,6 +94,7 @@ $$
 \tan \theta =- \cot \frac{\alpha}{2}, \ T_m=\frac{T}{2\sin \frac{\alpha}{2}}.
 $$
 
+Hagamos una prueba sencilla. En la aplicación que sigue a este párrafo podemos dibujar las dos rejillas y controlar sus periodos espaciales, su ángulo de giro y el grosor de las líneas (recordad que cuanto más gruesas, menos luz dejan pasar). Si después de elegir la estructura entornáis los ojos (equivalente a marcar "Ver como el ojo"), podréis ver los patrones de moiré. Si además encendéis el tick de "Marcar las franjas", aparecerán superpuestas las rectas de moiré calculadas con las expresiones que acabamos de obtener y podréis comprobar cómo se ajustan perfectamente al efecto visual observado. El periodo $T_m$ y la inclinación de las franjas que muestra la aplicación salen también de esas mismas expresiones.
 
 <div id="nn-moire-lab">
 <style>
@@ -196,16 +197,16 @@ $$
 </script>
 </div>
 
-Hagamos una prueba sencilla. La aplicación justo arriba dibuja las dos rejillas y nos permite controlar sus periodos espaciales, su ángulo de giro y el grosor de las líneas (recordad que cuanto más gruesas, menos luz dejan pasar). Si después de elegir la estructura entornáis los ojos (equivalente a marcar el tick de "Ver como el ojo" en la aplicación), podéis ver los patrones de moiré. Y si encendéis el tick de "Marcar las franjas", aparecerán superpuestas las rectas de moiré calculadas con las expresiones que acabamos de obtener, y podéis comprobar cómo se ajustan perfectamente al efecto visual observado. El periodo $T_m$ y la inclinación de las franjas que muestra la aplicación salen también de esas mismas expresiones.
 
 ## De nuevo, pantallas y cámaras
-Habiendo ahora entendido cómo funcionan geométricamente los patrones de moiré, volvamos a las pantallas y cámaras. En el ejemplo de la portada, la pantalla y la cámara hacen las veces de nuestras rejillas en el modelo matemático sencillo que hemos desarrollado. Pero no son rectas, son cuadrículas, así que en cada rejilla tenemos dos familias de rectas. Esta es la primera complicación, que hará aparecer patrones de orden superior. 
 
-Pero hay otra complicación, más interesante, que es el color. Cada píxel de nuestra pantalla en realidad son tres subpíxeles –rojo, verde y azul– que no comparten la misma coordenada: están desplazados entre ellos. Cada color por tanto va a formar su propia rejilla, y por eso en nuestra imagen de la portada aparecen franjas de los tres colores en distintos lugares.
+Habiendo entendido cómo funcionan geométricamente los patrones de moiré, volvamos a las pantallas y cámaras. En el ejemplo de la portada, la pantalla y la cámara hacen las veces de nuestras rejillas en el modelo matemático sencillo que hemos desarrollado. Pero no son rectas, son cuadrículas, así que en cada rejilla tenemos dos familias de rectas. Esta es la primera complicación, que hará aparecer patrones de orden superior. 
 
-Y los patrones son extremadamente sensibles a la perspectiva, porque al girar el móvil o la cámara, o al tener una pantalla curva, los periodos espaciales y ángulos de giro cambian muy rápidamente, y con ellos las franjas. 
+Pero hay otra complicación más interesante: el color. Cada píxel de nuestra pantalla en realidad son tres subpíxeles –rojo, verde y azul– que no comparten la misma coordenada, pues están desplazados entre ellos. Cada color, por tanto, va a formar su propia rejilla y por eso, en nuestra imagen de la portada, aparecen las franjas cada color aparecen en posiciones distintas.
 
-Por último: ¿por qué no vemos ningún patrón con nuestros ojos al mirar una pantalla? Los conos que en nuestra retina recogen luz cuando fijamos nuestra mirada en un objeto están ordenados en un mosaico casi hexagonal <a class="nn-cite" href="#curcio">[3]</a>. Si la luz simplemente viajase de la pantalla a los conos, probablemente veríamos patrones de moiré en las pantallas continuamente. Lo que lo evita es que las lentes que la luz debe atravesar antes de llegar a ellos (el cristalino y la córnea) emborronan la cuadrícula de píxeles de la pantalla, de forma que a los conos no llega una segunda rejilla nítida con la que formar el moiré. Un filtro antimoiré perfecto.
+Los patrones de moiré son, además, son extremadamente sensibles a la perspectiva, porque al girar el móvil o la cámara, o al tener una pantalla curva, los periodos espaciales y ángulos de giro cambian muy rápidamente y, con ellos, las franjas. 
+
+Por último vale preguntarnos ¿por qué no vemos ningún patrón con nuestros ojos al mirar una pantalla? Los conos que en nuestra retina recogen luz cuando fijamos nuestra mirada en un objeto están ordenados en un mosaico casi hexagonal <a class="nn-cite" href="#curcio">[3]</a>. Si la luz simplemente viajase de la pantalla a los conos, probablemente veríamos patrones de moiré en las pantallas continuamente. Lo que lo evita es que las lentes que la luz debe atravesar antes de llegar a ellos (el cristalino y la córnea) emborronan la cuadrícula de píxeles de la pantalla, de forma que a los conos no llega una segunda rejilla nítida con la que formar el moiré. Un filtro antimoiré perfecto.
 
 ## Referencias
 
