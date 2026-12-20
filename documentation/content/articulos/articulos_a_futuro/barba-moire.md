@@ -206,7 +206,7 @@ Pero hay otra complicación más interesante: el color. Cada píxel de nuestra p
 
 Los patrones de moiré son, además, son extremadamente sensibles a la perspectiva, porque al girar el móvil o la cámara, o al tener una pantalla curva, los periodos espaciales y ángulos de giro cambian muy rápidamente y, con ellos, las franjas. 
 
-Por último vale preguntarnos ¿por qué no vemos ningún patrón con nuestros ojos al mirar una pantalla? Los conos que en nuestra retina recogen luz cuando fijamos nuestra mirada en un objeto están ordenados en un mosaico casi hexagonal <a class="nn-cite" href="#curcio">[3]</a>. Si la luz simplemente viajase de la pantalla a los conos, probablemente veríamos patrones de moiré en las pantallas continuamente. Lo que lo evita es que las lentes que la luz debe atravesar antes de llegar a ellos (el cristalino y la córnea) emborronan la cuadrícula de píxeles de la pantalla, de forma que a los conos no llega una segunda rejilla nítida con la que formar el moiré. Un filtro antimoiré perfecto.
+Por último vale preguntarnos: ¿por qué no vemos ningún patrón con nuestros ojos al mirar una pantalla? Los conos que en nuestra retina recogen luz cuando fijamos nuestra mirada en un objeto están ordenados en un mosaico casi hexagonal <a class="nn-cite" href="#curcio">[3]</a>. Si la luz simplemente viajase de la pantalla a los conos, probablemente veríamos patrones de moiré en las pantallas continuamente. Lo que lo evita es que las lentes que la luz debe atravesar antes de llegar a ellos (el cristalino y la córnea) emborronan la cuadrícula de píxeles de la pantalla, de forma que a los conos no llega una segunda rejilla nítida con la que formar el moiré. Un filtro antimoiré perfecto.
 
 ## Referencias
 
