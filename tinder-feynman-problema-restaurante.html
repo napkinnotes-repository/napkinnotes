@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" type="text/css" href="https://napkinnotes.es/theme/css/elegant.prod.9e9d5ce754.css" media="screen">
+        <link rel="stylesheet" type="text/css" href="https://napkinnotes.es/theme/css/custom.css?v=20261210-author-scientist-mobile-fix" media="screen">
+
+
+        <link rel="dns-prefetch" href="//fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+        <meta name="author" content="Duvier Suárez-Fontanella" />
+
+        <meta name="description" content="Diez noches, una buena cita y cientos de perfiles por descubrir. El problema del restaurante de Feynman nos enseña a calcular cuándo compensa seguir buscando.
+" />
+
+
+<meta name="twitter:creator" content="@napkiinnotes">
+
+
+<meta name="keywords" content="probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica, Matemáticas, " />
+
+<meta property="og:title" content="Tinder, Feynman y las matemáticas de encontrar pareja - ¿Cuánto vale una cita más cuando solo te quedan diez noches?" />
+<meta property="og:url" content="https://napkinnotes.es/tinder-feynman-problema-restaurante" />
+<meta property="og:description" content="Diez noches, una buena cita y cientos de perfiles por descubrir. El problema del restaurante de Feynman nos enseña a calcular cuándo compensa seguir buscando." />
+<meta property="og:site_name" content="Napkin Notes" />
+<meta property="og:type" content="article" />
+<meta property="og:article:author" content="Duvier Suárez-Fontanella" />
+
+<meta property="og:article:published_time" content="2026-12-22T00:00:00+01:00" />
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tinder, Feynman y las matemáticas de encontrar pareja - ¿Cuánto vale una cita más cuando solo te quedan diez noches?">
+<meta name="twitter:description" content="Diez noches, una buena cita y cientos de perfiles por descubrir. El problema del restaurante de Feynman nos enseña a calcular cuándo compensa seguir buscando.">
+
+
+
+<meta property="og:image" content="https://napkinnotes.es/theme/images/nn_logo.png" />
+<meta property="og:image:secure_url" content="https://napkinnotes.es/theme/images/nn_logo.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Tinder, Feynman y las matemáticas de encontrar pareja" />
+<meta name="twitter:image" content="https://napkinnotes.es/theme/images/nn_logo.png">
+<meta name="twitter:image:alt" content="Tinder, Feynman y las matemáticas de encontrar pareja">
+
+
+        <title>Tinder, Feynman y las matemáticas de encontrar pareja  - ¿Cuánto vale una cita más cuando solo te quedan diez noches?  · Napkin Notes
+</title>
+<link rel="shortcut icon" href="https://napkinnotes.es/images/Logo.jpg" type="image/jpeg" />
+<link rel="icon" href="https://napkinnotes.es/images/Logo.jpg" type="image/jpeg" />
+<link rel="apple-touch-icon" href="https://napkinnotes.es/images/Logo.jpg" type="image/jpeg" />        <link rel="icon" type="image/png" href="https://napkinnotes.es/favicon.png">
+
+        <link href="https://napkinnotes.es/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="Napkin Notes - Full Atom Feed" />
+
+
+
+
+    </head>
+   
+    <body>
+        <div class="site-shell">
+            <header class="site-header">
+                <div class="site-header__inner site-header__inner--with-scientist">
+                    <a class="site-brand" href="https://napkinnotes.es">
+                             <img class="site-brand__logo" src="https://napkinnotes.es/images/Logo.jpg" alt="Logo de Napkin Notes">
+                             <span class="site-brand__name">Napkin Notes</span>
+                    </a>
+
+                   <nav class="site-nav">
+
+                       
+    <ul class="site-nav__list">
+        <li >
+            <a href="https://napkinnotes.es">Portada</a>
+        </li>
+
+
+        <li >
+            <a href="https://napkinnotes.es/archives">Artículos</a>
+        </li>
+        <li >
+            <a href="https://napkinnotes.es/explorar">Explorar</a>
+        </li>
+        <li >
+            <a href="https://napkinnotes.es/noticias">Noticias</a>
+        </li>
+        <li >
+            <a href="https://napkinnotes.es/about">Nosotros</a>
+        </li>
+
+
+        <li class="site-nav__social-item">
+            <a class="site-nav__instagram"
+               href="https://www.instagram.com/napk.innotes"
+               target="_blank"
+               rel="me noopener noreferrer"
+               aria-label="Seguir a Napkin Notes en Instagram">
+                <svg class="site-social-svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="currentColor" d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.76 3.76 0 0 0 4 7.75v8.5A3.76 3.76 0 0 0 7.75 20h8.5A3.76 3.76 0 0 0 20 16.25v-8.5A3.76 3.76 0 0 0 16.25 4h-8.5ZM12 7.35A4.65 4.65 0 1 1 7.35 12 4.65 4.65 0 0 1 12 7.35Zm0 2A2.65 2.65 0 1 0 14.65 12 2.65 2.65 0 0 0 12 9.35Zm5.1-2.7a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/>
+                </svg>
+            </a>
+        </li>
+
+        <li class="site-nav__social-item">
+            <a class="site-nav__x"
+               href="https://play.google.com/store/apps/details?id=es.napkinnotes.app"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Descargar la app de Napkin Notes en Google Play">
+                📱
+            </a>
+        </li>
+        <li class="site-nav__social-item">
+            <a class="site-nav__scientist"
+               href="https://napkinnotes.es/cientifica_de_la_semana"
+               aria-label="Jugar a Científica de la semana">
+                <img src="https://napkinnotes.es/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png" alt="">
+            </a>
+        </li>
+    </ul>
+</nav>
+
+                    <div class="site-search-row site-search-row--with-scientist">
+    <a class="site-mobile-instagram"
+       href="https://www.instagram.com/napk.innotes"
+       target="_blank"
+       rel="me noopener noreferrer"
+       aria-label="Seguir a Napkin Notes en Instagram">
+        <svg class="site-social-svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.76 3.76 0 0 0 4 7.75v8.5A3.76 3.76 0 0 0 7.75 20h8.5A3.76 3.76 0 0 0 20 16.25v-8.5A3.76 3.76 0 0 0 16.25 4h-8.5ZM12 7.35A4.65 4.65 0 1 1 7.35 12 4.65 4.65 0 0 1 12 7.35Zm0 2A2.65 2.65 0 1 0 14.65 12 2.65 2.65 0 0 0 12 9.35Zm5.1-2.7a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/>
+            </svg>
+    </a>
+
+    <form class="site-search" action="https://napkinnotes.es/search" onsubmit="return validateForm(this.elements['q'].value);">
+        <input type="text" placeholder="Buscar" name="q" id="tipue_search_input">
+    </form>
+
+    <a class="site-mobile-x"
+       href="https://play.google.com/store/apps/details?id=es.napkinnotes.app"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Descargar la app de Napkin Notes en Google Play">
+        📱
+    </a>
+
+    <a class="site-mobile-scientist"
+       href="https://napkinnotes.es/cientifica_de_la_semana"
+       aria-label="Jugar a Científica de la semana">
+        <img src="https://napkinnotes.es/pages/cientifica_del_mes/imagenes/logo_cientifica_semana.png" alt="">
+    </a>
+</div>
+                </div>
+            </header>
+
+            <main class="site-main">
+                <div class="site-main__inner">
+<article itemscope class="nn-article-page">
+
+<div class="nn-article-hero">
+    <div class="nn-article-hero__inner">
+        <div class="nn-article-hero__content">
+            <div class="nn-article-hero__meta">
+                <span class="nn-article-hero__category">Matemáticas</span>
+                <span class="nn-article-hero__dot">•</span>
+                <time itemprop="dateCreated" datetime="2026-12-22T00:00:00+01:00">22 de diciembre de 2026</time>
+            </div>
+
+            <div class="nn-article-hero__heading">
+                <div class="nn-article-hero__title-wrap">
+                    <h1 class="nn-article-hero__title">
+                        <a href="https://napkinnotes.es/tinder-feynman-problema-restaurante">Tinder, Feynman y las matemáticas de encontrar&nbsp;pareja</a>
+                    </h1>
+                </div>
+
+                <aside class="nn-article-hero__side">
+                    <div class="nn-article-hero__side-label">Subtítulo</div>
+                    <div class="nn-article-hero__subtitle">¿Cuánto vale una cita más cuando solo te quedan diez noches?</div>
+                </aside>
+            </div>
+
+            <p class="nn-article-hero__summary"><p>Diez noches, una buena cita y cientos de perfiles por descubrir. El problema del restaurante de Feynman nos enseña a calcular cuándo compensa seguir&nbsp;buscando.</p></p>
+
+        </div>
+    </div>
+</div>
+
+<div class="nn-article-layout nn-article-layout--no-toc">
+    <div class="nn-article-main">
+        <div class="nn-article-content">
+            
+            <p>Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red&nbsp;flags</p>
+<p>Buscar una alternativa mejor parece razonable. Repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar de las&nbsp;anteriores.</p>
+<p>Richard Feynman se enfrentó a una versión de este dilema a finales de los años setenta. Afortunadamente para la física, su problema no tenía que ver con encontrar pareja, sino con elegir qué comer. La solución que escribió durante un almuerzo acabaría convirtiéndose, décadas después, en objeto de un estudio sobre cómo tomamos decisiones bajo&nbsp;incertidumbre.</p>
+<h1 id="diez-noches-y-un-pequeno-problema-de-optimizacion">Diez noches y un pequeño problema de optimización<a class="headerlink" href="#diez-noches-y-un-pequeno-problema-de-optimizacion" title="Permanent link"> </a></h1>
+<p>Antes de entrar en las matemáticas, probemos un experimento al hemos bautizado <strong>Feynman Dating — Love, science <span class="amp">&amp;</span> poor decisions</strong>.</p>
+<p>El contexto es el siguiente, digamos que dispones de diez noches para tener citas. Entre los posibles candidatos encontrarás a un astrofísico que necesita espacio, preferiblemente interestelar, una química que exige resultados reproducibles y un investigador posdoctoral que busca algo estable, aunque su contrato probablemente nunca lo&nbsp;sea.</p>
+<p>La primera noche conoces a alguien nuevo y en las siguientes puedes repetir una cita con cualquiera de las personas conocidas o probar suerte con un perfil desconocido. Cada nueva cita revela una puntuación de compatibilidad aleatoria, distribuida uniformemente entre 0 y 100, independiente de las anteriores y constante durante la partida, digamos que es cuan bien te lo pasas con esa persona. Tanto conocer a alguien como repetir consume una&nbsp;noche.</p>
+<p>Tu objetivo es pasartelo lo mejor posible durante esa escapada es decir conseguir la mayor suma de puntos durante las diez noches. Encontrar a alguien con una compatibilidad de 99 en la última cita puede no servirte de mucho si las nueve anteriores han sido un desastre. Tambien puedes encontrar con alguien la primera noche con el que te la pasas medianamente bien, digamos un 70, pero asumes que fuera seguro existen personas con las que te la pasaras mejor, sin embargo la mayoría esta por debajo, vamos lo típico a lo que se refiere tu amiga cuando dice es que las cosas están muy mal ahí&nbsp;afuera. </p>
+<p><strong>Juega una partida antes de seguir leyendo.</strong> Fíjate en qué momento te cuesta más pulsar el botón de conocer a alguien&nbsp;nuevo.</p>
+<p><iframe
+    src="/images/duvier-tynder-feynman/feynman-dating.html"
+    width="100%"
+    height="1100"
+    style="border:0;"
+    loading="lazy"
+    title="Feynman Dating Simulator">
+</iframe>
+</p>
+<p>¿Te fijaste una puntuación mínima desde el principio? ¿La rebajaste al ver que se acababan las noches? Si prefieres jugar en papel, anota un 70 como resultado de la primera cita. Nos quedan nueve noches para averiguar si merece la pena&nbsp;repetir.</p>
+<h2 id="todo-comenzo-en-un-restaurante">Todo comenzó en un restaurante<a class="headerlink" href="#todo-comenzo-en-un-restaurante" title="Permanent link"> </a></h2>
+<p>A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en <em><span class="caps">PNAS</span></em>, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas. Nunca publicó el&nbsp;análisis.</p>
+<p>Leighton guardó las hojas. Décadas después compartió copias con Michael A. Gottlieb, quien <a href="https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html">cuenta cómo intentó descifrarlas</a>. En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron <a href="https://doi.org/10.1073/pnas.2509612123">la reconstrucción y un experimento</a> en el que los comensales elegían entre restaurantes de una&nbsp;ciudad.</p>
+<!-- IMAGEN: manuscrito original de Richard Feynman sobre el problema del restaurante. Incluir pie de figura, procedencia, referencia y condiciones de reproducción verificadas. -->
+<!-- Antes de insertar la imagen, confirmar con los titulares la autorización para reproducirla por separado. PNAS publica el artículo bajo CC BY-NC-ND 4.0 y acredita la figura 1 por separado. Mientras tanto, mantener el enlace al facsímil de Caltech. -->
+
+<p><em>Anotaciones de Richard Feynman. En la primera hoja, según la interpretación recogida por Gottlieb, Feynman compara la&nbsp;calidad <span class="math">\(X\)</span> de la primera elección con un&nbsp;umbral <span class="math">\(S\)</span> para decidir si repite en la segunda comida. Cortesía de Ralph Leighton. Crédito de imagen: Richard P. Feynman (estate). Christian, Russek y Griffiths, <span class="caps">PNAS</span> (2026), fig.&nbsp;1.</em></p>
+<p>Cambia el plato por un perfil y la comida por una cita. La pregunta sigue intacta. Cada vez que pruebas algo nuevo, pagas por averiguar cuánto te gusta con una de las pocas ocasiones que tendrás para&nbsp;disfrutarlo.</p>
+<h2 id="lo-que-cuesta-averiguar-algo">Lo que cuesta averiguar algo<a class="headerlink" href="#lo-que-cuesta-averiguar-algo" title="Permanent link"> </a></h2>
+<p>Llamaremos <strong>explorar</strong> a probar una opción nueva y <strong>explotar</strong> a aprovechar lo aprendido. En el juego, si decides repetir, conviene elegir tu mejor cita. Volver a una peor da menos puntos y no te enseña&nbsp;nada.</p>
+<p>La puntuación&nbsp;desconocida <span class="math">\(X\)</span> es una <strong>variable aleatoria</strong>, una cantidad cuyo resultado depende del azar. Imaginemos que cada perfil se sortea de forma independiente con la misma distribución uniforme continua, dos intervalos de igual longitud tienen la misma probabilidad, es decir tan probable sacar entre 12 y 17 como entre 90 y 95. Ambos intervalos ocupan un 5 % de la&nbsp;escala.</p>
+<p>Tras muchísimos sorteos, la media se acercaría a 50. Por cada resultado posible a cierta distancia por debajo de 50 hay otro igual de probable a la misma distancia por encima. A ese promedio teórico lo llamamos <strong>esperanza matemática</strong>, y lo&nbsp;escribimos <span class="math">\(\mathbb E[X]\)</span>.</p>
+<p>Si ya tienes un 70, explorar te dará en promedio 20 puntos menos esta noche. Los 70 a los que renuncias son el <strong>coste de oportunidad</strong> de salir con alguien nuevo. Lo que compras con esa renuncia es la posibilidad de mejorar tus próximas noches. Importa, por tanto, cuántas quedan. Ese es tu <strong>horizonte temporal</strong>.</p>
+<h2 id="la-ultima-noche">La última noche<a class="headerlink" href="#la-ultima-noche" title="Permanent link"> </a></h2>
+<p>Con un 70 conocido, puedes cobrar 70 o probar suerte por una media de 50. Repite. Con un 40, explora. Puede salir un 3 y arruinarte la velada, pero si jugaras muchas partidas en esas condiciones ganarías, en promedio, 10 puntos más&nbsp;explorando.</p>
+<p>Ya tenemos un <strong>umbral</strong>. Por debajo de 50 exploras, por encima repites y en 50 empatas en promedio. Es el caso de las dos comidas de Feynman una vez que ya te has comido la&nbsp;primera.</p>
+<h2 id="con-dos-noches-un-55-se-vuelve-interesante">Con dos noches, un 55 se vuelve interesante<a class="headerlink" href="#con-dos-noches-un-55-se-vuelve-interesante" title="Permanent link"> </a></h2>
+<p>Si repites hoy, mañana seguirás teniendo un 55. Ya sabemos que la última noche lo aceptarías. Total, 110&nbsp;puntos.</p>
+<p>Si exploras hoy, esperas ganar 50. Mañana conservarás el 55 si el sorteo sale mal y podrás repetir el nuevo resultado si sale mejor. Como tendrás al menos 55, seguro que mañana&nbsp;repetirás.</p>
+<p>En el 55 % de los sorteos conservarás el 55. En el 45 % restante sacarás algo entre 55 y 100, con media 77,5. Ponderando cada caso por su probabilidad, mañana esperas&nbsp;ganar</p>
+<div class="math">$$
+0{,}55\times55+0{,}45\times77{,}5=65{,}125.
+$$</div>
+<p>Explorar suma 115,125 puntos esperados en dos noches. <strong>Perder 5 puntos hoy para ganar 10,125 mañana sale a&nbsp;cuenta.</strong></p>
+<p>Sustituye el 55 por cualquier&nbsp;puntuación <span class="math">\(b\)</span> entre 50 y 100. La misma cuenta da para las dos&nbsp;noches</p>
+<div class="math">$$
+50+\frac{b}{100}b+
+\frac{100-b}{100}\frac{100+b}{2}
+=100+\frac{b^2}{200}.
+$$</div>
+<p>Al igualar el resultado&nbsp;a <span class="math">\(2b\)</span> obtenemos <span class="math">\((200-b)^2=20000\)</span>. El empate ocurre&nbsp;en <span class="math">\(b=200-\sqrt{20000}\approx58{,}6\)</span>. Por debajo de 50 también conviene explorar. Ganas en promedio esta noche y mañana aún podrás hacer todo lo que habrías hecho si hubieras&nbsp;repetido.</p>
+<h2 id="resolver-diez-noches-empezando-por-el-final">Resolver diez noches empezando por el final<a class="headerlink" href="#resolver-diez-noches-empezando-por-el-final" title="Permanent link"> </a></h2>
+<p>Acabamos de usar la solución de una noche para resolver dos. Podemos guardar esa respuesta, usarla para resolver tres y continuar hasta diez. Decidir cuándo dejar de explorar es un problema de <strong>parada óptima</strong>. Esta forma de resolverlo se llama <strong>programación dinámica</strong>.</p>
+<p>¿Qué necesitas recordar de la partida? Bastan las noches&nbsp;restantes <span class="math">\(n\)</span>, incluida la de hoy, y tu&nbsp;récord <span class="math">\(b\)</span>. Los puntos acumulados ya son tuyos. Los perfiles anteriores no cambian el próximo sorteo y, para repetir, basta conocer el mejor. Estas dos cantidades describen el <strong>estado</strong> del&nbsp;juego.</p>
+<p>Llamemos <span class="math">\(V_n(b)\)</span> a la máxima suma de puntos que puedes esperar <strong>de aquí en adelante</strong> si decides lo mejor posible. Cuando se acaban las&nbsp;noches, <span class="math">\(V_0(b)=0\)</span>.</p>
+<p>Repetir te&nbsp;paga <span class="math">\(b\)</span> y deja el mismo récord para mañana. Explorar te&nbsp;paga <span class="math">\(X\)</span> y actualiza el récord al mayor&nbsp;entre <span class="math">\(b\)</span> y <span class="math">\(X\)</span>. En ambos casos gastas una noche. Suma lo de hoy y lo que esperas conseguir después, y elige la mayor de las dos cantidades. Acabas de construir una <strong>ecuación de Bellman</strong>.</p>
+<div class="math">$$
+V_n(b)=\max\left\{
+\begin{aligned}
+&amp;b+V_{n-1}(b),\\
+&amp;\mathbb{E}_X\left[X+V_{n-1}(\max(b,X))\right]
+\end{aligned}
+\right\}.
+$$</div>
+<p>Cada máximo tiene su función. El interior guarda el récord después de ver el resultado. El exterior elige qué hacer <strong>antes</strong> de verlo. Por eso hay que promediar la segunda línea sobre todos los posibles valores&nbsp;de <span class="math">\(X\)</span>. Elegir después de conocer la puntuación sería una prestación bastante ambiciosa para Tinder&nbsp;Premium.</p>
+<h2 id="la-estrategia-de-feynman-en-una-servilleta">La estrategia de Feynman en una servilleta<a class="headerlink" href="#la-estrategia-de-feynman-en-una-servilleta" title="Permanent link"> </a></h2>
+<p>Dividamos las puntuaciones por 100.&nbsp;Ahora <span class="math">\(b=0{,}7\)</span> significa 70 puntos&nbsp;y <span class="math">\(X\)</span> se distribuye uniformemente entre 0 y&nbsp;1.</p>
+<p>Considera dos planes. Repetir hasta el final&nbsp;proporciona <span class="math">\(nb\)</span>. Explorar una vez y luego repetir el mejor resultado da, en&nbsp;promedio, <span class="math">\(1/2\)</span> hoy y el nuevo récord cada una de&nbsp;las <span class="math">\(n-1\)</span> noches&nbsp;siguientes.</p>
+<p>Calculemos ese récord medio. Si&nbsp;sale <span class="math">\(x&lt;b\)</span>,&nbsp;guardamos <span class="math">\(b\)</span>. Si&nbsp;sale <span class="math">\(x&gt;b\)</span>,&nbsp;guardamos <span class="math">\(x\)</span>. Para sumar todos los resultados posibles, cada pequeño intervalo de&nbsp;anchura <span class="math">\(dx\)</span> aporta su valor multiplicado por su probabilidad, que aquí&nbsp;es <span class="math">\(dx\)</span>. Es la versión continua de la cuenta del&nbsp;55.</p>
+<div class="math">$$
+\begin{aligned}
+\mathbb E[\max(b,X)]
+&amp;=\int_0^b b\,dx+\int_b^1 x\,dx\\
+&amp;=b^2+\frac{1-b^2}{2}
+=\frac{1+b^2}{2}.
+\end{aligned}
+$$</div>
+<p>Los planes empatan&nbsp;cuando</p>
+<div class="math">$$
+nb=\frac12+(n-1)\frac{1+b^2}{2}.
+$$</div>
+<p>Multiplica por dos y agrupa los términos que&nbsp;llevan <span class="math">\(n\)</span>. Aparece un cuadrado&nbsp;perfecto.</p>
+<div class="math">$$
+\begin{aligned}
+2nb&amp;=n+(n-1)b^2,\\
+n(1-b)^2&amp;=b^2,\\
+\sqrt n(1-b)&amp;=b.
+\end{aligned}
+$$</div>
+<p>Podemos tomar la raíz positiva porque&nbsp;tanto <span class="math">\(b\)</span> como <span class="math">\(1-b\)</span> son no negativos. Despejando obtenemos el&nbsp;umbral</p>
+<div class="math">$$
+\boxed{b_n^*=\frac{\sqrt n}{1+\sqrt n}}.
+$$</div>
+<p>Falta justificar un detalle considerable. ¿Quién nos asegura que explorar tres veces seguidas no cambia la&nbsp;frontera?</p>
+<p>Restemos al plan de explorar una vez el de repetir siempre. La ventaja&nbsp;es</p>
+<div class="math">$$
+\Delta_n(b)=\frac12-b+\frac{n-1}{2}(1-b)^2.
+$$</div>
+<p>El primer&nbsp;término, <span class="math">\(1/2-b\)</span>, mide lo que ganas o pierdes hoy. El segundo tiene una interpretación preciosa. Superas el récord con&nbsp;probabilidad <span class="math">\(1-b\)</span>. Cuando lo superas, mejoras en promedio la mitad del hueco&nbsp;disponible, <span class="math">\((1-b)/2\)</span>. Y puedes cobrar esa&nbsp;mejora <span class="math">\(n-1\)</span> veces.</p>
+<p>Con cada noche que&nbsp;pasa, <span class="math">\(n\)</span> disminuye y el récord solo puede mantenerse o subir. <strong>Ambos cambios reducen o dejan igual la ventaja de explorar.</strong> Esto permite demostrar la regla empezando por la última noche, que ya&nbsp;resolvimos.</p>
+<p>Supón que la regla funciona con una noche menos. Si&nbsp;hoy <span class="math">\(\Delta_n(b)\leq0\)</span>, mañana seguirá siendo no positiva, hagas lo que hagas. Por la regla de mañana, repetirás hasta el final. Así que los dos planes comparados cubren exactamente las continuaciones óptimas y puedes repetir&nbsp;hoy.</p>
+<p>Si <span class="math">\(\Delta_n(b)&gt;0\)</span>, una sola exploración ya mejora el plan de repetir siempre. ¿Y repetir hoy para explorar mañana? Puedes adelantar esa primera exploración a hoy y trasladar la repetición al hueco que deja. Obtienes el mismo sorteo y, para cuando repitas, podrás usar un récord igual o mejor. Por tanto, conviene explorar ya y volver a calcular. Esto completa el argumento para cualquier número de&nbsp;noches.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Noches restantes</th>
+<th style="text-align: right;">Umbral óptimo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">90,9 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">81,7 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">75,0 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">69,1 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">66,7 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">58,6 %</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">50,0 %</td>
+</tr>
+</tbody>
+</table>
+<p>Recupera el 70 de la primera cita. Con nueve noches, la ventaja de probar una vez más&nbsp;es <span class="math">\(-0{,}20+8(0{,}30)^2/2=0{,}16\)</span>, es decir, <strong>16 puntos acumulados</strong>. Con cuatro noches,&nbsp;sale <span class="math">\(-0{,}20+3(0{,}30)^2/2=-0{,}065\)</span>. Perderías 6,5 puntos en promedio. El 70 sigue siendo el mismo. Lo que se ha encogido es el tiempo para rentabilizar el&nbsp;descubrimiento.</p>
+<h2 id="cuando-la-suerte-tiene-otra-distribucion">Cuando la suerte tiene otra distribución<a class="headerlink" href="#cuando-la-suerte-tiene-otra-distribucion" title="Permanent link"> </a></h2>
+<p>La cuenta anterior funciona sin suponer que todas las puntuaciones sean igual de frecuentes. Para sorteos independientes de una misma distribución conocida, con media finita y opciones recuperables de valor fijo, la frontera&nbsp;satisface</p>
+<div class="math">$$
+nb=\mathbb E[X]+(n-1)\mathbb E[\max(b,X)].
+$$</div>
+<p>Basta calcular ambos promedios con las probabilidades adecuadas. Incluso manteniendo la media en 58, una herramienta que siempre rinde 58 jamás mejorará tu 70. La mezcla de 50 y 90 sí puede hacerlo. Poder descartar los malos resultados futuros y conservar los extraordinarios da valor a esa&nbsp;dispersión.</p>
+<p>Si desconoces las probabilidades, una prueba también te enseña algo sobre las herramientas pendientes. Y si el rendimiento fluctúa, quizá necesites probar la misma varias veces. En el problema clásico del <strong>bandido multibrazo</strong>, cada palanca de una máquina ofrece premios aleatorios y debes aprender cuáles pagan mejor mientras juegas. El <strong>aprendizaje por refuerzo</strong> amplía la pregunta a situaciones donde tus acciones también pueden cambiar el entorno y las oportunidades&nbsp;futuras.</p>
+<h2 id="hacemos-estas-cuentas-los-humanos">¿Hacemos estas cuentas los humanos?<a class="headerlink" href="#hacemos-estas-cuentas-los-humanos" title="Permanent link"> </a></h2>
+<p>Christian, Russek y Griffiths analizaron a 2 520 participantes en un experimento prerregistrado. Cada persona vio 84 ejemplos de puntuaciones y jugó una sola estancia de 7, 14 o 28 noches. Había cuatro distribuciones posibles, uniforme, triangular, exponencial y de ley de potencias. Para observar suficientes decisiones difíciles al final, los investigadores limitaron en algunas condiciones las puntuaciones disponibles durante parte de la estancia sin avisar a los&nbsp;jugadores.</p>
+<p>El comportamiento colectivo encajaba bien con un umbral que bajaba en línea recta al reducirse la <strong>fracción</strong> de noches pendientes. La pendiente era común y la altura de la recta dependía de la distribución y de la duración total. Las primeras noches mostraban además una inclinación extra a&nbsp;explorar.</p>
+<p>¿Cuánto costaba sustituir la curva por una recta? Según la <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13250586/">figura 4 del estudio</a>, al aplicar sin errores aleatorios la regla lineal ajustada a los participantes, su puntuación esperada quedaba cerca del óptimo. Esa comparación evalúa la regla estimada. Una persona concreta podía apartarse de&nbsp;ella.</p>
+<p>Una regla práctica que ahorra cálculos se llama <strong>heurística</strong>. Si pensar también consume tiempo y esfuerzo, interesa saber cuántos puntos adicionales compra cada cálculo. Esa es una pregunta de <strong>racionalidad limitada</strong>.</p>
+<h2 id="lo-que-se-queda-fuera-de-la-servilleta">Lo que se queda fuera de la servilleta<a class="headerlink" href="#lo-que-se-queda-fuera-de-la-servilleta" title="Permanent link"> </a></h2>
+<p>En un laboratorio puedes gastar las horas de telescopio que quedan en rastrear nuevas fuentes o en obtener un espectro más preciso de una candidata. Si buscas reducir la incertidumbre de una medida, cada observación cambia el valor de la siguiente. En una plataforma de música, recomendar un género nuevo durante un trayecto permite aprender gustos, pero repetir la canción favorita por duodécima vez puede modificar esos gustos de forma bastante&nbsp;drástica.</p>
+<p>Al buscar empleo, otra entrevista consume tiempo antes de que venza una oferta. El salario, la estabilidad y la libertad de investigación difícilmente caben en una cifra. Las ofertas pueden depender del mismo presupuesto, el plazo puede cambiar y rechazar una plaza puede ser irreversible. En cada caso conviene revisar qué se gana, qué se aprende y qué opciones seguirán abiertas&nbsp;mañana.</p>
+<p>Y en una cita real hay dos personas tomando decisiones. Hay reciprocidad, consentimiento, preferencias que cambian y cosas que solo se descubren al volver a quedar. Hasta la distinción entre explorar y repetir se viene&nbsp;abajo.</p>
+<p>Vuelve ahora a la partida. Con tu 70 y una sola noche aún tienes un 30 % de posibilidades de batir el récord. Exactamente las mismas que cuando te quedaban nueve. Lo que ha caído a cero es el número de veces que podrás aprovechar después lo&nbsp;aprendido.</p>
+<p><strong>La probabilidad de descubrir algo mejor puede permanecer intacta mientras el valor futuro de descubrirlo&nbsp;desaparece.</strong></p>
+<hr />
+<p><strong>Para seguir leyendo</strong> · Brian Christian, Evan M. Russek y Thomas L. Griffiths (2026). <a href="https://doi.org/10.1073/pnas.2509612123">Resolving Feynman’s restaurant problem reveals optimal solutions and human strategies</a>. <em><span class="caps">PNAS</span></em>, 123, e2509612123. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13250586/">Texto completo</a> · Michael A. Gottlieb, <a href="https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html">Feynman’s Restaurant Problem Revealed</a>, Caltech, con facsímil y transcripción&nbsp;parcial.</p>
+<script type="text/javascript">if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width < 768) ? "left" : align;
+        indent = (screen.width < 768) ? "0em" : indent;
+        linebreak = (screen.width < 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'STIX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+</script>
+
+             
+
+
+<div class="applause_button">
+    <applause-button url=https://napkinnotes.es/tinder-feynman-problema-restaurante> </applause-button>
+</div>
+
+ 
+            
+            
+    <div class="nn-author-box">
+
+        <div class="nn-author-box__content">
+            <div class="nn-author-box__label">Autor</div>
+            <h3 class="nn-author-box__name">Duvier Suárez-Fontanella</h3>
+
+
+            <div class="nn-author-box__links">
+
+            </div>
+        </div>
+    </div>
+
+            
+<section class="nn-comments">
+    <h2 class="nn-comments__title">Comentarios</h2>
+
+
+<div class="nn-comments__form-block">
+    <h2 class="nn-comments__form-title">Enviar un comentario</h2>
+
+    <p class="nn-comments__intro">
+        ¿Qué te ha parecido? Déjanos tu comentario.
+        <span class="nn-comments__note">
+            Todos los comentarios serán revisados antes de su publicación a fin de mantener un espacio respetuoso, libre de spam y acorde a las normas editoriales.
+        </span>
+    </p>
+        <div id="nn-reply-notice" class="nn-reply-notice" hidden>
+    Respondiendo a <strong id="nn-reply-author"></strong>.
+    <button id="nn-reply-cancel" type="button">Cancelar respuesta</button>
+</div>
+        <div class="nn-comments__box">
+            <form
+                class="nn-comment-form"
+                id="nn-comment-form"
+                action="https://formspree.io/f/mkokjgka"
+                method="POST">
+
+                <input type="hidden" name="_subject" value="Nuevo comentario en Napkin Notes">
+                <input type="hidden" name="articulo" value="Tinder, Feynman y las matemáticas de encontrar pareja">
+                <input type="hidden" name="article_key" value="tinder-feynman-problema-restaurante">
+                <input type="hidden" name="url_articulo" value="https://napkinnotes.es/tinder-feynman-problema-restaurante">
+                <input id="nn-comment-type" type="hidden" name="tipo_comentario" value="comentario">
+                <input id="nn-comment-reply-to-author" type="hidden" name="respuesta_a_autor" value="">
+                <input id="nn-comment-reply-to-id" type="hidden" name="respuesta_a_id" value="">
+
+                
+                <div class="nn-comment-form__row">
+                    <label for="comment-name">Nombre</label>
+                    <input id="comment-name" type="text" name="nombre" required>
+                </div>
+
+                <div class="nn-comment-form__row">
+                    <label for="comment-email">Email (opcional)</label>
+                    <input id="comment-email" type="email" name="email">
+                </div>
+
+                <div class="nn-comment-form__row">
+                    <label for="comment-text">Comentario</label>
+                    <textarea id="comment-text" name="comentario" rows="6" required></textarea>
+                </div>
+
+                <p id="nn-comment-form-status" class="nn-comment-form__status"></p>
+
+                <button class="nn-home-sidebar__button" type="submit">Enviar comentario</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+            <hr/>
+         </div>
+    </div>
+</div>
+
+<aside id="article-sidebar" class="nn-article-sidebar">
+    <div class="nn-sticky-card">
+
+        <div class="nn-article-meta-card">
+            <div class="nn-article-meta-card__section">
+                <div class="nn-article-meta-card__eyebrow">Ficha del artículo</div>
+
+                <div class="nn-article-meta-row">
+                    <span class="nn-article-meta-row__label">Publicado</span>
+                    <time class="nn-article-meta-row__value" itemprop="dateCreated" datetime="2026-12-22T00:00:00+01:00">
+                        22 de diciembre de 2026
+                    </time>
+                </div>
+
+                <div class="nn-article-meta-row nn-article-meta-row--stack">
+                    <span class="nn-article-meta-row__label">Categoría</span>
+                    <div class="nn-article-meta-badges">
+                        <a class="nn-article-meta-badge nn-article-meta-badge--category"
+                           href="https://napkinnotes.es/categories#matematicas-ref">
+                            Matemáticas
+                        </a>
+                    </div>
+                </div>
+
+                <div class="nn-article-meta-row nn-article-meta-row--stack">
+                    <span class="nn-article-meta-row__label">Tags</span>
+                    <div class="nn-article-meta-tags">
+                        <a class="nn-article-meta-tag"
+                           href="https://napkinnotes.es/tags#probabilidad-richard-feynman-teoria-de-la-decision-parada-optima-programacion-dinamica-ref">
+                            probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nn-article-meta-card__section nn-article-meta-card__section--share">
+                <div class="nn-article-meta-card__eyebrow">¿Te ha gustado este artículo?</div>
+                <p class="nn-article-meta-card__share-text">Compártelo</p>
+
+                <div class="nn-share-actions">
+                    <a class="nn-share-actions__button"
+                       href="https://twitter.com/intent/tweet?url=https%3A//napkinnotes.es/tinder-feynman-problema-restaurante&text=Tinder%2C%20Feynman%20y%20las%20matem%C3%A1ticas%20de%20encontrar%C2%A0pareja"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="nn-share-actions__icon">
+                            <path fill="currentColor" d="M18.244 2H21l-6.56 7.498L22.16 22h-6.05l-4.738-6.197L5.95 22H3.192l7.017-8.018L2 2h6.203l4.283 5.658L18.244 2Zm-1.06 18.174h1.527L7.378 3.73H5.74l11.443 16.444Z"/>
+                        </svg>
+                        <span>X</span>
+                    </a>
+
+                    <a class="nn-share-actions__button"
+                       href="https://www.facebook.com/sharer/sharer.php?u=https%3A//napkinnotes.es/tinder-feynman-problema-restaurante%3Fv%3D20261222"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="nn-share-actions__icon">
+                            <path fill="currentColor" d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.6 1.6-1.6h1.7V4.8c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.4V11H8v3h2.6v8h2.9Z"/>
+                        </svg>
+                        <span>Facebook</span>
+                    </a>
+
+                    <a class="nn-share-actions__button"
+                       href="https://api.whatsapp.com/send?text=Tinder%2C%20Feynman%20y%20las%20matem%C3%A1ticas%20de%20encontrar%C2%A0pareja%20https%3A//napkinnotes.es/tinder-feynman-problema-restaurante%3Fv%3D20261222"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="nn-share-actions__icon">
+                            <path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.16 1.6 5.98L0 24l6.28-1.65a11.84 11.84 0 0 0 5.78 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.73.98 1-3.63-.23-.37a9.82 9.82 0 0 1-1.5-5.28c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.88 6.98c0 5.45-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.46-.15-.66.15-.2.3-.76.97-.93 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.47a9.03 9.03 0 0 1-1.67-2.07c-.17-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.66-1.6-.9-2.19-.24-.58-.48-.5-.66-.5h-.56c-.2 0-.5.08-.76.38-.27.3-1.02 1-1.02 2.44 0 1.43 1.05 2.82 1.2 3.02.15.2 2.06 3.15 5 4.42.7.3 1.24.48 1.67.61.7.22 1.33.19 1.83.12.56-.08 1.76-.72 2-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.56-.35Z"/>
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+
+                    <button class="nn-share-actions__button nn-share-actions__button--copy"
+                            type="button"
+                            data-copy-url="https://napkinnotes.es/tinder-feynman-problema-restaurante">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="nn-share-actions__icon">
+                            <path fill="currentColor" d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1Zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H10V7h9v14Z"/>
+                        </svg>
+                        <span>Copiar enlace</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</aside>
+
+</article>
+<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+    <!-- Background of PhotoSwipe.
+         It's a separate element as animating opacity is faster than rgba(). -->
+    <div class="pswp__bg"></div>
+
+    <!-- Slides wrapper with overflow:hidden. -->
+    <div class="pswp__scroll-wrap">
+
+        <!-- Container that holds slides.
+            PhotoSwipe keeps only 3 of them in the DOM to save memory.
+            Don't modify these 3 pswp__item elements, data is added later on. -->
+        <div class="pswp__container">
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+            <div class="pswp__item"></div>
+        </div>
+
+        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+        <div class="pswp__ui pswp__ui--hidden">
+
+            <div class="pswp__top-bar">
+
+                <!--  Controls are self-explanatory. Order can be changed. -->
+
+                <div class="pswp__counter"></div>
+
+                <button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+                <button class="pswp__button pswp__button--share" title="Share"></button>
+
+                <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+                <button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+                <!-- Preloader demo https://codepen.io/dimsemenov/pen/yyBWoR -->
+                <!-- element will get class pswp__preloader--active when preloader is running -->
+                <div class="pswp__preloader">
+                    <div class="pswp__preloader__icn">
+                      <div class="pswp__preloader__cut">
+                        <div class="pswp__preloader__donut"></div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                <div class="pswp__share-tooltip"></div>
+            </div>
+
+            <button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+            </button>
+
+            <button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+            </button>
+
+            <div class="pswp__caption">
+                <div class="pswp__caption__center"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>                </div>
+            </main>
+        </div>
+
+<footer>
+    <div class="nn-footer-inner">
+        <div class="nn-footer-copy">
+            <div>
+                Contenido publicado bajo licencia <a rel="license nofollow noopener noreferrer"
+    href="http://creativecommons.org/licenses/by/4.0/" target="_blank">
+    Creative Commons Atribución 4.0 Internacional</a>.
+            </div>
+
+
+
+
+            <div class="web-developers">
+                Web creada y desarrollada por <strong>David Figueruelo Hernán</strong> y <strong>Duvier Suarez Fontanella</strong>
+            </div>
+
+            <div id="fpowered">
+                Funciona con <a href="http://getpelican.com/" title="Pelican Home Page" target="_blank" rel="nofollow noopener noreferrer">Pelican</a>
+                · Tema <a href="https://elegant.oncrashreboot.com/" title="Theme Elegant Home Page" target="_blank" rel="nofollow noopener noreferrer">Elegant</a>
+            </div>
+        </div>
+
+        <div class="nn-footer-contact">
+
+            <a class="nn-footer-contact__link"
+               href="https://www.instagram.com/napk.innotes"
+               target="_blank"
+               rel="me noopener noreferrer"
+               aria-label="Seguir a Napkin Notes en Instagram">
+                <span class="nn-footer-contact__icon">
+                    <svg class="nn-footer-contact__svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill="currentColor" d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.76 3.76 0 0 0 4 7.75v8.5A3.76 3.76 0 0 0 7.75 20h8.5A3.76 3.76 0 0 0 20 16.25v-8.5A3.76 3.76 0 0 0 16.25 4h-8.5ZM12 7.35A4.65 4.65 0 1 1 7.35 12 4.65 4.65 0 0 1 12 7.35Zm0 2A2.65 2.65 0 1 0 14.65 12 2.65 2.65 0 0 0 12 9.35Zm5.1-2.7a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/>
+                    </svg>
+                </span>
+                <span>Síguenos en Instagram</span>
+                <strong>@napk.innotes</strong>
+            </a>
+
+            <a class="nn-footer-contact__link"
+               href="https://play.google.com/store/apps/details?id=es.napkinnotes.app"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Descargar la app de Napkin Notes en Google Play">
+                <span class="nn-footer-contact__icon">📱</span>
+                <span>Descarga nuestra app</span>
+                <strong>Disponible en Google Play</strong>
+            </a>
+
+            <a class="nn-footer-contact__link"
+               href="mailto:napkiin.notes@proton.me"
+               aria-label="Enviar correo a Napkin Notes">
+                <span class="nn-footer-contact__icon">✉</span>
+                <span>Contacto</span>
+                <strong>napkiin.notes@proton.me</strong>
+            </a>
+        </div>
+    </div>
+</footer>
+    <script src="//code.jquery.com/jquery.min.js"></script>
+<script src="//netdna.bootstrapcdn.com/twitter-bootstrap/2.3.2/js/bootstrap.min.js"></script>
+<script src="https://napkinnotes.es/theme/js/elegant.prod.9e9d5ce754.js"></script>
+<script>
+    function validateForm(query)
+    {
+        return (query.length > 0);
+    }
+</script>
+<script>
+    let bgShift = 0;
+
+    window.addEventListener("scroll", () => {
+      bgShift = Math.min(window.scrollY * 0.08, 60);
+      document.documentElement.style.setProperty('--bg-shift', bgShift + 'px');
+    });
+</script>
+
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("nn-comment-form");
+    const status = document.getElementById("nn-comment-form-status");
+
+    if (!form || !status) return;
+
+    const subjectInput = document.getElementById("nn-comment-subject");
+    const typeInput = document.getElementById("nn-comment-type");
+    const replyToAuthorInput = document.getElementById("nn-comment-reply-to-author");
+    const replyToIdInput = document.getElementById("nn-comment-reply-to-id");
+
+    const replyNotice = document.getElementById("nn-reply-notice");
+    const replyAuthorLabel = document.getElementById("nn-reply-author");
+    const replyCancel = document.getElementById("nn-reply-cancel");
+    const commentTextarea = document.getElementById("comment-text");
+
+    function clearReplyMode() {
+        if (subjectInput) subjectInput.value = "Nuevo comentario en Napkin Notes";
+        if (typeInput) typeInput.value = "comentario";
+        if (replyToAuthorInput) replyToAuthorInput.value = "";
+        if (replyToIdInput) replyToIdInput.value = "";
+
+        if (replyNotice) replyNotice.hidden = true;
+        if (replyAuthorLabel) replyAuthorLabel.textContent = "";
+    }
+
+    document.querySelectorAll(".nn-comment__reply-button").forEach(function (button) {
+        button.addEventListener("click", function () {
+            const author = button.getAttribute("data-reply-author") || "";
+            const replyId = button.getAttribute("data-reply-id") || "";
+
+            if (subjectInput) subjectInput.value = "Nueva respuesta a un comentario en Napkin Notes";
+            if (typeInput) typeInput.value = "respuesta";
+            if (replyToAuthorInput) replyToAuthorInput.value = author;
+            if (replyToIdInput) replyToIdInput.value = replyId;
+
+            if (replyAuthorLabel) replyAuthorLabel.textContent = author;
+            if (replyNotice) replyNotice.hidden = false;
+
+            form.scrollIntoView({ behavior: "smooth", block: "start" });
+
+            if (commentTextarea) {
+                commentTextarea.focus();
+            }
+        });
+    });
+
+    if (replyCancel) {
+        replyCancel.addEventListener("click", clearReplyMode);
+    }
+
+    async function handleSubmit(event) {
+        event.preventDefault();
+
+        const data = new FormData(form);
+        status.textContent = "Enviando...";
+
+        try {
+            const response = await fetch(form.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+                if (typeInput && typeInput.value === "respuesta") {
+                    status.textContent = "Respuesta enviada. La revisaremos antes de publicarla.";
+                } else {
+                    status.textContent = "Comentario enviado. Lo revisaremos antes de publicarlo.";
+                }
+
+                form.reset();
+                clearReplyMode();
+            } else {
+                const result = await response.json();
+                if (result && result.errors) {
+                    status.textContent = result.errors.map(error => error.message).join(", ");
+                } else {
+                    status.textContent = "No se pudo enviar el comentario.";
+                }
+            }
+        } catch (error) {
+            status.textContent = "No se pudo enviar el comentario.";
+        }
+    }
+
+    form.addEventListener("submit", handleSubmit);
+});
+</script>
+
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const toc = document.querySelector(".nn-article-content > .toc");
+        if (!toc) return;
+
+        const tocLinks = Array.from(toc.querySelectorAll("a[href^='#']"));
+        if (!tocLinks.length) return;
+
+        const headings = tocLinks
+            .map(link => {
+                const id = decodeURIComponent(link.getAttribute("href").slice(1));
+                const target = document.getElementById(id);
+                return target ? { link, target } : null;
+            })
+            .filter(Boolean);
+
+        if (!headings.length) return;
+
+        function setActive(id) {
+           tocLinks.forEach(link => link.classList.remove("is-active"));
+
+           if (window.innerWidth <= 980) return;
+
+           const activeLink = toc.querySelector(`a[href="#${CSS.escape(id)}"]`);
+           if (activeLink) activeLink.classList.add("is-active");
+        }
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                const visible = entries
+                    .filter(entry => entry.isIntersecting)
+                    .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+                if (visible.length) {
+                    setActive(visible[0].target.id);
+                }
+            },
+            {
+                rootMargin: "-18% 0px -62% 0px",
+                threshold: [0.15, 0.35, 0.6]
+            }
+        );
+
+        headings.forEach(({ target }) => observer.observe(target));
+
+        tocLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                tocLinks.forEach(item => item.classList.remove("is-active"));
+                link.classList.add("is-active");
+            });
+        });
+
+        setActive(headings[0].target.id);
+    });
+    </script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const copyButton = document.querySelector(".nn-share-actions__button--copy");
+        if (!copyButton) return;
+
+        copyButton.addEventListener("click", async function () {
+            const url = copyButton.getAttribute("data-copy-url");
+            const originalText = copyButton.textContent;
+
+            try {
+                await navigator.clipboard.writeText(url);
+                copyButton.textContent = "Copiado";
+                setTimeout(() => {
+                    copyButton.textContent = originalText;
+                }, 1600);
+            } catch (error) {
+                copyButton.textContent = "No se pudo copiar";
+                setTimeout(() => {
+                    copyButton.textContent = originalText;
+                }, 1600);
+            }
+        });
+    });
+    </script>
+
+
+<!-- Cloudflare Web Analytics -->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e8c5c528a6c9464ab6b495a375bc1c70"}'>
+</script><!-- End Cloudflare Web Analytics -->
+
+    </body>
+</html>
