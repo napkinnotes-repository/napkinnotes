@@ -29,7 +29,7 @@ Tu objetivo es pasartelo lo mejor posible durante esa escapada es decir consegui
 **Juega una partida antes de seguir leyendo.** Fíjate en qué momento te cuesta más pulsar el botón de conocer a alguien nuevo.
 
 <iframe
-    src="images/duvier-tynder-feynman/feynman-dating.html"
+    src="/interactive/feynman-dating.html"
     width="100%"
     height="1100"
     style="border:0;"

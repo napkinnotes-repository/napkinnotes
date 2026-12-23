@@ -108,7 +108,7 @@ SOCIAL = (
     ("X", "https://x.com/napkiinnotes", "Napkin Notes en X"),
 )
 # Elegant theme
-STATIC_PATHS = ["theme/images", "images", "extra", "extra/_redirects", "code", "articulos/template_articulos", "pages/cientifica_del_mes/imagenes"]
+STATIC_PATHS = ["theme/images", "images", "extra","interactive", "extra/_redirects", "code", "articulos/template_articulos", "pages/cientifica_del_mes/imagenes"]
 
 #metadata de netlify
 """EXTRA_PATH_METADATA = {
