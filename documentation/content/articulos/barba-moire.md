@@ -3,8 +3,7 @@ title: "Franjas fantasma: los patrones de moiré"          # vuestro título
 author: David Barba González               # mismo nombre que en la tarjeta de autor
 date: 2026-12-24          # formato YYYY-MM-DD
 layout: articles
-slug: prueba-barba
-status: hidden            # published si ya está listo
+status: published            # published si ya está listo
 category: Física             # categoría con mayúscula inicial
 tags:                     # tags con minúscula inicial
   - óptica
