@@ -1,5 +1,276 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Napkin Notes</title><link href="https://napkinnotes.es/" rel="alternate"/><link href="https://napkinnotes.es/feeds/all-es.atom.xml" rel="self"/><id>https://napkinnotes.es/</id><updated>2026-12-17T00:00:00+01:00</updated><entry><title>Detectando falsificaciones… ¿con ayuda de fractales? (La rebelión de los fractales I I I)</title><link href="https://napkinnotes.es/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i" rel="alternate"/><published>2026-12-17T00:00:00+01:00</published><updated>2026-12-17T00:00:00+01:00</updated><author><name>Paz Albares Vicente</name></author><id>tag:napkinnotes.es,2026-12-17:/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i</id><summary type="html">&lt;p&gt;¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, los fractales han ayudado también a destapar casos de fraude artístico; en esta servilleta te contamos cómo. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson&amp;nbsp;Pollock.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Napkin Notes</title><link href="https://napkinnotes.es/" rel="alternate"/><link href="https://napkinnotes.es/feeds/all-es.atom.xml" rel="self"/><id>https://napkinnotes.es/</id><updated>2026-12-24T00:00:00+01:00</updated><entry><title>Franjas fantasma: los patrones de moiré</title><link href="https://napkinnotes.es/franjas-fantasma-los-patrones-de-moire" rel="alternate"/><published>2026-12-24T00:00:00+01:00</published><updated>2026-12-24T00:00:00+01:00</updated><author><name>David Barba González</name></author><id>tag:napkinnotes.es,2026-12-24:/franjas-fantasma-los-patrones-de-moire</id><summary type="html">&lt;p&gt;Al fotografiar una pantalla aparecen franjas de colores que nuestros ojos no ven. En esta servilleta descubrimos de dónde&amp;nbsp;salen.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#pantallas-y-camaras"&gt;Pantallas y&amp;nbsp;cámaras&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#patrones-de-moire"&gt;Patrones de&amp;nbsp;moiré&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#las-matematicas-de-moire-ecuacion-indicial"&gt;Las matemáticas de moiré: ecuación&amp;nbsp;indicial&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#de-nuevo-pantallas-y-camaras"&gt;De nuevo, pantallas y&amp;nbsp;cámaras&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#referencias"&gt;Referencias&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;p&gt;El otro día le saqué una foto a la página web de Napkin Notes, para fardar de que había acertado a la primera la &lt;a href="https://napkinnotes.es/cientifica_de_la_semana"&gt;Científica de la Semana&lt;/a&gt;. Al hacerlo, me di cuenta de que en la foto se veían franjas de colores, que yo con mis ojos no veía en la pantalla.  ¿Podría haber hecho una captura de pantalla? Sí. Pero si lo hubiese hecho no se me habría ocurrido el tema de este artículo: los patrones de&amp;nbsp;moiré.&lt;/p&gt;
+&lt;h2 id="pantallas-y-camaras"&gt;Pantallas y cámaras&lt;a class="headerlink" href="#pantallas-y-camaras" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;El mercado actual de monitores está dominado por las pantallas &lt;span class="caps"&gt;LCD&lt;/span&gt; (&lt;em&gt;liquid crystal display&lt;/em&gt;) &lt;a class="nn-cite" href="#trendforce"&gt;[1]&lt;/a&gt;. A diferencia de las antiguas teles de culo gordo, basadas en rayos catódicos, un &lt;span class="caps"&gt;LCD&lt;/span&gt; no genera la imagen emitiendo luz, sino filtrándola. Detrás de la pantalla, una fuente de luz (hoy en día, LEDs) ilumina de forma continua. Esa luz atraviesa primero un polarizador, que solo deja pasar la luz que oscila en una dirección concreta. Después cruza una capa de cristal líquido cuyas moléculas se reorientan al aplicarles un voltaje y, con ello, giran más o menos la dirección de polarización de la luz. Al final espera un segundo polarizador que solo deja salir la luz con la polarización adecuada. Así, ajustando el voltaje en cada punto de la pantalla, se decide cuánta luz sale por él. Esos puntos son los píxeles: pequeñas celdas idénticas separadas por un fino marco opaco y ordenadas en una cuadrícula perfectamente&amp;nbsp;regular.&lt;/p&gt;
+&lt;p&gt;Una cámara, en cambio, es una pantalla invertida. En vez de emitir luz desde cada píxel, el objetivo proyecta la imagen de la escena sobre el sensor y la digitaliza contando cuántos fotones le llegan. Como en la pantalla esos píxeles son celdas idénticas ordenadas en una cuadrícula regular, al fotografiarla tenemos dos rejillas una encima de la&amp;nbsp;otra. &lt;/p&gt;
+&lt;h2 id="patrones-de-moire"&gt;Patrones de moiré&lt;a class="headerlink" href="#patrones-de-moire" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Al hacer una foto con nuestro teléfono a una pantalla &lt;span class="caps"&gt;LCD&lt;/span&gt;, lo que en realidad estamos haciendo es superponer dos rejillas de píxeles. Y es justo esta superposición la que produce los patrones extraños que vemos en la fotografía. El periodo de cada rejilla, el ángulo entre las líneas que atraviesan los píxeles y la perspectiva de la imagen que tomamos son los factores que determinan la forma y frecuencia de estas líneas conocidad como patrones de&amp;nbsp;moiré.&lt;/p&gt;
+&lt;p&gt;Los patrones de moiré toman su nombre del término francés moiré, que designa un tipo de tejido caracterizado por presentar efectos visuales ondulados y repetitivos, similares a los que se producen en este fenómeno óptico. Estos patrones no aparecen solamente en tejidos o en fotos, los podemos ver en muchísimos objetos de nuestra vida cotidiana, como los de la Figura&amp;nbsp;1.&lt;/p&gt;
+&lt;figure class="nn-article-figure"&gt;
+  &lt;div style="display: flex; gap: 8px; align-items: flex-start;"&gt;
+    &lt;img src="https://napkinnotes.es/images/barba-moire/vestido-moire.jpeg" style="flex: 0.7475 1 0; min-width: 0; width: 100%; height: auto;" alt="Vestido negro de seda moiré, con cuello y puños de encaje blanco, sobre un maniquí."&gt;
+    &lt;img src="https://napkinnotes.es/images/barba-moire/parada-autobus-moire.jpeg" style="flex: 0.7869 1 0; min-width: 0; width: 100%; height: auto;" alt="Marquesina de autobús con paneles de chapa perforada que, al superponerse, forman franjas."&gt;
+    &lt;img src="https://napkinnotes.es/images/barba-moire/jaula-zoo-moire.jpeg" style="flex: 1.4995 1 0; min-width: 0; width: 100%; height: auto;" alt="Mono ardilla en una jaula cuya doble malla metálica forma franjas onduladas."&gt;
+  &lt;/div&gt;
+  &lt;figcaption&gt;
+    Figura 1. Patrones de moiré en la vida cotidiana. Izquierda: vestido de luto de seda moiré, Estados Unidos, década de 1860; las aguas de la tela dan nombre al fenómeno. Centro: dos paneles de chapa perforada superpuestos en una parada de autobús. Derecha: la doble malla de una jaula del zoológico de San Francisco.
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;h2 id="las-matematicas-de-moire-ecuacion-indicial"&gt;Las matemáticas de moiré: ecuación indicial&lt;a class="headerlink" href="#las-matematicas-de-moire-ecuacion-indicial" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Recopilemos lo aprendido antes de pasar al modelo matemático más sencillo de los patrones. Sabemos que tenemos una fuente de luz continua, y que entre la luz y el detector (nuestros ojos) estamos poniendo dos rejillas superpuestas, giradas entre sí, que taponan la luz. Ahora vamos a ver matemáticamente por qué se forman estos patrones de una manera sencilla, a través de la conocida como ecuación indicial &lt;a class="nn-cite" href="#saveljev"&gt;[2]&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Asumamos, para simplificar el problema, que en vez de tener una cuadrícula de píxeles, tenemos dos familias de rectas paralelas, superpuestas en un plano formando un&amp;nbsp;ángulo &lt;span class="math"&gt;\(\alpha\)&lt;/span&gt; entre ellas (ver Figura &lt;a href="#fig-geometria"&gt;2&lt;/a&gt;). La familia de rectas horizontales tiene un periodo&amp;nbsp;espacial &lt;span class="math"&gt;\(T_1\)&lt;/span&gt; y la de rectas oblicuas un periodo&amp;nbsp;espacial &lt;span class="math"&gt;\(T_2\)&lt;/span&gt;. Imaginemos pues, que detrás de esta rejilla de líneas rectas hay una fuente de luz y que dichas rectas la bloquean. ¿Cuál es la razón por la que se van a formar franjas de moiré en este sencillo sistema? En los puntos de corte de las rectas, el bloqueo de la luz es ineficiente, porque ambas rectas que se cortan están bloqueando el mismo punto. En promedio, por tanto, hay más intensidad lumínica en las zonas donde se cortan las líneas que forman las rejillas que en las zonas donde estas no se solapan y cada una tapa su propio&amp;nbsp;trozo.&lt;/p&gt;
+&lt;figure class="nn-article-figure" id="fig-geometria"&gt;
+    &lt;img src="https://napkinnotes.es/images/barba-moire/geometria-moire-pedro.jpeg" alt="Dos familias de rectas paralelas superpuestas, una horizontal y otra girada un ángulo alfa, y las líneas de moiré que forman."&gt;
+  &lt;figcaption&gt;
+  Figura 2. Geometría del moiré: dos familias de rectas paralelas, de periodos \(T_1\) y \(T_2\), que forman un ángulo \(\alpha\), generan líneas de moiré de periodo \(T_m\).
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;p&gt;¿Cómo percibe esto el ojo? Nosotros no somos capaces de distinguir cada línea (no podemos distinguir píxeles individuales en una pantalla), así que lo que hacemos es promediar la luz que llega de pequeñas zonas, cuyo&amp;nbsp;tamaño &lt;span class="math"&gt;\(R\)&lt;/span&gt; es mucho mayor que los periodos espaciales de la&amp;nbsp;rejilla, &lt;span class="math"&gt;\(T_1, \ T_2\)&lt;/span&gt;. Así, y centrándonos en el ejemplo de la Figura &lt;a href="#fig-geometria"&gt;2&lt;/a&gt;, esperamos ver franjas de claridad a lo largo de las rectas representadas con línesa discontinuas. Pero solo vamos a poder ver estas franjas si su periodo&amp;nbsp;espacial &lt;span class="math"&gt;\(T_m\)&lt;/span&gt; es mucho más grande que el de las rejillas, de forma que no se pierda al promediar. Fijaos en que, en la Figura &lt;a href="#fig-geometria"&gt;2&lt;/a&gt;, los puntos de corte también se alinean en la dirección perpendicular a las líneas discontinuas. Sin embargo, en esa dirección están tan juntos, a una distancia incluso menor&amp;nbsp;que &lt;span class="math"&gt;\(T_1\)&lt;/span&gt; y &lt;span class="math"&gt;\(T_2\)&lt;/span&gt;, que el ojo los promedia igual que hace con las propias rectas, y esas franjas no llegan a&amp;nbsp;verse. &lt;/p&gt;
+&lt;p&gt;Calculemos &lt;span class="math"&gt;\(T_m\)&lt;/span&gt; en función&amp;nbsp;de &lt;span class="math"&gt;\(T_1, \ T_2, \alpha\)&lt;/span&gt;. Para ello, vamos a escribir las ecuaciones para ambas familias de&amp;nbsp;rectas:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\begin{aligned}
+y = m T_1 \\
+-x \sin \alpha + y \cos \alpha &amp;amp;= n T_2,
+\end{aligned}
+$$&lt;/div&gt;
+&lt;p&gt;
+donde &lt;span class="math"&gt;\(n\)&lt;/span&gt; y &lt;span class="math"&gt;\(m\)&lt;/span&gt; son enteros. Hemos escrito estas rectas en su forma normal, igualando la distancia de cada recta al origen con el producto escalar entre el vector de&amp;nbsp;posición &lt;span class="math"&gt;\(\vec{r}=(x,y)\)&lt;/span&gt; de uno de sus puntos y el vector normal unitario correspondiente&amp;nbsp;(&lt;span class="math"&gt;\(\vec{d}_1=(0,1)\)&lt;/span&gt; o &lt;span class="math"&gt;\(\vec{d}_2=(-\sin \alpha, \cos \alpha)\)&lt;/span&gt; en dependencia de si la familia de rectas&amp;nbsp;es &lt;span class="math"&gt;\(T_1\)&lt;/span&gt; o &lt;span class="math"&gt;\(T_2\)&lt;/span&gt;).&lt;/p&gt;
+&lt;p&gt;El siguiente paso es darnos cuenta de cómo&amp;nbsp;varían &lt;span class="math"&gt;\(m\)&lt;/span&gt; y &lt;span class="math"&gt;\(n\)&lt;/span&gt; al movernos a lo largo de las diagonales de los rombos en la Figura &lt;a href="#fig-geometria"&gt;2&lt;/a&gt;, es decir a lo largo de las líneas discontinuas. Al saltar hacia arriba de un punto de corte al&amp;nbsp;siguiente, &lt;span class="math"&gt;\(m\)&lt;/span&gt; y &lt;span class="math"&gt;\(n\)&lt;/span&gt; crecen una unidad, de forma&amp;nbsp;que:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+m-n=q
+$$&lt;/div&gt;
+&lt;p&gt;
+es constante,&amp;nbsp;con &lt;span class="math"&gt;\(q\)&lt;/span&gt; también entero. Esta es la ecuación indicial. El valor&amp;nbsp;de &lt;span class="math"&gt;\(q\)&lt;/span&gt; no es más que un índice que etiqueta las líneas de moiré, que siguen a las franjas que nuestro ojo detectará como zonas luminosas. Podemos obtener la ecuación de estas rectas de moiré combinando esta última expresión con las ecuaciones de las familias de rectas que forman la rejilla.&amp;nbsp;Así:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+xT_1 \sin \alpha + y \left(T_2 -T_1 \cos \alpha\right)=T_1 T_2 q,
+$$&lt;/div&gt;
+&lt;p&gt;
+que es una familia de rectas con vector normal&amp;nbsp;unitario: 
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\vec{d}_{\rm moiré}=\frac{\left(T_1 \sin \alpha, T_2-T_1 \cos \alpha\right)}{\sqrt{T_1^2+T_2^2-2T_1 T_2\cos \alpha}},
+$$&lt;/div&gt;
+&lt;p&gt;
+por lo que la distancia entre las rectas moiré y, por tanto, el periodo espacial de las mismas,&amp;nbsp;es:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+T_m = \frac{T_1 T_2}{\sqrt{T_1^2 + T_2^2 - 2 T_1 T_2 \cos\alpha}}.
+$$&lt;/div&gt;
+&lt;p&gt;
+A su vez, el ángulo de&amp;nbsp;orientación &lt;span class="math"&gt;\(\theta\)&lt;/span&gt; con la horizontal de las rectas de moiré viene dado&amp;nbsp;por:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\tan \theta=\frac{-T_1 \sin \alpha}{T_2 - T_1 \cos \alpha}.
+$$&lt;/div&gt;
+&lt;p&gt;
+Para el caso simplificado en el que las rejillas tienen el mismo periodo, obtenemos expresiones sencillas para las rectas de&amp;nbsp;moiré:
+&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\tan \theta =- \cot \frac{\alpha}{2}, \ T_m=\frac{T}{2\sin \frac{\alpha}{2}}.
+$$&lt;/div&gt;
+&lt;p&gt;Hagamos una prueba sencilla. En la aplicación que sigue a este párrafo podemos dibujar las dos rejillas y controlar sus periodos espaciales, su ángulo de giro y el grosor de las líneas (recordad que cuanto más gruesas, menos luz dejan pasar). Si después de elegir la estructura entornáis los ojos (equivalente a marcar &amp;#8220;Ver como el ojo&amp;#8221;), podréis ver los patrones de moiré. Si además encendéis el tick de &amp;#8220;Marcar las franjas&amp;#8221;, aparecerán superpuestas las rectas de moiré calculadas con las expresiones que acabamos de obtener y podréis comprobar cómo se ajustan perfectamente al efecto visual observado. El&amp;nbsp;periodo &lt;span class="math"&gt;\(T_m\)&lt;/span&gt; y la inclinación de las franjas que muestra la aplicación salen también de esas mismas&amp;nbsp;expresiones.&lt;/p&gt;
+&lt;div id="nn-moire-lab"&gt;
+&lt;style&gt;
+  #nn-moire-lab { font-family: Arial, sans-serif; display: flex; justify-content: center; margin: 28px 0; }
+  #nn-moire-lab .card { width: 100%; max-width: 640px; border: 1px solid #ccc; border-radius: 8px; background: #fff; padding: 16px 18px 18px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+  #nn-moire-lab h3 { margin: 0 0 10px; font-size: 20px; }
+  #nn-moire-lab .lab { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; }
+  #nn-moire-lab .stage { position: relative; flex: 1 1 300px; max-width: 340px; aspect-ratio: 1; background: #fff; border: 1px solid #ddd; border-radius: 4px; overflow: hidden; }
+  #nn-moire-lab .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #nn-moire-lab .ctl { flex: 1 1 220px; display: grid; gap: 10px; font-size: 14px; }
+  #nn-moire-lab .row label { display: flex; justify-content: space-between; font-weight: 600; }
+  #nn-moire-lab .row output { font-weight: 400; color: #555; font-variant-numeric: tabular-nums; }
+  #nn-moire-lab input[type=range] { width: 100%; accent-color: var(--richcarmine, #960018); }
+  #nn-moire-lab .chk { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+  #nn-moire-lab .chk input { width: 18px; height: 18px; accent-color: var(--richcarmine, #960018); }
+  #nn-moire-lab .read { background: #f4f4f4; border-radius: 6px; padding: 10px 12px; }
+  #nn-moire-lab .read b { display: block; font-size: 20px; color: var(--richcarmine, #960018); }
+  #nn-moire-lab .note { font-size: 13px; color: #555; margin: 0; }
+&lt;/style&gt;
+&lt;div class="card"&gt;
+  &lt;h3&gt;Dos&amp;nbsp;rejillas&lt;/h3&gt;
+  &lt;div class="lab"&gt;
+    &lt;div class="stage"&gt;&lt;canvas id="nnml-c"&gt;&lt;/canvas&gt;&lt;/div&gt;
+    &lt;div class="ctl"&gt;
+      &lt;div class="row"&gt;&lt;label for="nnml-T1"&gt;Periodo T₁ &lt;output id="nnml-oT1"&gt;&lt;/output&gt;&lt;/label&gt;&lt;input id="nnml-T1" type="range" min="4" max="30" step="0.1" value="10"&gt;&lt;/div&gt;
+      &lt;div class="row"&gt;&lt;label for="nnml-T2"&gt;Periodo T₂ &lt;output id="nnml-oT2"&gt;&lt;/output&gt;&lt;/label&gt;&lt;input id="nnml-T2" type="range" min="4" max="30" step="0.1" value="10.5"&gt;&lt;/div&gt;
+      &lt;div class="row"&gt;&lt;label for="nnml-al"&gt;Ángulo α &lt;output id="nnml-oal"&gt;&lt;/output&gt;&lt;/label&gt;&lt;input id="nnml-al" type="range" min="-30" max="30" step="0.1" value="4"&gt;&lt;/div&gt;
+      &lt;div class="row"&gt;&lt;label for="nnml-w"&gt;Grosor de las rectas &lt;output id="nnml-ow"&gt;&lt;/output&gt;&lt;/label&gt;&lt;input id="nnml-w" type="range" min="1" max="4" step="0.1" value="2"&gt;&lt;/div&gt;
+      &lt;label class="chk"&gt;&lt;input type="checkbox" id="nnml-blur"&gt; Ver como el ojo (promediar)&lt;/label&gt;
+      &lt;label class="chk"&gt;&lt;input type="checkbox" id="nnml-idx"&gt; Marcar las franjas&lt;/label&gt;
+      &lt;div class="read"&gt;Periodo de las franjas, T&lt;sub&gt;m&lt;/sub&gt;&lt;b id="nnml-r"&gt;&lt;/b&gt;&lt;span id="nnml-ra"&gt;&lt;/span&gt;&lt;/div&gt;
+      &lt;p class="note"&gt;Periodos medidos en píxeles de tu pantalla. Al promediar, el contraste está aumentado para que se vean bien las&amp;nbsp;franjas.&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;script&gt;
+(function () {
+  var FS = 'precision highp float;' +
+    'uniform vec2 R;uniform float T1,T2,A,W,BL;uniform int IX;' +
+    'float f1(vec2 p){return p.y/T1;}' +
+    'float f2(vec2 p){return (-p.x*sin(A)+p.y*cos(A))/T2;}' +
+    'float ln(float f,float T){float d=abs(fract(f+0.5)-0.5)*T;return smoothstep(0.5*W-0.35,0.5*W+0.35,d);}' +
+    'float cb(vec2 p){return ln(f1(p),T1)*ln(f2(p),T2);}' +
+    'float sl(float d){float a1=W/T1,a2=W/T2,s=0.0,mx=0.0,mn=0.0;' +
+    'for(int k=1;k&lt;=24;k++){float fk=float(k);float c=2.0*sin(3.14159265*fk*a1)/(3.14159265*fk)*2.0*sin(3.14159265*fk*a2)/(3.14159265*fk)*0.5;' +
+    's+=c*cos(6.2831853*fk*d);mx+=c;mn+=c*(mod(fk,2.0)&lt;0.5?1.0:-1.0);}' +
+    'return 0.3+0.7*clamp((s-mn)/max(mx-mn,1e-6),0.0,1.0);}' +
+    'void main(){vec2 p=gl_FragCoord.xy-0.5*R;float v=0.0;' +
+    'if(BL&lt;0.5){for(int i=0;i&lt;3;i++)for(int j=0;j&lt;3;j++)v+=cb(p+(vec2(i,j)-1.0)/3.0);v/=9.0;}' +
+    'else{v=sl(f2(p)-f1(p));}' +
+    'vec3 c=vec3(v);' +
+    'if(IX==1){float d=f2(p)-f1(p);float gx=f2(p+vec2(1,0))-f1(p+vec2(1,0))-d,gy=f2(p+vec2(0,1))-f1(p+vec2(0,1))-d;' +
+    'float q=abs(fract(d+0.5)-0.5)/max(length(vec2(gx,gy)),1e-5);c=mix(c,vec3(0.59,0.0,0.09),1.0-smoothstep(0.8,2.2,q));}' +
+    'gl_FragColor=vec4(c,1.0);}';
+  var VS = 'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}';
+  function el(id) { return document.getElementById(id); }
+  var cv = el('nnml-c');
+  var g = cv.getContext('webgl', { antialias: false, preserveDrawingBuffer: true });
+  var U = {};
+  if (g) {
+    var sh = function (t, s) { var o = g.createShader(t); g.shaderSource(o, s); g.compileShader(o); return o; };
+    var pg = g.createProgram();
+    g.attachShader(pg, sh(g.VERTEX_SHADER, VS)); g.attachShader(pg, sh(g.FRAGMENT_SHADER, FS));
+    g.linkProgram(pg); g.useProgram(pg);
+    var b = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, b);
+    g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW);
+    var l = g.getAttribLocation(pg, 'a'); g.enableVertexAttribArray(l); g.vertexAttribPointer(l, 2, g.FLOAT, false, 0, 0);
+    ['R', 'T1', 'T2', 'A', 'W', 'BL', 'IX'].forEach(function (n) { U[n] = g.getUniformLocation(pg, n); });
+  } else {
+    cv.parentNode.insertAdjacentHTML('beforeend', '&lt;p style="position:absolute;inset:auto 12px 12px;"&gt;Tu navegador no tiene WebGL activado.&lt;/p&gt;');
+  }
+  function render() {
+    var T1 = +el('nnml-T1').value, T2 = +el('nnml-T2').value, al = +el('nnml-al').value, Wd = +el('nnml-w').value;
+    el('nnml-ow').textContent = Wd.toFixed(1) + ' px';
+    el('nnml-oT1').textContent = T1.toFixed(1) + ' px';
+    el('nnml-oT2').textContent = T2.toFixed(1) + ' px';
+    el('nnml-oal').textContent = al.toFixed(1) + '°';
+    var a = al * Math.PI / 180, blur = el('nnml-blur').checked, idx = el('nnml-idx').checked;
+    if (g) {
+      var d = window.devicePixelRatio || 1, r = cv.getBoundingClientRect();
+      var w = Math.max(1, Math.round(r.width * d)), h = Math.max(1, Math.round(r.height * d));
+      if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+      g.viewport(0, 0, w, h);
+      g.uniform2f(U.R, w, h); g.uniform1f(U.T1, T1 * d); g.uniform1f(U.T2, T2 * d); g.uniform1f(U.A, a);
+      g.uniform1f(U.W, Wd * d); g.uniform1f(U.BL, blur ? 1 : 0); g.uniform1i(U.IX, idx ? 1 : 0);
+      g.drawArrays(g.TRIANGLES, 0, 3);
+    }
+    var kx = -Math.sin(a) / T2, ky = Math.cos(a) / T2 - 1 / T1, km = Math.hypot(kx, ky);
+    if (km &lt; 1e-6) { el('nnml-r').textContent = '∞'; el('nnml-ra').textContent = 'Rejillas idénticas y alineadas: no hay franjas.'; return; }
+    var ang = Math.atan2(-kx, ky) * 180 / Math.PI;
+    el('nnml-r').textContent = (1 / km).toFixed(1) + ' px';
+    el('nnml-ra').textContent = 'Franjas inclinadas ' + ((((ang + 90) % 180) + 180) % 180 - 90).toFixed(1) + '° respecto a la horizontal.';
+  }
+  var pend = 0;
+  function sched() { if (!pend) pend = requestAnimationFrame(function () { pend = 0; render(); }); }
+  ['nnml-T1', 'nnml-T2', 'nnml-al', 'nnml-w', 'nnml-blur', 'nnml-idx'].forEach(function (id) { el(id).addEventListener('input', sched); });
+  if (window.ResizeObserver) new ResizeObserver(sched).observe(cv);
+  render();
+})();
+&lt;/script&gt;
+&lt;/div&gt;
+
+&lt;h2 id="de-nuevo-pantallas-y-camaras"&gt;De nuevo, pantallas y cámaras&lt;a class="headerlink" href="#de-nuevo-pantallas-y-camaras" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Habiendo entendido cómo funcionan geométricamente los patrones de moiré, volvamos a las pantallas y cámaras. En el ejemplo de la portada, la pantalla y la cámara hacen las veces de nuestras rejillas en el modelo matemático sencillo que hemos desarrollado. Pero no son rectas, son cuadrículas, así que en cada rejilla tenemos dos familias de rectas. Esta es la primera complicación, que hará aparecer patrones de orden&amp;nbsp;superior. &lt;/p&gt;
+&lt;p&gt;Pero hay otra complicación más interesante: el color. Cada píxel de nuestra pantalla en realidad son tres subpíxeles –rojo, verde y azul– que no comparten la misma coordenada, pues están desplazados entre ellos. Cada color, por tanto, va a formar su propia rejilla y por eso, en nuestra imagen de la portada, aparecen las franjas cada color aparecen en posiciones&amp;nbsp;distintas.&lt;/p&gt;
+&lt;p&gt;Los patrones de moiré son, además, son extremadamente sensibles a la perspectiva, porque al girar el móvil o la cámara, o al tener una pantalla curva, los periodos espaciales y ángulos de giro cambian muy rápidamente y, con ellos, las&amp;nbsp;franjas. &lt;/p&gt;
+&lt;p&gt;Por último vale preguntarnos: ¿por qué no vemos ningún patrón con nuestros ojos al mirar una pantalla? Los conos que en nuestra retina recogen luz cuando fijamos nuestra mirada en un objeto están ordenados en un mosaico casi hexagonal &lt;a class="nn-cite" href="#curcio"&gt;[3]&lt;/a&gt;. Si la luz simplemente viajase de la pantalla a los conos, probablemente veríamos patrones de moiré en las pantallas continuamente. Lo que lo evita es que las lentes que la luz debe atravesar antes de llegar a ellos (el cristalino y la córnea) emborronan la cuadrícula de píxeles de la pantalla, de forma que a los conos no llega una segunda rejilla nítida con la que formar el moiré. Un filtro antimoiré&amp;nbsp;perfecto.&lt;/p&gt;
+&lt;h2 id="referencias"&gt;Referencias&lt;a class="headerlink" href="#referencias" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;ol class="nn-references"&gt;
+
+  &lt;li id="trendforce"&gt;
+    TrendForce (2026). &lt;span class="caps"&gt;OLED&lt;/span&gt; Monitors Storm the Premium Segment—The Race Is On. &lt;em&gt;TrendForce Insights&lt;/em&gt;, 3 de junio de 2026.
+    &lt;a href="https://www.trendforce.com/insights/oled-monitor" target="_blank" rel="noopener noreferrer"&gt;https://www.trendforce.com/insights/oled-monitor&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="saveljev"&gt;
+    V. Saveljev, S.-K. Kim y J. Kim (2018). Moiré effect in displays: a tutorial. &lt;em&gt;Optical Engineering&lt;/em&gt;, 57, 3, 030803.
+    &lt;a href="https://doi.org/10.1117/1.OE.57.3.030803" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.1117/1.&lt;span class="caps"&gt;OE&lt;/span&gt;.57.3.030803&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li id="curcio"&gt;
+    &lt;span class="caps"&gt;C. A.&lt;/span&gt; Curcio y &lt;span class="caps"&gt;K. R.&lt;/span&gt; Sloan (1992). Packing geometry of human cone photoreceptors: variation with eccentricity and evidence for local anisotropy. &lt;em&gt;Visual Neuroscience&lt;/em&gt;, 9, 2, 169–180.
+    &lt;a href="https://doi.org/10.1017/S0952523800009639" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.1017/S0952523800009639&lt;/a&gt;
+  &lt;/li&gt;
+
+&lt;/ol&gt;
+
+&lt;p&gt;Créditos de la Figura 2: vestido de luto, The Metropolitan Museum of Art (dominio público); parada de autobús, Ildar Sagdejev, Wikimedia Commons (&lt;a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer"&gt;&lt;span class="caps"&gt;CC&lt;/span&gt; &lt;span class="caps"&gt;BY&lt;/span&gt;-&lt;span class="caps"&gt;SA&lt;/span&gt; 4.0&lt;/a&gt;); jaula del zoo de San Francisco, Brocken Inaglory, Wikimedia Commons (&lt;a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es" target="_blank" rel="noopener noreferrer"&gt;&lt;span class="caps"&gt;CC&lt;/span&gt; &lt;span class="caps"&gt;BY&lt;/span&gt;-&lt;span class="caps"&gt;SA&lt;/span&gt; 3.0&lt;/a&gt;).&lt;/p&gt;
+&lt;script type="text/javascript"&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width &lt; 768) ? "left" : align;
+        indent = (screen.width &lt; 768) ? "0em" : indent;
+        linebreak = (screen.width &lt; 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'STIX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+&lt;/script&gt;</content><category term="Física"/><category term="óptica"/><category term="pantallas"/><category term="fotografía"/></entry><entry><title>Detectando falsificaciones… ¿con ayuda de fractales? (La rebelión de los fractales I I I)</title><link href="https://napkinnotes.es/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i" rel="alternate"/><published>2026-12-17T00:00:00+01:00</published><updated>2026-12-17T00:00:00+01:00</updated><author><name>Paz Albares Vicente</name></author><id>tag:napkinnotes.es,2026-12-17:/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i</id><summary type="html">&lt;p&gt;¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, los fractales han ayudado también a destapar casos de fraude artístico; en esta servilleta te contamos cómo. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson&amp;nbsp;Pollock.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="#la-huella-fractal-de-pollock"&gt;La huella fractal de&amp;nbsp;Pollock&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="#la-evolucion-de-una-firma-matematica"&gt;La evolución de una firma&amp;nbsp;matemática&lt;/a&gt;&lt;/li&gt;
