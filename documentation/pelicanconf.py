@@ -110,6 +110,9 @@ SOCIAL = (
 # Elegant theme
 STATIC_PATHS = ["theme/images", "images", "extra","interactive", "extra/_redirects", "code", "articulos/template_articulos", "pages/cientifica_del_mes/imagenes"]
 
+ARTICLE_EXCLUDES = ['interactive']
+PAGE_EXCLUDES = ['interactive']
+
 #metadata de netlify
 """EXTRA_PATH_METADATA = {
     "extra/custom-about.css": {"path": "theme/custom-about.css"},
