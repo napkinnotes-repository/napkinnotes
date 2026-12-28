@@ -31,8 +31,8 @@ Tu objetivo es pasartelo lo mejor posible durante esa escapada es decir consegui
 <iframe
     src="/interactive/feynman-dating.html"
     width="100%"
-    height="1100"
-    style="border:0;"
+    height="540"
+    style="border:0; display:block; max-width:680px; margin:auto;"
     loading="lazy"
     title="Feynman Dating Simulator">
 </iframe>
