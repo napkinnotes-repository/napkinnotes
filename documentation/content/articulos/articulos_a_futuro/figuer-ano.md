@@ -21,7 +21,7 @@ certificate: false
 
 
 ## Hace unos días empezó 2027
-
+   
 Hace apenas unos días empezó 2027. Lo hizo como empiezan casi todos los años: con gente mirando un reloj, una cuenta atrás pronunciada demasiado rápido, doce uvas que nunca parecen caber en el tiempo que se les ha asignado y un montón de mensajes deseando feliz año a personas con las que probablemente no volveremos a hablar hasta el próximo 31 de diciembre.
 Durante unos segundos todo fue ruido. Hubo abrazos, copas levantadas, fuegos artificiales y canciones que ya sonaban viejas la primera vez que las escuchamos. Y entonces, sin que cambiara nada que pudiéramos ver, 2026 se terminó. El reloj marcó las doce y comenzamos otro año.
 
