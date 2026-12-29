@@ -211,9 +211,14 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
     color: #1769aa;
 }
 
+.nn-news-calendar__marker--scientist {
+    color: #5b3a8e;
+}
+
 .nn-news-calendar__day--article,
 .nn-news-calendar__day--news,
-.nn-news-calendar__day--event {
+.nn-news-calendar__day--event,
+.nn-news-calendar__day--scientist {
     cursor: pointer;
 }
 
@@ -251,6 +256,10 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
 
 .nn-news-calendar__dot--event {
     background: #1769aa;
+}
+
+.nn-news-calendar__dot--scientist {
+    background: #5b3a8e;
 }
 
 /* Popover de artículos del día */
@@ -324,6 +333,15 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
 
 .nn-news-calendar__popover-label {
     min-width: 0;
+}
+
+.nn-news-calendar__popover-description {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 400;
+    line-height: 1.35;
 }
 
 /* =========================================================
@@ -438,6 +456,10 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
     transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background 0.22s ease;
 }
 
+.nn-news-card--scientist {
+    border-left: 4px solid #5b3a8e;
+}
+
 .nn-news-card__media {
     flex: 0 0 190px;
     width: 190px;
@@ -514,6 +536,17 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
 .nn-news-card__title--article,
 .nn-news-card__title--article a {
     color: var(--richcarmine);
+}
+
+.nn-news-card__title--scientist,
+.nn-news-card__title--scientist a,
+.nn-news-card__type--scientist {
+    color: #5b3a8e;
+}
+
+.nn-news-card:hover .nn-news-card__title--scientist,
+.nn-news-card:hover .nn-news-card__title--scientist a {
+    color: #5b3a8e;
 }
 
 .nn-news-card__type--event {
@@ -769,6 +802,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         <div id="nnCalendarPopoverContent"></div>
     </div>
 
+    <script src="/code/cientifica-del-mes/cientifica-data.js"></script>
+
     <section class="nn-news-upcoming" id="nnUpcomingSection">
         <h2 class="nn-news-upcoming__title">Próximamente <span id="nnUpcomingMonth"></span></h2>
         <div class="nn-news-upcoming__list" id="nnUpcomingList"></div>
@@ -817,6 +852,7 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
     const articlesByDate = {};
     const newsByDate = {};
     const eventsByDate = {};
+    const scientistsByDate = {};
     const editorialItems = [];
 
     articleNodes.forEach(function (node) {
@@ -881,8 +917,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         editorialItems.push(item);
     });
 
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    const todayKey = madridDateKey(new Date());
+    const today = parseLocalDate(todayKey);
 
     const minimumYear = 2026;
     const minimumMonth = 4; // mayo (enero = 0)
@@ -917,33 +953,211 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         return date;
     }
 
+    function madridDateKey(value) {
+        const parts = new Intl.DateTimeFormat("en", {
+            timeZone: "Europe/Madrid",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit"
+        }).formatToParts(value).reduce(function (result, part) {
+            if (part.type !== "literal") {
+                result[part.type] = part.value;
+            }
+            return result;
+        }, {});
+
+        return parts.year + "-" + parts.month + "-" + parts.day;
+    }
+
     function formatDate(value) {
         const parts = value.split("-");
         return parts[2] + "-" + parts[1] + "-" + parts[0];
     }
 
-    function nextArticleDate() {
-        const candidate = new Date(today);
-        const daysUntilThursday = (4 - candidate.getDay() + 7) % 7;
-        candidate.setDate(candidate.getDate() + daysUntilThursday);
-        candidate.setHours(0, 0, 0, 0);
+    function isPublishedArticle(item) {
+        return item.kind === "article" && item.date <= todayKey;
+    }
 
-        let key = dateKey(candidate.getFullYear(), candidate.getMonth(), candidate.getDate());
+    function stripHtml(value) {
+        const container = document.createElement("div");
+        container.innerHTML = value || "";
+        return (container.textContent || "").replace(/\s+/g, " ").trim();
+    }
 
-        if (candidate.getTime() === today.getTime() && (articlesByDate[key] || []).length) {
-            candidate.setDate(candidate.getDate() + 7);
-            key = dateKey(candidate.getFullYear(), candidate.getMonth(), candidate.getDate());
+    function shortScientistBio(value) {
+        const text = stripHtml(value);
+        const maximumLength = 280;
+
+        if (text.length <= maximumLength) {
+            return text;
         }
 
-        return {
-            date: candidate,
-            key: key
-        };
+        return text.slice(0, maximumLength).replace(/\s+\S*$/, "") + "…";
+    }
+
+    function scientistImageUrl(value) {
+        if (!value) {
+            return "";
+        }
+
+        if (/^https?:\/\//i.test(value)) {
+            return value;
+        }
+
+        return value.charAt(0) === "/" ? value : "/" + value;
+    }
+
+    function isValidIsoDate(value) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(value || "")) {
+            return false;
+        }
+
+        const parsed = parseLocalDate(value);
+        return dateKey(parsed.getFullYear(), parsed.getMonth(), parsed.getDate()) === value;
+    }
+
+    const scientistGameUrl = "/cientifica_de_la_semana";
+    const excludedScientistIds = ["sci-000a", "sci-000b"];
+    const scientistCatalog = window.NN_SCIENTISTS && typeof window.NN_SCIENTISTS === "object"
+        ? window.NN_SCIENTISTS
+        : {};
+
+    function addScientistItem(item) {
+        if (!scientistsByDate[item.date]) {
+            scientistsByDate[item.date] = [];
+        }
+
+        if (scientistsByDate[item.date].some(function (existing) {
+            return existing.kind === "scientist";
+        })) {
+            return;
+        }
+
+        scientistsByDate[item.date].push(item);
+        editorialItems.push(item);
+    }
+
+    function configuredScientistWeeks() {
+        const configuredWeeks = window.NN_SCIENTIST_WEEKS;
+
+        if (!configuredWeeks || typeof configuredWeeks !== "object") {
+            return [];
+        }
+
+        return Object.keys(configuredWeeks)
+            .map(function (date) {
+                return {
+                    date: date,
+                    scientistId: configuredWeeks[date]
+                };
+            })
+            .filter(function (entry) {
+                return isValidIsoDate(entry.date) && excludedScientistIds.indexOf(entry.scientistId) === -1;
+            })
+            .sort(function (a, b) {
+                return a.date.localeCompare(b.date);
+            });
+    }
+
+    function buildConfiguredScientistItems() {
+        const weeks = configuredScientistWeeks();
+
+        weeks.forEach(function (week, index) {
+            const scientist = scientistCatalog[week.scientistId];
+            const nextWeek = weeks[index + 1] || null;
+            const isFuture = week.date > todayKey;
+            const isPast = Boolean(nextWeek && todayKey >= nextWeek.date);
+
+            // Una entrada configurada sin ficha no permite afirmar un lanzamiento
+            // ni revelar una respuesta: solo se anuncia si aún es futura.
+            if (!scientist && !isFuture) {
+                return;
+            }
+
+            if (isPast) {
+                addScientistItem({
+                    date: week.date,
+                    title: scientist.fullName || "Científica de la semana",
+                    text: shortScientistBio(scientist.bio),
+                    kind: "scientist",
+                    scientistState: "past",
+                    link: scientist.url || "",
+                    image: scientistImageUrl(scientist.image)
+                });
+                return;
+            }
+
+            if (!isFuture) {
+                addScientistItem({
+                    date: week.date,
+                    title: "Nueva científica de la semana. ¡Adivínala!",
+                    text: "Entra en el juego para intentar adivinarla.",
+                    kind: "scientist",
+                    scientistState: "active",
+                    link: scientistGameUrl,
+                    image: ""
+                });
+                return;
+            }
+
+            addScientistItem({
+                date: week.date,
+                title: "Nueva científica de la semana",
+                text: "Previsión semanal: descubre la identidad en el juego.",
+                kind: "scientist",
+                scientistState: "future",
+                link: scientistGameUrl,
+                image: ""
+            });
+        });
+    }
+
+    buildConfiguredScientistItems();
+
+    function ensureScientistForecastsForVisibleMonth() {
+        const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+
+        for (let day = 1; day <= daysInMonth; day++) {
+            const date = new Date(currentYear, currentMonth, day);
+            date.setHours(0, 0, 0, 0);
+
+            const key = dateKey(currentYear, currentMonth, day);
+
+            if (date.getDay() !== 1 || key <= todayKey || scientistsByDate[key]) {
+                continue;
+            }
+
+            addScientistItem({
+                date: key,
+                title: "Nueva científica de la semana",
+                text: "Previsión semanal: descubre la identidad en el juego.",
+                kind: "scientist",
+                scientistState: "future",
+                link: scientistGameUrl,
+                image: ""
+            });
+        }
+    }
+
+    function scientistMarkerText(item) {
+        if (item.scientistState === "past") {
+            return "Científica de la semana";
+        }
+
+        if (item.scientistState === "active") {
+            return "Nueva científica de la semana. ¡Adivínala!";
+        }
+
+        return "Nueva científica de la semana";
     }
 
     function createCard(item, showDate) {
         const card = document.createElement("article");
         card.className = "nn-news-card";
+
+        if (item.kind === "scientist") {
+            card.classList.add("nn-news-card--scientist");
+        }
 
         if (item.image) {
             const media = document.createElement("div");
@@ -961,6 +1175,13 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         const content = document.createElement("div");
         content.className = "nn-news-card__content";
 
+        if (item.kind === "scientist") {
+            const type = document.createElement("div");
+            type.className = "nn-news-card__type nn-news-card__type--scientist";
+            type.textContent = "Científica de la semana";
+            content.appendChild(type);
+        }
+
         if (showDate) {
             const head = document.createElement("div");
             head.className = "nn-news-upcoming__head";
@@ -973,6 +1194,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 title.classList.add("nn-news-card__title--news");
             } else if (item.kind === "article") {
                 title.classList.add(item.isUpcomingArticle ? "nn-news-card__title--future" : "nn-news-card__title--article");
+            } else if (item.kind === "scientist") {
+                title.classList.add("nn-news-card__title--scientist");
             }
 
             if (item.link) {
@@ -1003,6 +1226,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 title.classList.add("nn-news-card__title--news");
             } else if (item.kind === "article") {
                 title.classList.add(item.isUpcomingArticle ? "nn-news-card__title--future" : "nn-news-card__title--article");
+            } else if (item.kind === "scientist") {
+                title.classList.add("nn-news-card__title--scientist");
             }
 
             if (item.link) {
@@ -1073,6 +1298,32 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         return date.getFullYear() === currentYear && date.getMonth() === currentMonth;
     }
 
+    function futureThursdayItemsForVisibleMonth() {
+        const items = [];
+        const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+
+        for (let day = 1; day <= daysInMonth; day++) {
+            const date = new Date(currentYear, currentMonth, day);
+            date.setHours(0, 0, 0, 0);
+
+            const key = dateKey(currentYear, currentMonth, day);
+            const publishedArticles = (articlesByDate[key] || []).filter(isPublishedArticle);
+
+            if (date.getDay() === 4 && key >= todayKey && !publishedArticles.length) {
+                items.push({
+                    date: key,
+                    title: "Nuevo artículo",
+                    text: "",
+                    kind: "article",
+                    isUpcomingArticle: true,
+                    image: ""
+                });
+            }
+        }
+
+        return items;
+    }
+
     function visibleMonthLabel() {
         const date = new Date(currentYear, currentMonth, 1);
         return monthFormatter.format(date) + " " + currentYear;
@@ -1138,6 +1389,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         upcomingList.innerHTML = "";
         pastList.innerHTML = "";
 
+        ensureScientistForecastsForVisibleMonth();
+
         const sectionMonthLabel = "(" + monthFormatter.format(new Date(currentYear, currentMonth, 1)) + ")";
         upcomingMonth.textContent = sectionMonthLabel;
         pastMonth.textContent = sectionMonthLabel;
@@ -1150,30 +1403,22 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         upcomingSection.style.display = isPastMonth ? "none" : "";
         pastSection.style.display = isFutureMonth ? "none" : "";
 
-        const visibleMonthItems = editorialItems.filter(itemIsInVisibleMonth);
+        const visibleMonthItems = editorialItems
+            .filter(itemIsInVisibleMonth)
+            .filter(function (item) {
+                return item.kind !== "article" || isPublishedArticle(item);
+            });
 
         const upcomingItems = [];
 
         if (!isPastMonth) {
-        // El próximo artículo aparece como una entrada más, con el mismo formato.
-        const nextArticle = nextArticleDate();
-        if (
-            nextArticle.date.getFullYear() === currentYear &&
-            nextArticle.date.getMonth() === currentMonth
-        ) {
-            upcomingItems.push({
-                date: nextArticle.key,
-                title: "Nuevo artículo",
-                text: "",
-                kind: "article",
-                isUpcomingArticle: true,
-                image: ""
-            });
-        }
+        futureThursdayItemsForVisibleMonth().forEach(function (item) {
+            upcomingItems.push(item);
+        });
 
         visibleMonthItems
             .filter(function (item) {
-                return parseLocalDate(item.date) >= today;
+                return item.date >= todayKey;
             })
             .forEach(function (item) {
                 upcomingItems.push(item);
@@ -1195,7 +1440,7 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
 
         const pastItems = visibleMonthItems
             .filter(function (item) {
-                return parseLocalDate(item.date) < today;
+                return item.date < todayKey;
             })
             .sort(function (a, b) {
                 return b.date.localeCompare(a.date);
@@ -1260,7 +1505,14 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
             });
     }
 
+    let openDay = null;
+
     function closePopover() {
+        if (openDay) {
+            openDay.setAttribute("aria-expanded", "false");
+            openDay = null;
+        }
+
         popover.classList.remove("is-open");
         popoverContent.innerHTML = "";
     }
@@ -1292,7 +1544,18 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
 
             const label = document.createElement("span");
             label.className = "nn-news-calendar__popover-label";
-            label.textContent = item.title;
+
+            const title = document.createElement("span");
+            title.textContent = item.title;
+            label.appendChild(title);
+
+            if (item.text) {
+                const description = document.createElement("span");
+                description.className = "nn-news-calendar__popover-description";
+                description.textContent = item.text;
+                label.appendChild(description);
+            }
+
             wrapper.appendChild(label);
 
             popoverContent.appendChild(wrapper);
@@ -1313,11 +1576,14 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         popover.style.width = width + "px";
         popover.style.left = left + "px";
         popover.style.top = top + "px";
+        openDay = dayElement;
+        dayElement.setAttribute("aria-expanded", "true");
         popover.classList.add("is-open");
     }
 
     function renderCalendar() {
         closePopover();
+        ensureScientistForecastsForVisibleMonth();
         grid.innerHTML = "";
 
         const firstDay = new Date(currentYear, currentMonth, 1);
@@ -1343,12 +1609,13 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
             date.setHours(0, 0, 0, 0);
 
             const key = dateKey(currentYear, currentMonth, day);
-            const dayArticles = articlesByDate[key] || [];
+            const dayArticles = (articlesByDate[key] || []).filter(isPublishedArticle);
             const dayNews = newsByDate[key] || [];
             const dayEvents = eventsByDate[key] || [];
-            const isPastOrToday = date <= today;
-            const isFutureOrToday = date >= today;
+            const dayScientists = scientistsByDate[key] || [];
+            const isFutureOrToday = key >= todayKey;
             const isThursday = date.getDay() === 4;
+            const hasFutureArticlePlaceholder = isFutureOrToday && isThursday && !dayArticles.length;
 
             const cell = document.createElement("div");
             cell.className = "nn-news-calendar__day";
@@ -1374,15 +1641,18 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 marker.className = "nn-news-calendar__marker nn-news-calendar__marker--" + kind;
                 marker.textContent = text;
                 cell.appendChild(marker);
+                cell.dataset.markerLabel = cell.dataset.markerLabel
+                    ? cell.dataset.markerLabel + ". " + text
+                    : text;
             }
 
-            if (date.getTime() === today.getTime()) {
+            if (key === todayKey) {
                 cell.classList.add("nn-news-calendar__day--today");
             }
 
             // Artículos ya publicados: jueves = publicación habitual;
             // cualquier otro día = artículo extraordinario.
-            if (isPastOrToday && dayArticles.length) {
+            if (dayArticles.length) {
                 cell.classList.add("nn-news-calendar__day--article");
                 cell.tabIndex = 0;
 
@@ -1402,7 +1672,9 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
             }
 
             // Jueves presentes o futuros sin artículo publicado: próximo artículo.
-            if (isFutureOrToday && isThursday && !dayArticles.length) {
+            if (hasFutureArticlePlaceholder) {
+                cell.classList.add("nn-news-calendar__day--article");
+                cell.tabIndex = 0;
                 addDot("future");
                 addMarker("Nuevo artículo", "future");
             }
@@ -1429,15 +1701,37 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 );
             }
 
+            if (dayScientists.length) {
+                cell.classList.add("nn-news-calendar__day--scientist");
+                cell.tabIndex = 0;
+                addDot("scientist");
+                addMarker(
+                    dayScientists.length === 1
+                        ? scientistMarkerText(dayScientists[0])
+                        : dayScientists.length + " científicas de la semana",
+                    "scientist"
+                );
+            }
+
             const popoverItems = [];
 
-            if (isPastOrToday && dayArticles.length) {
+            if (dayArticles.length) {
                 dayArticles.forEach(function (article) {
                     popoverItems.push({
                         title: article.title,
                         url: article.link || "",
-                        image: article.image || ""
+                        image: article.image || "",
+                        text: article.text || ""
                     });
+                });
+            }
+
+            if (hasFutureArticlePlaceholder) {
+                popoverItems.push({
+                    title: "Nuevo artículo",
+                    url: "",
+                    image: "",
+                    text: ""
                 });
             }
 
@@ -1445,7 +1739,8 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 popoverItems.push({
                     title: news.title,
                     url: news.link || "",
-                    image: news.image || ""
+                    image: news.image || "",
+                    text: news.text || ""
                 });
             });
 
@@ -1453,11 +1748,25 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
                 popoverItems.push({
                     title: eventItem.title,
                     url: eventItem.link || "",
-                    image: eventItem.image || ""
+                    image: eventItem.image || "",
+                    text: eventItem.text || ""
+                });
+            });
+
+            dayScientists.forEach(function (scientist) {
+                popoverItems.push({
+                    title: scientist.title,
+                    url: scientist.link || "",
+                    image: scientist.image || "",
+                    text: scientist.text || ""
                 });
             });
 
             if (popoverItems.length) {
+                cell.setAttribute("role", "button");
+                cell.setAttribute("aria-haspopup", "dialog");
+                cell.setAttribute("aria-label", formatDate(key) + ": " + (cell.dataset.markerLabel || "Contenido").replace(/\.$/, ""));
+
                 if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
                     cell.addEventListener("mouseenter", function () {
                         openPopover(cell, popoverItems);
@@ -1490,6 +1799,7 @@ Noticias breves de ciencia y actualidad seleccionadas por Napkin Notes.
         if (!event.target.closest(".nn-news-calendar__day--article") &&
             !event.target.closest(".nn-news-calendar__day--news") &&
             !event.target.closest(".nn-news-calendar__day--event") &&
+            !event.target.closest(".nn-news-calendar__day--scientist") &&
             !event.target.closest(".nn-news-calendar__popover")) {
             closePopover();
         }

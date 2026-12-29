@@ -191,5 +191,126 @@ eventos:
     texto: >-
       Luna llena de diciembre, que en 2026 coincide con una superluna.
 
+  # ============================================================
+  # SELECCIÓN 2027
+  # Fechas anuales o efemérides astronómicas verificadas en la
+  # fuente enlazada. No se incluyen anuncios Nobel de 2027 porque
+  # todavía no hay calendario oficial publicado.
+  # ============================================================
+
+  - fecha: "2027-01-04"
+    titulo: "Máximo de las Cuadrántidas"
+    link: "https://astronomia.ign.es/es/web/guest/cuadrantidas"
+    texto: >-
+      La lluvia de meteoros alcanza su máximo previsto en la madrugada del 4 de enero; la mejor ventana será la noche del 3 al 4.
+
+  - fecha: "2027-02-11"
+    titulo: "Día Internacional de la Mujer y la Niña en la Ciencia"
+    link: "https://www.un.org/en/observances/women-and-girls-in-science-day/"
+    texto: >-
+      Jornada de Naciones Unidas para promover la participación plena y equitativa de mujeres y niñas en la ciencia.
+
+  - fecha: "2027-03-14"
+    titulo: "Día Internacional de las Matemáticas"
+    link: "https://www.unesco.org/en/days/mathematics"
+    texto: >-
+      UNESCO celebra las matemáticas y su papel en la educación, la innovación y la resolución de retos globales.
+
+  - fecha: "2027-04-07"
+    titulo: "Día Mundial de la Salud"
+    link: "https://www.who.int/campaigns/world-health-day"
+    texto: >-
+      La OMS dedica esta jornada a un tema de salud de interés mundial y a la importancia de la evidencia científica.
+
+  - fecha: "2027-04-14"
+    titulo: "Día Mundial de la Ciencia y la Tecnología Cuánticas"
+    link: "https://worldquantumday.org/why-april-14"
+    texto: >-
+      Jornada internacional de divulgación sobre la ciencia cuántica y sus tecnologías, celebrada cada 14 de abril.
+
+  - fecha: "2027-04-25"
+    titulo: "Día del ADN"
+    link: "https://www.genome.gov/dna-day"
+    texto: >-
+      El NHGRI conmemora el descubrimiento de la doble hélice y la finalización del Proyecto Genoma Humano con actividades de divulgación genética.
+
+  - fecha: "2027-05-16"
+    titulo: "Día Internacional de la Luz"
+    link: "https://www.unesco.org/en/days/light"
+    texto: >-
+      UNESCO destaca cómo la luz y sus tecnologías transforman la ciencia, la medicina, las comunicaciones y la energía.
+
+  - fecha: "2027-05-17"
+    titulo: "Día Mundial de las Telecomunicaciones y la Sociedad de la Información"
+    link: "https://www.itu.int/en/history/Pages/WTISDEventsCollection.aspx"
+    texto: >-
+      La UIT pone en valor las telecomunicaciones y las tecnologías de la información para conectar sociedades y reducir la brecha digital.
+
+  - fecha: "2027-05-22"
+    titulo: "Día Internacional de la Diversidad Biológica"
+    link: "https://www.cbd.int/idb"
+    texto: >-
+      Jornada de Naciones Unidas para aumentar la comprensión y la protección de la biodiversidad y de los ecosistemas.
+
+  - fecha: "2027-06-05"
+    titulo: "Día Mundial del Medio Ambiente"
+    link: "https://www.unep.org/en/international-days"
+    texto: >-
+      El PNUMA sitúa cada 5 de junio los principales retos ambientales en el centro de la conversación pública.
+
+  - fecha: "2027-07-20"
+    titulo: "Día Internacional de la Luna"
+    link: "https://www.un.org/en/observances/moon-day"
+    texto: >-
+      Día de Naciones Unidas dedicado a la exploración lunar sostenible y a la cooperación internacional en el espacio.
+
+  - fecha: "2027-08-02"
+    titulo: "Eclipse total de Sol visible desde el sur de España"
+    link: "https://astronomia.ign.es/es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027"
+    texto: >-
+      La franja de totalidad cruzará el estrecho de Gibraltar y alcanzará Cádiz, Málaga, el sur de Granada y Almería, además de Ceuta y Melilla; será parcial en el resto del país.
+
+  - fecha: "2027-08-13"
+    titulo: "Máximo de las Perseidas"
+    link: "https://astronomia.ign.es/en/perseidas"
+    texto: >-
+      La lluvia de meteoros tendrá su máximo previsto entre las 08:00 y las 10:00 UTC; la mejor observación será durante la noche del 12 al 13 de agosto.
+
+  - fecha: "2027-09-07"
+    titulo: "Día Internacional del Aire Limpio por un cielo azul"
+    link: "https://www.unep.org/en/international-days"
+    texto: >-
+      Jornada de Naciones Unidas para impulsar políticas y acciones frente a la contaminación atmosférica.
+
+  - fecha: "2027-10-23"
+    titulo: "Día del Mol"
+    link: "https://www.moleday.org/"
+    texto: >-
+      Jornada divulgativa de química que conmemora el número de Avogadro, aproximadamente 6,02 × 10²³ entidades por mol.
+
+  - fecha: "2027-11-10"
+    titulo: "Día Mundial de la Ciencia para la Paz y el Desarrollo"
+    link: "https://www.unesco.org/en/days/science-peace-development?hub=748"
+    texto: >-
+      UNESCO reivindica el papel de la ciencia en la sociedad, la cooperación internacional y el desarrollo sostenible.
+
+  - fecha: "2027-12-10"
+    titulo: "Ceremonia de entrega de los Premios Nobel"
+    link: "https://www.nobelprize.org/ceremonies/"
+    texto: >-
+      Ceremonia anual de entrega de los Premios Nobel en Estocolmo y del Nobel de la Paz en Oslo, celebrada el 10 de diciembre.
+
+  - fecha: "2027-12-14"
+    titulo: "Máximo de las Gemínidas"
+    link: "https://www.imo.net/files/data/calendar/cal2027.pdf"
+    texto: >-
+      La lluvia de meteoros de las Gemínidas alcanza su máximo previsto el 14 de diciembre, según el calendario 2027 de la IMO.
+
+  - fecha: "2027-12-21"
+    titulo: "Solsticio de diciembre"
+    link: "https://www.un.org/en/observances/solstice-day"
+    texto: >-
+      El solsticio marca el comienzo del invierno astronómico en el hemisferio norte y del verano astronómico en el hemisferio sur.
+
 
 ---
