@@ -123,7 +123,7 @@ Y aquí aparece otra cosa curiosa: no todos los planetas recorren su órbita en 
 $$
 a \uparrow \quad \Longrightarrow \quad P \uparrow \qquad \text{porque} \qquad P^2 \propto a^3
 $$
-donde $P$ es el periodo orbital del planeta y $a$ el semieje mayor de su órbita, una forma de medir su tamaño. El cuadrado de la duración del año crece como el cubo de la distancia media al Sol. 
+donde $P$ es el periodo orbital del planeta y $a$ el semieje mayor de su órbita, una forma de medir su tamaño. El cuadrado de la duración del año crece como el cubo de la distancia al Sol. 
 
 No hace falta memorizar la fórmula para quedarse con la idea: los planetas exteriores tienen años mucho más largos.
 Mercurio completa una vuelta alrededor del Sol en solo 88 días terrestres. En Venus, el año dura unos 225 días terrestres, mientras que una rotación completa del planeta necesita 243. Es decir, su día sidéreo es más largo que su año <a class="nn-cite" href="#ref-11">[11]</a>. Organizar allí una agenda debe de ser una experiencia interesante.
