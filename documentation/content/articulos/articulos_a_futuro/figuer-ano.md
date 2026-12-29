@@ -13,7 +13,7 @@ tags:
   - tiempo
   - planetas
 summary: "Hace unos días empezó 2027. Pero ¿qué ocurrió en el cielo para que el año comenzara exactamente el 1 de enero?"
-image: images/david-ano-nuevo/tierra_orbita_sol_calendario.jpeg
+image: images/david-ano-nuevo/tierra_orbita_sol_calendario.gif
 certificate: false
 ---
 
