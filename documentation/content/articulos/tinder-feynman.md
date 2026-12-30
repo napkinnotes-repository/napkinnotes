@@ -1,6 +1,6 @@
 ---
 title: Tinder, Feynman y las matemáticas de encontrar pareja
-subtitle: ¿Cuánto vale una cita más cuando solo te quedan diez noches?
+subtitle: ¿Cuando dejar de buscar pareja?
 author: Duvier Suárez-Fontanella
 date: 2026-12-22
 category: Matemáticas
@@ -12,7 +12,7 @@ status: hidden
 
 Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red flags
 
-Buscar una alternativa mejor parece razonable. Repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar de las anteriores.
+Buscar una alternativa mejor parece razonable sin embargo repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar y forjar una relacion mas solida con la anterior.
 
 Richard Feynman se enfrentó a una versión de este dilema a finales de los años setenta. Afortunadamente para la física, su problema no tenía que ver con encontrar pareja, sino con elegir qué comer. La solución que escribió durante un almuerzo acabaría convirtiéndose, décadas después, en objeto de un estudio sobre cómo tomamos decisiones bajo incertidumbre.
 
@@ -20,13 +20,13 @@ Richard Feynman se enfrentó a una versión de este dilema a finales de los año
 
 Antes de entrar en las matemáticas, probemos un experimento al hemos bautizado **Feynman Dating — Love, science & poor decisions**.
 
-El contexto es el siguiente, digamos que dispones de diez noches para tener citas. Entre los posibles candidatos encontrarás a un astrofísico que necesita espacio, preferiblemente interestelar, una química que exige resultados reproducibles y un investigador posdoctoral que busca algo estable, aunque su contrato probablemente nunca lo sea.
+El contexto es el siguiente, digamos que te vas de vacaciones y dispones de diez noches para tener citas. Entre los posibles candidatos encontrarás a un astrofísico que necesita espacio, preferiblemente interestelar, una química que exige resultados reproducibles y un investigador posdoctoral que busca algo estable, aunque su contrato probablemente nunca lo sea.
 
-La primera noche conoces a alguien nuevo y en las siguientes puedes repetir una cita con cualquiera de las personas conocidas o probar suerte con un perfil desconocido. Cada nueva cita revela una puntuación de compatibilidad aleatoria, distribuida uniformemente entre 0 y 100, independiente de las anteriores y constante durante la partida, digamos que es cuan bien te lo pasas con esa persona. Tanto conocer a alguien como repetir consume una noche.
+La primera noche conoces a alguien y en las siguientes debes decidir, puedes repetir cita con cualquiera de las personas conocidas o probar suerte con un perfil nuevo. Cada nueva cita revela una puntuación de compatibilidad aleatoria contigo, distribuida uniformemente entre 0 y 100, independiente de las anteriores y constante durante la partida, digamos que es cuan bien te lo pasas con esa persona. Tanto conocer a alguien como repetir con alguien ya conocido consume una noche.
 
-Tu objetivo es pasartelo lo mejor posible durante esa escapada es decir conseguir la mayor suma de puntos durante las diez noches. Encontrar a alguien con una compatibilidad de 99 en la última cita puede no servirte de mucho si las nueve anteriores han sido un desastre. Tambien puedes encontrar con alguien la primera noche con el que te la pasas medianamente bien, digamos un 70, pero asumes que fuera seguro existen personas con las que te la pasaras mejor, sin embargo la mayoría esta por debajo, vamos lo típico a lo que se refiere tu amiga cuando dice es que las cosas están muy mal ahí afuera. 
+Tu objetivo es pasarlo lo mejor posible durante esa escapada, es decir conseguir la mayor suma de puntos durante las diez noches. Encontrar a alguien con una compatibilidad de 99 en la última cita puede no servirte de mucho si las nueve anteriores han sido un desastre. Tambien puedes encontrar con alguien la primera noche con el que te la pasas medianamente bien, digamos una compativilidad de 70, pero asumes que fuera seguro existen personas con las que te la pasaras mejor y sin embargo cuando exploras la mayoría esta por debajo, vamos lo típico a lo que se refiere tu amiga cuando dice es que las cosas están muy mal ahí afuera. 
 
-**Juega una partida antes de seguir leyendo.** Fíjate en qué momento te cuesta más pulsar el botón de conocer a alguien nuevo.
+**Juega una partida antes de seguir leyendo.** Fíjate en qué momento te cuesta más pulsar el botón de conocer a alguien nuevo. Recuerda, intentar alcanzar la mayor puntuación posible decidiendo si quieres conocer a alguien nuevo o repetir con uno de los anteriores
 
 <iframe
     src="/interactive/feynman-dating.html"
@@ -37,60 +37,132 @@ Tu objetivo es pasartelo lo mejor posible durante esa escapada es decir consegui
     title="Feynman Dating Simulator">
 </iframe>
 
-¿Te fijaste una puntuación mínima desde el principio? ¿La rebajaste al ver que se acababan las noches? Si prefieres jugar en papel, anota un 70 como resultado de la primera cita. Nos quedan nueve noches para averiguar si merece la pena repetir.
+¿Te fijaste una puntuación mínima desde el principio? ¿La rebajaste al ver que se acababan las noches?
 
 ## Todo comenzó en un restaurante
 
-A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en *PNAS*, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas. Nunca publicó el análisis.
-
-Leighton guardó las hojas. Décadas después compartió copias con Michael A. Gottlieb, quien [cuenta cómo intentó descifrarlas](https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html). En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron [la reconstrucción y un experimento](https://doi.org/10.1073/pnas.2509612123) en el que los comensales elegían entre restaurantes de una ciudad.
+A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en *PNAS*, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas y Leighton guardó las hojas manuscritas, décadas después compartió copias con Michael A. Gottlieb, quien [cuenta cómo intentó descifrarlas](https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html). En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron [la reconstrucción y un experimento](https://doi.org/10.1073/pnas.2509612123) en el que los comensales elegían entre restaurantes de una ciudad.
 
 <!-- IMAGEN: manuscrito original de Richard Feynman sobre el problema del restaurante. Incluir pie de figura, procedencia, referencia y condiciones de reproducción verificadas. -->
 <!-- Antes de insertar la imagen, confirmar con los titulares la autorización para reproducirla por separado. PNAS publica el artículo bajo CC BY-NC-ND 4.0 y acredita la figura 1 por separado. Mientras tanto, mantener el enlace al facsímil de Caltech. -->
 
+![Anotaciones de Richard Feynman](images/261228-duvier-feynman-tynder/pnas.jpg)
+
 *Anotaciones de Richard Feynman. En la primera hoja, según la interpretación recogida por Gottlieb, Feynman compara la calidad $X$ de la primera elección con un umbral $S$ para decidir si repite en la segunda comida. Cortesía de Ralph Leighton. Crédito de imagen: Richard P. Feynman (estate). Christian, Russek y Griffiths, PNAS (2026), fig. 1.*
 
-Cambia el plato por un perfil y la comida por una cita. La pregunta sigue intacta. Cada vez que pruebas algo nuevo, pagas por averiguar cuánto te gusta con una de las pocas ocasiones que tendrás para disfrutarlo.
+Cambiando el plato por un perfil y la comida por una cita, la pregunta sigue siendo la misma. La cuestion es que cada vez que pruebas algo nuevo, pagas por averiguar cuánto te gusta con una de las pocas ocasiones que tendrás para disfrutarlo.
 
 ## Lo que cuesta averiguar algo
 
 Llamaremos **explorar** a probar una opción nueva y **explotar** a aprovechar lo aprendido. En el juego, si decides repetir, conviene elegir tu mejor cita. Volver a una peor da menos puntos y no te enseña nada.
 
-La puntuación desconocida $X$ es una **variable aleatoria**, una cantidad cuyo resultado depende del azar. Imaginemos que cada perfil se sortea de forma independiente con la misma distribución uniforme continua, dos intervalos de igual longitud tienen la misma probabilidad, es decir tan probable sacar entre 12 y 17 como entre 90 y 95. Ambos intervalos ocupan un 5 % de la escala.
+La puntuación desconocida $X$ es una **variable aleatoria**, una cantidad cuyo resultado depende del azar. Imaginemos que cada perfil se sortea de forma independiente con la misma distribución uniforme continua, dos intervalos de igual longitud tienen la misma probabilidad, es decir tan probable es sacar entre 12 y 17 como entre 90 y 95 dado que ambos intervalos ocupan un 5 % de la escala.
 
-Tras muchísimos sorteos, la media se acercaría a 50. Por cada resultado posible a cierta distancia por debajo de 50 hay otro igual de probable a la misma distancia por encima. A ese promedio teórico lo llamamos **esperanza matemática**, y lo escribimos $\mathbb E[X]$.
+Tras muchísimos sorteos, la media se acercaría a 50 dado que por cada resultado posible a cierta distancia por debajo de 50 hay otro igual de probable a la misma distancia por encima. A ese promedio teórico lo llamamos **esperanza matemática**, y lo escribiremos como $\mathbb E[X]$.
 
-Si ya tienes un 70, explorar te dará en promedio 20 puntos menos esta noche. Los 70 a los que renuncias son el **coste de oportunidad** de salir con alguien nuevo. Lo que compras con esa renuncia es la posibilidad de mejorar tus próximas noches. Importa, por tanto, cuántas quedan. Ese es tu **horizonte temporal**.
+Si la primera noche optienes un 70, entonces explorar la proxima te dará en promedio 20 puntos menos, estos 70 a los que renunciarias son el **coste de oportunidad** de salir con alguien nuevo. Lo que compras con esa renuncia es la posibilidad de mejorar tus próximas noches. Importa, por tanto, cuántas noches quedan y ese es tu **horizonte temporal**.
 
 ## La última noche
 
-Con un 70 conocido, puedes cobrar 70 o probar suerte por una media de 50. Repite. Con un 40, explora. Puede salir un 3 y arruinarte la velada, pero si jugaras muchas partidas en esas condiciones ganarías, en promedio, 10 puntos más explorando.
+Imagina que solamente te queda una noche libre y que, entre todas las personas con las que has salido, la mayor compatibilidad ha sido de 70 puntos. Puedes volver a quedar con esa persona y obtener nuevamente 70 puntos o conocer a alguien nuevo, cuya compatibilidad esperada es de 50 puntos, según nuestra distribución uniforme como ya mencionamos.
 
-Ya tenemos un **umbral**. Por debajo de 50 exploras, por encima repites y en 50 empatas en promedio. Es el caso de las dos comidas de Feynman una vez que ya te has comido la primera.
+En este caso, conviene repetir, sin embargo, si tu mejor cita hubiera obtenido solamente 40 puntos, sería preferible conocer a alguien nuevo. Tenemos así nuestro primer umbral de decisión. Cuando queda una sola salida, por debajo de 50 conviene explorar y por encima conviene repetir.
 
 ## Con dos noches, un 55 se vuelve interesante
 
-Si repites hoy, mañana seguirás teniendo un 55. Ya sabemos que la última noche lo aceptarías. Total, 110 puntos.
+Supongamos ahora que todavía nos quedan dos noches y que nuestro mejor cita conocido tiene una puntuación de 55.
 
-Si exploras hoy, esperas ganar 50. Mañana conservarás el 55 si el sorteo sale mal y podrás repetir el nuevo resultado si sale mejor. Como tendrás al menos 55, seguro que mañana repetirás.
+Siguiendo el razonamiento anterior, parecería que deberíamos repetir, pues 55 es superior a la puntuación media de un cita desconocida. Sin embargo, ahora existe una diferencia fundamental. Si descubrimos un a alguien mejor esta noche, podremos regresar a cita mañana.
 
-En el 55 % de los sorteos conservarás el 55. En el 45 % restante sacarás algo entre 55 y 100, con media 77,5. Ponderando cada caso por su probabilidad, mañana esperas ganar
+Comparemos ambas estrategias.
 
-$$
-0{,}55\times55+0{,}45\times77{,}5=65{,}125.
-$$
+Repetir las dos noches
 
-Explorar suma 115,125 puntos esperados en dos noches. **Perder 5 puntos hoy para ganar 10,125 mañana sale a cuenta.**
-
-Sustituye el 55 por cualquier puntuación $b$ entre 50 y 100. La misma cuenta da para las dos noches
+Si decidimos regresar a alguien conocido tanto hoy como mañana, nuestra satisfacción acumulada será:
 
 $$
-50+\frac{b}{100}b+
-\frac{100-b}{100}\frac{100+b}{2}
-=100+\frac{b^2}{200}.
+R_{\mathrm{repetir}}=55+55=110.
 $$
 
-Al igualar el resultado a $2b$ obtenemos $(200-b)^2=20000$. El empate ocurre en $b=200-\sqrt{20000}\approx58{,}6$. Por debajo de 50 también conviene explorar. Ganas en promedio esta noche y mañana aún podrás hacer todo lo que habrías hecho si hubieras repetido.
+Es una estrategia segura. Sabemos exactamente qué recompensa obtendremos, pero renunciamos a la posibilidad de descubrir algo mejor.
+
+### Explorar hoy y repetir mañana
+
+Si salimos con alguien desconocido esta noche, nuestra satisfacción esperada será de 50 puntos.
+
+Al día siguiente tendremos dos posibilidades:
+
+Con una probabilidad del 55 %, la nueva cita será peor que el anterior. En ese caso, regresaremos y salimos nuevamente con nuestro match de 55 puntos. Con una probabilidad del 45 %, descubriremos una cita mejor, cuya puntuación estará comprendida entre 55 y 100. La puntuación media de esas alternativas mejores será:
+
+$$
+\frac{55+100}{2}=77.5.
+$$
+
+Por tanto, la satisfacción esperada de la segunda noche se obtiene multiplicando la recompensa de cada posibilidad por su correspondiente probabilidad y sumando los resultados:
+
+$$
+\langle R_{\mathrm{mañana}}\rangle
+=0.55\times55+0.45\times77.5
+=65.125.
+$$
+
+Sumando las recompensas esperadas de ambas noches, obtenemos:
+
+$$
+R_{\mathrm{explorar}}=50+65.125=115.125.
+$$
+
+¡Explorar resulta ahora más rentable! Aunque esta noche renunciamos, en promedio, a 5 puntos de satisfacción, la información adquirida nos permite ganar 10.125 puntos adicionales mañana. El balance final es favorable en 5.125 puntos.
+
+Esta es la esencia del problema de Feynman. Explorar no solamente proporciona una recompensa inmediata, sino también información que puede mejorar nuestras decisiones futuras.
+
+## Encontrando el nuevo umbral
+
+Podemos repetir el razonamiento anterior para cualquier puntuación conocida, a la que llamaremos b.
+
+Si esta puntuación es igual o superior a 50, sabemos que la última noche siempre convendrá regresar al mejor restaurante descubierto hasta ese momento.
+
+Repetir durante las dos noches proporciona:
+
+$$
+R_{\mathrm{repetir}}=2b.
+$$
+
+Mientras que explorar la primera noche y regresar mañana al mejor restaurante proporciona, en promedio:
+
+$$
+R_{\mathrm{explorar}}
+=50+\frac{b}{100}b+
+\frac{100-b}{100}\frac{100+b}{2}.
+$$
+
+El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si el nuevo restaurante resulta peor o mejor que el conocido.
+
+Simplificando la expresión, obtenemos:
+
+$$
+R_{\mathrm{explorar}}=100+\frac{b^2}{200}.
+$$
+
+El punto en el que ambas estrategias resultan igualmente rentables se encuentra igualando sus recompensas:
+
+$$
+2b=100+\frac{b^2}{200}.
+$$
+
+La solución físicamente relevante, comprendida entre 0 y 100, es:
+
+$$
+b=200-\sqrt{20000}\approx58.6.
+$$
+
+Por debajo de 50 también conviene explorar, pues incluso la estrategia de probar dos restaurantes nuevos proporcionaría una recompensa esperada superior a repetir hoy y explorar mañana.
+
+Nuestro nuevo umbral es, por tanto, de 58.6 puntos.
+
+Cuando nos quedaba una sola noche, estábamos dispuestos a aceptar un restaurante de 50 puntos. Ahora que tenemos dos, exigimos al menos 58.6.
+
+La razón es sencilla. Cuanto más tiempo tenemos por delante, más valiosa resulta la posibilidad de descubrir algo mejor.
 
 ## Resolver diez noches empezando por el final
 
