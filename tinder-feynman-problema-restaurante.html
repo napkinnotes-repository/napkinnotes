@@ -231,17 +231,15 @@
 <p>En este caso, conviene repetir, sin embargo, si tu mejor cita hubiera obtenido solamente 40 puntos, sería preferible conocer a alguien nuevo. Tenemos así nuestro primer umbral de decisión. Cuando queda una sola salida, por debajo de 50 conviene explorar y por encima conviene&nbsp;repetir.</p>
 <h2 id="con-dos-noches-un-55-se-vuelve-interesante">Con dos noches, un 55 se vuelve interesante<a class="headerlink" href="#con-dos-noches-un-55-se-vuelve-interesante" title="Permanent link"> </a></h2>
 <p>Supongamos ahora que todavía nos quedan dos noches y que nuestro mejor cita conocido tiene una puntuación de&nbsp;55.</p>
-<p>Siguiendo el razonamiento anterior, parecería que deberíamos repetir, pues 55 es superior a la puntuación media de un cita desconocida. Sin embargo, ahora existe una diferencia fundamental. Si descubrimos un a alguien mejor esta noche, podremos regresar a cita&nbsp;mañana.</p>
-<p>Comparemos ambas&nbsp;estrategias.</p>
-<p>Repetir las dos&nbsp;noches</p>
+<p>Siguiendo el razonamiento anterior, parecería que deberíamos repetir, pues 55 es superior a la puntuación media de un cita desconocida. Sin embargo, ahora existe una diferencia fundamental. Si descubrimos un a alguien mejor esta noche, podremos regresar a esa cita mañana. Comparemos ambas&nbsp;estrategias.</p>
+<h3 id="repetir-las-dos-noches">Repetir las dos noches<a class="headerlink" href="#repetir-las-dos-noches" title="Permanent link"> </a></h3>
 <p>Si decidimos regresar a alguien conocido tanto hoy como mañana, nuestra satisfacción acumulada&nbsp;será:</p>
 <div class="math">$$
 R_{\mathrm{repetir}}=55+55=110.
 $$</div>
-<p>Es una estrategia segura. Sabemos exactamente qué recompensa obtendremos, pero renunciamos a la posibilidad de descubrir algo&nbsp;mejor.</p>
+<p>Es una estrategia segura, sabemos exactamente qué recompensa obtendremos, pero renunciamos a la posibilidad de descubrir algo&nbsp;mejor.</p>
 <h3 id="explorar-hoy-y-repetir-manana">Explorar hoy y repetir mañana<a class="headerlink" href="#explorar-hoy-y-repetir-manana" title="Permanent link"> </a></h3>
-<p>Si salimos con alguien desconocido esta noche, nuestra satisfacción esperada será de 50&nbsp;puntos.</p>
-<p>Al día siguiente tendremos dos&nbsp;posibilidades:</p>
+<p>Si salimos con alguien desconocido esta noche, nuestra satisfacción esperada será de 50 puntos. Al día siguiente tendremos dos&nbsp;posibilidades:</p>
 <p>Con una probabilidad del 55 %, la nueva cita será peor que el anterior. En ese caso, regresaremos y salimos nuevamente con nuestro match de 55 puntos. Con una probabilidad del 45 %, descubriremos una cita mejor, cuya puntuación estará comprendida entre 55 y 100. La puntuación media de esas alternativas mejores&nbsp;será:</p>
 <div class="math">$$
 \frac{55+100}{2}=77.5.
@@ -257,22 +255,20 @@ $$</div>
 R_{\mathrm{explorar}}=50+65.125=115.125.
 $$</div>
 <p>¡Explorar resulta ahora más rentable! Aunque esta noche renunciamos, en promedio, a 5 puntos de satisfacción, la información adquirida nos permite ganar 10.125 puntos adicionales mañana. El balance final es favorable en 5.125&nbsp;puntos.</p>
-<p>Esta es la esencia del problema de Feynman. Explorar no solamente proporciona una recompensa inmediata, sino también información que puede mejorar nuestras decisiones&nbsp;futuras.</p>
+<p>Esta es la esencia del problema de Feynman; explorar no solamente proporciona una recompensa inmediata, sino también información que puede mejorar nuestras decisiones&nbsp;futuras.</p>
 <h2 id="encontrando-el-nuevo-umbral">Encontrando el nuevo umbral<a class="headerlink" href="#encontrando-el-nuevo-umbral" title="Permanent link"> </a></h2>
 <p>Podemos repetir el razonamiento anterior para cualquier puntuación conocida, a la que llamaremos&nbsp;b.</p>
-<p>Si esta puntuación es igual o superior a 50, sabemos que la última noche siempre convendrá regresar al mejor restaurante descubierto hasta ese&nbsp;momento.</p>
-<p>Repetir durante las dos noches&nbsp;proporciona:</p>
+<p>Si esta puntuación es igual o superior a 50, sabemos que la última noche siempre convendrá regresar al mejor puntuación descubierto hasta ese momento y repetir durante las dos noches&nbsp;proporciona:</p>
 <div class="math">$$
 R_{\mathrm{repetir}}=2b.
 $$</div>
-<p>Mientras que explorar la primera noche y regresar mañana al mejor restaurante proporciona, en&nbsp;promedio:</p>
+<p>Mientras que explorar la primera noche y regresar mañana a la mejor ppuntuacion proporciona, en&nbsp;promedio:</p>
 <div class="math">$$
 R_{\mathrm{explorar}}
 =50+\frac{b}{100}b+
 \frac{100-b}{100}\frac{100+b}{2}.
 $$</div>
-<p>El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si el nuevo restaurante resulta peor o mejor que el&nbsp;conocido.</p>
-<p>Simplificando la expresión,&nbsp;obtenemos:</p>
+<p>El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si l nueva cita resulta peor o mejor que la conocida. Simplificando la expresión,&nbsp;obtenemos:</p>
 <div class="math">$$
 R_{\mathrm{explorar}}=100+\frac{b^2}{200}.
 $$</div>
@@ -284,15 +280,22 @@ $$</div>
 <div class="math">$$
 b=200-\sqrt{20000}\approx58.6.
 $$</div>
-<p>Por debajo de 50 también conviene explorar, pues incluso la estrategia de probar dos restaurantes nuevos proporcionaría una recompensa esperada superior a repetir hoy y explorar&nbsp;mañana.</p>
-<p>Nuestro nuevo umbral es, por tanto, de 58.6&nbsp;puntos.</p>
-<p>Cuando nos quedaba una sola noche, estábamos dispuestos a aceptar un restaurante de 50 puntos. Ahora que tenemos dos, exigimos al menos&nbsp;58.6.</p>
-<p>La razón es sencilla. Cuanto más tiempo tenemos por delante, más valiosa resulta la posibilidad de descubrir algo&nbsp;mejor.</p>
+<p>Nuestro nuevo umbral es, por tanto, de 58.6 puntos. Cuando nos quedaba una sola noche, estábamos dispuestos a aceptar un restaurante de 50 puntos. Ahora que tenemos dos, exigimos al menos 58.6. La razón es sencilla. Cuanto más tiempo tenemos por delante, más valiosa resulta la posibilidad de descubrir algo&nbsp;mejor.</p>
 <h2 id="resolver-diez-noches-empezando-por-el-final">Resolver diez noches empezando por el final<a class="headerlink" href="#resolver-diez-noches-empezando-por-el-final" title="Permanent link"> </a></h2>
-<p>Acabamos de usar la solución de una noche para resolver dos. Podemos guardar esa respuesta, usarla para resolver tres y continuar hasta diez. Decidir cuándo dejar de explorar es un problema de <strong>parada óptima</strong>. Esta forma de resolverlo se llama <strong>programación dinámica</strong>.</p>
-<p>¿Qué necesitas recordar de la partida? Bastan las noches&nbsp;restantes <span class="math">\(n\)</span>, incluida la de hoy, y tu&nbsp;récord <span class="math">\(b\)</span>. Los puntos acumulados ya son tuyos. Los perfiles anteriores no cambian el próximo sorteo y, para repetir, basta conocer el mejor. Estas dos cantidades describen el <strong>estado</strong> del&nbsp;juego.</p>
-<p>Llamemos <span class="math">\(V_n(b)\)</span> a la máxima suma de puntos que puedes esperar <strong>de aquí en adelante</strong> si decides lo mejor posible. Cuando se acaban las&nbsp;noches, <span class="math">\(V_0(b)=0\)</span>.</p>
-<p>Repetir te&nbsp;paga <span class="math">\(b\)</span> y deja el mismo récord para mañana. Explorar te&nbsp;paga <span class="math">\(X\)</span> y actualiza el récord al mayor&nbsp;entre <span class="math">\(b\)</span> y <span class="math">\(X\)</span>. En ambos casos gastas una noche. Suma lo de hoy y lo que esperas conseguir después, y elige la mayor de las dos cantidades. Acabas de construir una <strong>ecuación de Bellman</strong>.</p>
+<p>Aunque resulte poco intuitivo, la manera más sencilla de resolver este problema consiste en comenzar por la última noche. Conocida su solución, podemos determinar qué hacer cuando quedan dos noches, después tres y así sucesivamente hasta completar las diez. Esta técnica matemática se conoce como <strong>programación dinámica</strong>.</p>
+<p>Para determinar cuál es nuestra mejor decisión en cada momento, solamente necesitamos conocer dos&nbsp;cantidades:</p>
+<ul>
+<li><span class="math">\(n\)</span>: el número de noches que todavía tenemos disponibles, incluida la de&nbsp;hoy.</li>
+<li><span class="math">\(b\)</span>: la mayor compatibilidad descubierta hasta el&nbsp;momento.</li>
+</ul>
+<p>Los puntos acumulados anteriormente no influyen en las decisiones futuras, pues ya los hemos conseguido. Tampoco necesitamos recordar todas las citas anteriores, sino únicamente la mejor. Estas dos cantidades definen lo que matemáticamente denominamos el <strong>estado del sistema</strong>.</p>
+<p>Introducimos entonces una&nbsp;función <span class="math">\(V_n(b)\)</span> que representa la máxima recompensa que podemos esperar acumular durante las noches restantes si seguimos una estrategia óptima. Naturalmente, cuando no quedan noches, tampoco podemos conseguir más&nbsp;puntos, <span class="math">\(V_0(b)=0.\)</span></p>
+<p>En cualquier otro momento debemos elegir entre dos&nbsp;posibilidades:</p>
+<ul>
+<li><strong>Repetir:</strong>&nbsp;obtenemos <span class="math">\(b\)</span> puntos esta noche y nos quedan&nbsp;otras <span class="math">\(n-1\)</span> noches con la misma compatibilidad&nbsp;máxima.</li>
+<li><strong>Explorar:</strong> obtenemos una compatibilidad&nbsp;desconocida <span class="math">\(X\)</span>. Si esta supera nuestro récord anterior, tendremos una alternativa mejor para las noches&nbsp;siguientes.</li>
+</ul>
+<p>La decisión óptima será aquella que maximice la suma de la recompensa inmediata y las recompensas futuras esperadas.&nbsp;Matemáticamente:</p>
 <div class="math">$$
 V_n(b)=\max\left\{
 \begin{aligned}
@@ -301,49 +304,53 @@ V_n(b)=\max\left\{
 \end{aligned}
 \right\}.
 $$</div>
-<p>Cada máximo tiene su función. El interior guarda el récord después de ver el resultado. El exterior elige qué hacer <strong>antes</strong> de verlo. Por eso hay que promediar la segunda línea sobre todos los posibles valores&nbsp;de <span class="math">\(X\)</span>. Elegir después de conocer la puntuación sería una prestación bastante ambiciosa para Tinder&nbsp;Premium.</p>
+<p>Esta expresión se conoce como <strong>ecuación de Bellman</strong> y constituye una de las herramientas fundamentales de la teoría de la optimización. La primera línea representa las consecuencias de repetir una cita conocida. La segunda incorpora tanto la incertidumbre de conocer a alguien nuevo como la posibilidad de mejorar nuestras futuras elecciones. La esperanza matemática aparece porque debemos tomar la decisión antes de conocer el resultado de la nueva&nbsp;cita.</p>
+<p>Si pudiéramos conocer de antemano nuestra compatibilidad con cada persona, el problema sería mucho más sencillo, aunque probablemente estaríamos hablando de una prestación bastante ambiciosa para Tinder&nbsp;Premium.</p>
 <h2 id="la-estrategia-de-feynman-en-una-servilleta">La estrategia de Feynman en una servilleta<a class="headerlink" href="#la-estrategia-de-feynman-en-una-servilleta" title="Permanent link"> </a></h2>
-<p>Dividamos las puntuaciones por 100.&nbsp;Ahora <span class="math">\(b=0{,}7\)</span> significa 70 puntos&nbsp;y <span class="math">\(X\)</span> se distribuye uniformemente entre 0 y&nbsp;1.</p>
-<p>Considera dos planes. Repetir hasta el final&nbsp;proporciona <span class="math">\(nb\)</span>. Explorar una vez y luego repetir el mejor resultado da, en&nbsp;promedio, <span class="math">\(1/2\)</span> hoy y el nuevo récord cada una de&nbsp;las <span class="math">\(n-1\)</span> noches&nbsp;siguientes.</p>
-<p>Calculemos ese récord medio. Si&nbsp;sale <span class="math">\(x&lt;b\)</span>,&nbsp;guardamos <span class="math">\(b\)</span>. Si&nbsp;sale <span class="math">\(x&gt;b\)</span>,&nbsp;guardamos <span class="math">\(x\)</span>. Para sumar todos los resultados posibles, cada pequeño intervalo de&nbsp;anchura <span class="math">\(dx\)</span> aporta su valor multiplicado por su probabilidad, que aquí&nbsp;es <span class="math">\(dx\)</span>. Es la versión continua de la cuenta del&nbsp;55.</p>
+<p>Ya tenemos una ecuación que permite resolver el problema noche a noche, pero ¿podemos encontrar una regla general sin necesidad de resolver todas esas&nbsp;ecuaciones?</p>
+<p>Para facilitar las cuentas, dividamos las puntuaciones por 100. Así, una compatibilidad de 70 puntos corresponde&nbsp;a <span class="math">\(b=0{,}7\)</span>, y la puntuación de una nueva&nbsp;cita, <span class="math">\(X\)</span>, puede tomar cualquier valor entre 0 y 1 con una distribución&nbsp;uniforme.</p>
+<p>Supongamos que nos&nbsp;quedan <span class="math">\(n\)</span> noches y comparemos dos&nbsp;estrategias:</p>
+<ul>
+<li><strong>Repetir hasta el final.</strong> Obtendremos una puntuación total&nbsp;de <span class="math">\(nb\)</span>.</li>
+<li><strong>Explorar una vez más.</strong> Obtendremos, en&nbsp;promedio, <span class="math">\(1/2\)</span> esta noche y podremos repetir nuestra mejor cita durante&nbsp;las <span class="math">\(n-1\)</span> noches&nbsp;restantes.</li>
+</ul>
+<p>La clave de la segunda estrategia es que una nueva cita puede mejorar nuestro récord de compatibilidad. Si obtenemos una puntuación inferior&nbsp;a <span class="math">\(b\)</span>, conservamos la mejor opción anterior. Si obtenemos una superior, actualizamos nuestro&nbsp;récord.</p>
+<p>El valor esperado de ese nuevo récord se calcula&nbsp;como</p>
 <div class="math">$$
 \begin{aligned}
 \mathbb E[\max(b,X)]
 &amp;=\int_0^b b\,dx+\int_b^1 x\,dx\\
-&amp;=b^2+\frac{1-b^2}{2}
-=\frac{1+b^2}{2}.
+&amp;=\frac{1+b^2}{2}.
 \end{aligned}
 $$</div>
-<p>Los planes empatan&nbsp;cuando</p>
+<p>La primera integral recoge todas las situaciones en las que no mejoramos nuestro récord; la segunda, aquellas en las que descubrimos una compatibilidad superior. Ambas estrategias serán igualmente atractivas cuando sus puntuaciones totales esperadas&nbsp;coincidan:</p>
 <div class="math">$$
 nb=\frac12+(n-1)\frac{1+b^2}{2}.
 $$</div>
-<p>Multiplica por dos y agrupa los términos que&nbsp;llevan <span class="math">\(n\)</span>. Aparece un cuadrado&nbsp;perfecto.</p>
+<p>Reordenando los&nbsp;términos,</p>
 <div class="math">$$
-\begin{aligned}
-2nb&amp;=n+(n-1)b^2,\\
-n(1-b)^2&amp;=b^2,\\
-\sqrt n(1-b)&amp;=b.
-\end{aligned}
+n(1-b)^2=b^2.
 $$</div>
-<p>Podemos tomar la raíz positiva porque&nbsp;tanto <span class="math">\(b\)</span> como <span class="math">\(1-b\)</span> son no negativos. Despejando obtenemos el&nbsp;umbral</p>
+<p>Y&nbsp;despejando <span class="math">\(b\)</span>, encontramos nuestro umbral&nbsp;óptimo:</p>
 <div class="math">$$
 \boxed{b_n^*=\frac{\sqrt n}{1+\sqrt n}}.
 $$</div>
-<p>Falta justificar un detalle considerable. ¿Quién nos asegura que explorar tres veces seguidas no cambia la&nbsp;frontera?</p>
-<p>Restemos al plan de explorar una vez el de repetir siempre. La ventaja&nbsp;es</p>
+<p>La regla es sorprendentemente sencilla. Si tu mejor compatibilidad está por debajo de este umbral, sigue conociendo gente. Si está por encima, deja de explorar y disfruta de las citas&nbsp;restantes.</p>
+<h3 id="por-que-funciona">¿Por qué funciona?<a class="headerlink" href="#por-que-funciona" title="Permanent link"> </a></h3>
+<p>La ventaja esperada de explorar una vez más frente a repetir hasta el final&nbsp;es</p>
 <div class="math">$$
-\Delta_n(b)=\frac12-b+\frac{n-1}{2}(1-b)^2.
+\Delta_n(b)=\underbrace{\frac12-b}_{\text{beneficio inmediato}}
++\underbrace{\frac{n-1}{2}(1-b)^2}_{\text{beneficio futuro}}.
 $$</div>
-<p>El primer&nbsp;término, <span class="math">\(1/2-b\)</span>, mide lo que ganas o pierdes hoy. El segundo tiene una interpretación preciosa. Superas el récord con&nbsp;probabilidad <span class="math">\(1-b\)</span>. Cuando lo superas, mejoras en promedio la mitad del hueco&nbsp;disponible, <span class="math">\((1-b)/2\)</span>. Y puedes cobrar esa&nbsp;mejora <span class="math">\(n-1\)</span> veces.</p>
-<p>Con cada noche que&nbsp;pasa, <span class="math">\(n\)</span> disminuye y el récord solo puede mantenerse o subir. <strong>Ambos cambios reducen o dejan igual la ventaja de explorar.</strong> Esto permite demostrar la regla empezando por la última noche, que ya&nbsp;resolvimos.</p>
-<p>Supón que la regla funciona con una noche menos. Si&nbsp;hoy <span class="math">\(\Delta_n(b)\leq0\)</span>, mañana seguirá siendo no positiva, hagas lo que hagas. Por la regla de mañana, repetirás hasta el final. Así que los dos planes comparados cubren exactamente las continuaciones óptimas y puedes repetir&nbsp;hoy.</p>
-<p>Si <span class="math">\(\Delta_n(b)&gt;0\)</span>, una sola exploración ya mejora el plan de repetir siempre. ¿Y repetir hoy para explorar mañana? Puedes adelantar esa primera exploración a hoy y trasladar la repetición al hueco que deja. Obtienes el mismo sorteo y, para cuando repitas, podrás usar un récord igual o mejor. Por tanto, conviene explorar ya y volver a calcular. Esto completa el argumento para cualquier número de&nbsp;noches.</p>
+<p>Esta expresión contiene toda la esencia del problema. Explorar puede costarnos puntos esta noche, pero también puede proporcionarnos una mejor compañía para todas las noches&nbsp;siguientes.</p>
+<p>A medida que pasan las noches, tenemos menos oportunidades de aprovechar un nuevo descubrimiento. Además, cuanto mejor sea nuestra opción actual, más difícil será encontrar otra que la&nbsp;supere.</p>
+<p>Por eso, una vez que repetir se convierte en la mejor decisión, seguirá siéndolo durante el resto de la partida. Y si merece la pena explorar, es preferible hacerlo cuanto antes para disponer de más tiempo para aprovechar cualquier&nbsp;descubrimiento.</p>
+<p>Este argumento permite demostrar, mediante inducción, que el umbral obtenido es óptimo incluso cuando tenemos la posibilidad de explorar varias veces&nbsp;consecutivas.</p>
 <table>
 <thead>
 <tr>
 <th style="text-align: right;">Noches restantes</th>
-<th style="text-align: right;">Umbral óptimo</th>
+<th style="text-align: right;">Compatibilidad mínima para dejar de explorar</th>
 </tr>
 </thead>
 <tbody>
@@ -377,7 +384,8 @@ $$</div>
 </tr>
 </tbody>
 </table>
-<p>Recupera el 70 de la primera cita. Con nueve noches, la ventaja de probar una vez más&nbsp;es <span class="math">\(-0{,}20+8(0{,}30)^2/2=0{,}16\)</span>, es decir, <strong>16 puntos acumulados</strong>. Con cuatro noches,&nbsp;sale <span class="math">\(-0{,}20+3(0{,}30)^2/2=-0{,}065\)</span>. Perderías 6,5 puntos en promedio. El 70 sigue siendo el mismo. Lo que se ha encogido es el tiempo para rentabilizar el&nbsp;descubrimiento.</p>
+<p>Volvamos a nuestra primera cita, aquella con una compatibilidad de 70 puntos. Si todavía nos quedan nueve noches, conviene seguir explorando. Si solamente nos quedan cuatro, conviene&nbsp;repetir.</p>
+<p><strong>La persona no ha cambiado. Lo que ha cambiado es el tiempo del que disponemos para encontrar una alternativa mejor y disfrutar de&nbsp;ella.</strong></p>
 <h2 id="cuando-la-suerte-tiene-otra-distribucion">Cuando la suerte tiene otra distribución<a class="headerlink" href="#cuando-la-suerte-tiene-otra-distribucion" title="Permanent link"> </a></h2>
 <p>La cuenta anterior funciona sin suponer que todas las puntuaciones sean igual de frecuentes. Para sorteos independientes de una misma distribución conocida, con media finita y opciones recuperables de valor fijo, la frontera&nbsp;satisface</p>
 <div class="math">$$
