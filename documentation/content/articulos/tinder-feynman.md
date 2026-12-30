@@ -42,7 +42,7 @@ Tu objetivo es pasarlo lo mejor posible durante esa escapada, es decir conseguir
 
 ## Todo comenzó en un restaurante
 
-A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en *PNAS*, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas y Leighton guardó las hojas manuscritas, décadas después compartió copias con Michael A. Gottlieb, quien [cuenta cómo intentó descifrarlas](https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html). En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron [la reconstrucción y un experimento](https://doi.org/10.1073/pnas.2509612123) en el que los comensales elegían entre restaurantes de una ciudad.
+A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en *PNAS*, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas y Leighton guardó las hojas manuscritas, décadas después compartió copias con Michael A. Gottlieb, quien cuenta cómo intentó descifrarlas.<sup><a href="#ref-2">[2]</a></sup> En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron la reconstrucción y un experimento en el que los comensales elegían entre restaurantes de una ciudad.<sup><a href="#ref-1">[1]</a></sup>
 
 <!-- IMAGEN: manuscrito original de Richard Feynman sobre el problema del restaurante. Incluir pie de figura, procedencia, referencia y condiciones de reproducción verificadas. -->
 <!-- Antes de insertar la imagen, confirmar con los titulares la autorización para reproducirla por separado. PNAS publica el artículo bajo CC BY-NC-ND 4.0 y acredita la figura 1 por separado. Mientras tanto, mantener el enlace al facsímil de Caltech. -->
@@ -153,7 +153,7 @@ Nuestro nuevo umbral es, por tanto, de 58.6 puntos. Cuando nos quedaba una sola 
 
 ## Resolver diez noches empezando por el final
 
-Aunque resulte poco intuitivo, la manera más sencilla de resolver este problema consiste en comenzar por la última noche. Conocida su solución, podemos determinar qué hacer cuando quedan dos noches, después tres y así sucesivamente hasta completar las diez. Esta técnica matemática se conoce como **programación dinámica**.
+Aunque resulte poco intuitivo, la manera más sencilla de resolver este problema consiste en comenzar por la última noche. Conocida su solución, podemos determinar qué hacer cuando quedan dos noches, después tres y así sucesivamente hasta completar las diez. Esta técnica matemática se conoce como **programación dinámica**.<sup><a href="#ref-3">[3]</a></sup>.
 
 Para determinar cuál es nuestra mejor decisión en cada momento, solamente necesitamos conocer dos cantidades:
 
@@ -240,7 +240,7 @@ A medida que pasan las noches, tenemos menos oportunidades de aprovechar un nuev
 
 Por eso, una vez que repetir se convierte en la mejor decisión, seguirá siéndolo durante el resto de la partida. Y si merece la pena explorar, es preferible hacerlo cuanto antes para disponer de más tiempo para aprovechar cualquier descubrimiento.
 
-Este argumento permite demostrar, mediante inducción, que el umbral obtenido es óptimo incluso cuando tenemos la posibilidad de explorar varias veces consecutivas.
+Este argumento permite demostrar, mediante inducción, que el umbral obtenido es óptimo incluso cuando tenemos la posibilidad de explorar varias veces consecutivas.<sup><a href="#ref-1">[1]</a></sup>
 
 | Noches restantes | Compatibilidad mínima para dejar de explorar |
 |---:|---:|
@@ -264,7 +264,7 @@ $$
 nb=\mathbb E[X]+(n-1)\mathbb E[\max(b,X)].
 $$
 
-La diferencia es que ahora debemos calcular los valores esperados utilizando las probabilidades de cada resultado. Imagina dos escenarios en los que la compatibilidad media de una nueva cita es de 58 puntos:
+La diferencia es que ahora debemos calcular los valores esperados utilizando las probabilidades de cada resultado.<sup><a href="#ref-1">[1]</a></sup> Imagina dos escenarios en los que la compatibilidad media de una nueva cita es de 58 puntos:
 
 - En el primero, todas las citas tienen una compatibilidad de 58.
 - En el segundo, el 80 % tiene una compatibilidad de 50 y el 20 % de 90.
@@ -273,16 +273,16 @@ Aunque ambos escenarios tienen la misma media, explorar resulta más interesante
 
 ¿Qué ocurre si tampoco conocemos las probabilidades o si la calidad de una misma opción cambia cada vez que la elegimos?
 
-Entramos entonces en el terreno del **problema del bandido multibrazo** (*multi-armed bandit*). Su nombre proviene de las máquinas tragaperras: disponemos de varias máquinas con premios aleatorios y debemos descubrir cuáles son las más rentables mientras intentamos maximizar nuestras ganancias.
+Entramos entonces en el terreno del **problema del bandido multibrazo** (*multi-armed bandit*).<sup><a href="#ref-4">[4]</a></sup>. Su nombre proviene de las máquinas tragaperras: disponemos de varias máquinas con premios aleatorios y debemos descubrir cuáles son las más rentables mientras intentamos maximizar nuestras ganancias.
 
-Esta misma tensión entre aprender y aprovechar lo aprendido constituye uno de los fundamentos del **aprendizaje por refuerzo** (*reinforcement learning*), donde, además, nuestras decisiones pueden modificar el entorno y las oportunidades disponibles en el futuro.
+Esta misma tensión entre aprender y aprovechar lo aprendido constituye uno de los fundamentos del **aprendizaje por refuerzo** (*reinforcement learning*), donde, además, nuestras decisiones pueden modificar el entorno y las oportunidades disponibles en el futuro.<sup><a href="#ref-5">[5]</a></sup>
 
 
 ## ¿Somos buenos los humanos tomando decisiones?
 
 Una cosa es encontrar la estrategia óptima sobre una servilleta y otra muy distinta es descubrir cómo decidimos los seres humanos.
 
-Para investigarlo, Christian, Russek y Griffiths (2026) realizaron un experimento con 2 520 participantes. Cada uno debía resolver una versión del problema de Feynman durante una estancia de 7, 14 o 28 noches, bajo cuatro distribuciones de probabilidad diferentes.
+Para investigarlo, Christian, Russek y Griffiths (2026) realizaron un experimento con 2 520 participantes. Cada uno debía resolver una versión del problema de Feynman durante una estancia de 7, 14 o 28 noches, bajo cuatro distribuciones de probabilidad diferentes.<sup><a href="#ref-1">[1]</a></sup>
 
 Los investigadores encontraron algo interesante. Aunque el umbral óptimo sigue una curva, el comportamiento humano podía describirse mediante una regla mucho más sencilla: **un umbral que disminuye linealmente con la proporción de noches restantes**.
 
@@ -292,7 +292,7 @@ Pero ¿cuánto perdemos al utilizar esta simplificación?
 
 ![Comparación entre las estrategias óptimas y las estrategias humanas](/images/261228-duvier-feynman-tynder/pnas-plot.jpg)
 
-*Comparación de las puntuaciones acumuladas para distintas estrategias, distribuciones de probabilidad y duraciones de la estancia. Las barras representan la solución óptima, distintas aproximaciones lineales y los resultados experimentales de los participantes, estos últimos con intervalos de confianza del 95 %. Fuente: figura 4 de [Christian, Russek y Griffiths (2026), PNAS](https://doi.org/10.1073/pnas.2509612123). Licencia CC BY-NC-ND 4.0.*
+*Comparación de las puntuaciones acumuladas para distintas estrategias, distribuciones de probabilidad y duraciones de la estancia. Las barras representan la solución óptima, distintas aproximaciones lineales y los resultados experimentales de los participantes, estos últimos con intervalos de confianza del 95 %. Fuente: figura 4 de Christian, Russek y Griffiths (2026), PNAS.<sup><a href="#ref-1">[1]</a></sup>  Licencia CC BY-NC-ND 4.0.*
 
 Como podemos observar en la figura, las estrategias lineales óptimas apenas se distinguen de la solución matemática exacta. Incluso las reglas lineales deducidas del comportamiento de los participantes consiguen puntuaciones esperadas relativamente próximas al óptimo, aunque las decisiones individuales presentan una mayor variabilidad.
 
@@ -310,4 +310,30 @@ La realidad, por supuesto, es más compleja que nuestro modelo. Las oportunidade
 
 ---
 
-**Para seguir leyendo** · Brian Christian, Evan M. Russek y Thomas L. Griffiths (2026). [Resolving Feynman’s restaurant problem reveals optimal solutions and human strategies](https://doi.org/10.1073/pnas.2509612123). *PNAS*, 123, e2509612123. [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC13250586/) · Michael A. Gottlieb, [Feynman’s Restaurant Problem Revealed](https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html), Caltech, con facsímil y transcripción parcial.
+## Referencias
+
+<ol class="nn-references">
+  <li id="ref-1">
+    B. Christian, E. M. Russek y T. L. Griffiths, <em>Resolving Feynman’s Restaurant Problem Reveals Optimal Solutions and Human Strategies</em>, Proceedings of the National Academy of Sciences <strong>123</strong>, e2509612123 (2026). <a href="https://doi.org/10.1073/pnas.2509612123" target="_blank" rel="noopener noreferrer">https://doi.org/10.1073/pnas.2509612123</a>
+  </li>
+
+  <li id="ref-2">
+    M. A. Gottlieb, <em>Feynman’s Restaurant Problem Revealed</em>, The Feynman Lectures on Physics, California Institute of Technology. <a href="https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html" target="_blank" rel="noopener noreferrer">Consultar el manuscrito original y su interpretación.</a>
+  </li>
+
+  <li id="ref-3">
+    R. Bellman, <em>Dynamic Programming</em>, Science <strong>153</strong>, 34–37 (1966). <a href="https://doi.org/10.1126/science.153.3731.34" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.153.3731.34</a>
+  </li>
+
+  <li id="ref-4">
+    T. Lattimore y C. Szepesvári, <em>Bandit Algorithms</em>, Cambridge University Press (2020). <a href="https://doi.org/10.1017/9781108571401" target="_blank" rel="noopener noreferrer">https://doi.org/10.1017/9781108571401</a>
+  </li>
+
+  <li id="ref-5">
+    R. S. Sutton y A. G. Barto, <em>Reinforcement Learning: An Introduction</em>, segunda edición, MIT Press (2018). <a href="https://mitpress.mit.edu/9780262039246/reinforcement-learning/" target="_blank" rel="noopener noreferrer">https://mitpress.mit.edu/9780262039246/reinforcement-learning/</a>
+  </li>
+
+  <li id="ref-6">
+    H. A. Simon, <em>A Behavioral Model of Rational Choice</em>, The Quarterly Journal of Economics <strong>69</strong>, 99–118 (1955). <a href="https://doi.org/10.2307/1884852" target="_blank" rel="noopener noreferrer">https://doi.org/10.2307/1884852</a>
+  </li>
+</ol>
