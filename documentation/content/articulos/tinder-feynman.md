@@ -8,9 +8,10 @@ tags: probabilidad, Richard Feynman, teoría de la decisión, parada óptima, pr
 slug: tinder-feynman-problema-restaurante
 summary: Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red flags.
 status: hidden
+image: images/261228-duvier-feynman-tynder/compatibilidad.png
 ---
 
-
+[TOC]
 
 Buscar una alternativa mejor parece razonable sin embargo repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar y forjar una relacion mas solida con la anterior.
 
