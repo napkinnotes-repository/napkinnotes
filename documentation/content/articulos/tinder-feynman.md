@@ -1,16 +1,16 @@
 ---
 title: Tinder, Feynman y las matemáticas de encontrar pareja
-subtitle: ¿Cuando dejar de buscar pareja?
 author: Duvier Suárez-Fontanella
 date: 2026-12-22
 category: Matemáticas
+layout: articles
 tags: probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica
 slug: tinder-feynman-problema-restaurante
-summary: Diez noches, una buena cita y cientos de perfiles por descubrir. El problema del restaurante de Feynman nos enseña a calcular cuándo compensa seguir buscando.
+summary: Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red flags.
 status: hidden
 ---
 
-Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red flags
+
 
 Buscar una alternativa mejor parece razonable sin embargo repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar y forjar una relacion mas solida con la anterior.
 
@@ -279,8 +279,6 @@ Esta misma tensión entre aprender y aprovechar lo aprendido constituye uno de l
 
 ## ¿Somos buenos los humanos tomando decisiones?
 
-## ¿Somos buenos tomando decisiones?
-
 Una cosa es encontrar la estrategia óptima sobre una servilleta y otra muy distinta es descubrir cómo decidimos los seres humanos.
 
 Para investigarlo, Christian, Russek y Griffiths (2026) realizaron un experimento con 2 520 participantes. Cada uno debía resolver una versión del problema de Feynman durante una estancia de 7, 14 o 28 noches, bajo cuatro distribuciones de probabilidad diferentes.
@@ -291,7 +289,7 @@ En otras palabras, comenzamos siendo exigentes y vamos reduciendo nuestras expec
 
 Pero ¿cuánto perdemos al utilizar esta simplificación?
 
-![Comparación entre las estrategias óptimas y las estrategias humanas](/images/duvier-tynder-feynman/pnas-plot.jpg)
+![Comparación entre las estrategias óptimas y las estrategias humanas](/images/261228-duvier-feynman-tynder/pnas-plot.jpg)
 
 *Comparación de las puntuaciones acumuladas para distintas estrategias, distribuciones de probabilidad y duraciones de la estancia. Las barras representan la solución óptima, distintas aproximaciones lineales y los resultados experimentales de los participantes, estos últimos con intervalos de confianza del 95 %. Fuente: figura 4 de [Christian, Russek y Griffiths (2026), PNAS](https://doi.org/10.1073/pnas.2509612123). Licencia CC BY-NC-ND 4.0.*
 
