@@ -194,9 +194,7 @@ Supongamos que nos quedan $n$ noches y comparemos dos estrategias:
 - **Repetir hasta el final.** Obtendremos una puntuación total de $nb$.
 - **Explorar una vez más.** Obtendremos, en promedio, $1/2$ esta noche y podremos repetir nuestra mejor cita durante las $n-1$ noches restantes.
 
-La clave de la segunda estrategia es que una nueva cita puede mejorar nuestro récord de compatibilidad. Si obtenemos una puntuación inferior a $b$, conservamos la mejor opción anterior. Si obtenemos una superior, actualizamos nuestro récord.
-
-El valor esperado de ese nuevo récord se calcula como
+La clave de la segunda estrategia es que una nueva cita puede mejorar nuestro récord de compatibilidad. Si obtenemos una puntuación inferior a $b$, conservamos la mejor opción anterior. Si obtenemos una superior, actualizamos nuestro récord.  El valor esperado de ese nuevo récord se calcula como
 
 $$
 \begin{aligned}
@@ -256,39 +254,60 @@ Este argumento permite demostrar, mediante inducción, que el umbral obtenido es
 Volvamos a nuestra primera cita, aquella con una compatibilidad de 70 puntos. Si todavía nos quedan nueve noches, conviene seguir explorando. Si solamente nos quedan cuatro, conviene repetir.
 
 **La persona no ha cambiado. Lo que ha cambiado es el tiempo del que disponemos para encontrar una alternativa mejor y disfrutar de ella.**
+
 ## Cuando la suerte tiene otra distribución
 
-La cuenta anterior funciona sin suponer que todas las puntuaciones sean igual de frecuentes. Para sorteos independientes de una misma distribución conocida, con media finita y opciones recuperables de valor fijo, la frontera satisface
+Hasta ahora hemos supuesto que todas las puntuaciones de compatibilidad son igualmente probables. Sin embargo, la realidad podría ser bastante menos generosa, quizá las citas mediocres sean frecuentes y las extraordinarias, una rareza estadística. Afortunadamente, podemos generalizar nuestra estrategia. Para cualquier distribución de probabilidad conocida, con resultados independientes y compatibilidades que permanecen constantes, el umbral óptimo viene determinado por
 
 $$
 nb=\mathbb E[X]+(n-1)\mathbb E[\max(b,X)].
 $$
 
-Basta calcular ambos promedios con las probabilidades adecuadas. Incluso manteniendo la media en 58, una herramienta que siempre rinde 58 jamás mejorará tu 70. La mezcla de 50 y 90 sí puede hacerlo. Poder descartar los malos resultados futuros y conservar los extraordinarios da valor a esa dispersión.
+La diferencia es que ahora debemos calcular los valores esperados utilizando las probabilidades de cada resultado. Imagina dos escenarios en los que la compatibilidad media de una nueva cita es de 58 puntos:
 
-Si desconoces las probabilidades, una prueba también te enseña algo sobre las herramientas pendientes. Y si el rendimiento fluctúa, quizá necesites probar la misma varias veces. En el problema clásico del **bandido multibrazo**, cada palanca de una máquina ofrece premios aleatorios y debes aprender cuáles pagan mejor mientras juegas. El **aprendizaje por refuerzo** amplía la pregunta a situaciones donde tus acciones también pueden cambiar el entorno y las oportunidades futuras.
+- En el primero, todas las citas tienen una compatibilidad de 58.
+- En el segundo, el 80 % tiene una compatibilidad de 50 y el 20 % de 90.
 
-## ¿Hacemos estas cuentas los humanos?
+Aunque ambos escenarios tienen la misma media, explorar resulta más interesante en el segundo. Si tu récord es de 70 puntos, solamente en este escenario existe la posibilidad de mejorarlo. **La incertidumbre también puede tener valor**, siempre que podamos conservar los buenos descubrimientos y evitar repetir los malos.
 
-Christian, Russek y Griffiths analizaron a 2 520 participantes en un experimento prerregistrado. Cada persona vio 84 ejemplos de puntuaciones y jugó una sola estancia de 7, 14 o 28 noches. Había cuatro distribuciones posibles, uniforme, triangular, exponencial y de ley de potencias. Para observar suficientes decisiones difíciles al final, los investigadores limitaron en algunas condiciones las puntuaciones disponibles durante parte de la estancia sin avisar a los jugadores.
+¿Qué ocurre si tampoco conocemos las probabilidades o si la calidad de una misma opción cambia cada vez que la elegimos?
 
-El comportamiento colectivo encajaba bien con un umbral que bajaba en línea recta al reducirse la **fracción** de noches pendientes. La pendiente era común y la altura de la recta dependía de la distribución y de la duración total. Las primeras noches mostraban además una inclinación extra a explorar.
+Entramos entonces en el terreno del **problema del bandido multibrazo** (*multi-armed bandit*). Su nombre proviene de las máquinas tragaperras: disponemos de varias máquinas con premios aleatorios y debemos descubrir cuáles son las más rentables mientras intentamos maximizar nuestras ganancias.
 
-¿Cuánto costaba sustituir la curva por una recta? Según la [figura 4 del estudio](https://pmc.ncbi.nlm.nih.gov/articles/PMC13250586/), al aplicar sin errores aleatorios la regla lineal ajustada a los participantes, su puntuación esperada quedaba cerca del óptimo. Esa comparación evalúa la regla estimada. Una persona concreta podía apartarse de ella.
+Esta misma tensión entre aprender y aprovechar lo aprendido constituye uno de los fundamentos del **aprendizaje por refuerzo** (*reinforcement learning*), donde, además, nuestras decisiones pueden modificar el entorno y las oportunidades disponibles en el futuro.
 
-Una regla práctica que ahorra cálculos se llama **heurística**. Si pensar también consume tiempo y esfuerzo, interesa saber cuántos puntos adicionales compra cada cálculo. Esa es una pregunta de **racionalidad limitada**.
+
+## ¿Somos buenos los humanos tomando decisiones?
+
+## ¿Somos buenos tomando decisiones?
+
+Una cosa es encontrar la estrategia óptima sobre una servilleta y otra muy distinta es descubrir cómo decidimos los seres humanos.
+
+Para investigarlo, Christian, Russek y Griffiths (2026) realizaron un experimento con 2 520 participantes. Cada uno debía resolver una versión del problema de Feynman durante una estancia de 7, 14 o 28 noches, bajo cuatro distribuciones de probabilidad diferentes.
+
+Los investigadores encontraron algo interesante. Aunque el umbral óptimo sigue una curva, el comportamiento humano podía describirse mediante una regla mucho más sencilla: **un umbral que disminuye linealmente con la proporción de noches restantes**.
+
+En otras palabras, comenzamos siendo exigentes y vamos reduciendo nuestras expectativas conforme se acerca el final.
+
+Pero ¿cuánto perdemos al utilizar esta simplificación?
+
+![Comparación entre las estrategias óptimas y las estrategias humanas](/images/duvier-tynder-feynman/pnas-plot.jpg)
+
+*Comparación de las puntuaciones acumuladas para distintas estrategias, distribuciones de probabilidad y duraciones de la estancia. Las barras representan la solución óptima, distintas aproximaciones lineales y los resultados experimentales de los participantes, estos últimos con intervalos de confianza del 95 %. Fuente: figura 4 de [Christian, Russek y Griffiths (2026), PNAS](https://doi.org/10.1073/pnas.2509612123). Licencia CC BY-NC-ND 4.0.*
+
+Como podemos observar en la figura, las estrategias lineales óptimas apenas se distinguen de la solución matemática exacta. Incluso las reglas lineales deducidas del comportamiento de los participantes consiguen puntuaciones esperadas relativamente próximas al óptimo, aunque las decisiones individuales presentan una mayor variabilidad.
+
+Estas reglas simplificadas reciben el nombre de **heurísticas**, digamos que son atajos que nos permiten tomar decisiones razonablemente buenas sin necesidad de realizar cálculos complicados.
+
+Aquí aparece un concepto fundamental de la ciencia cognitiva, la **racionalidad limitada**. Nuestro tiempo, información y capacidad de cálculo son recursos finitos. Encontrar la decisión perfecta también tiene un coste, y en ocasiones resulta más eficiente conformarse con una buena aproximación.
+
+Al fin y al cabo, tampoco queremos pasar toda la cita resolviendo ecuaciones de Bellman.
 
 ## Lo que se queda fuera de la servilleta
 
-En un laboratorio puedes gastar las horas de telescopio que quedan en rastrear nuevas fuentes o en obtener un espectro más preciso de una candidata. Si buscas reducir la incertidumbre de una medida, cada observación cambia el valor de la siguiente. En una plataforma de música, recomendar un género nuevo durante un trayecto permite aprender gustos, pero repetir la canción favorita por duodécima vez puede modificar esos gustos de forma bastante drástica.
+Elegir entre explorar y repetir es un dilema que trasciende los restaurantes y las aplicaciones de citas. Está presente cuando un astrónomo decide hacia dónde apuntar su telescopio, cuando buscamos trabajo o cuando nos preguntamos si merece la pena abandonar lo conocido por algo todavía incierto.
 
-Al buscar empleo, otra entrevista consume tiempo antes de que venza una oferta. El salario, la estabilidad y la libertad de investigación difícilmente caben en una cifra. Las ofertas pueden depender del mismo presupuesto, el plazo puede cambiar y rechazar una plaza puede ser irreversible. En cada caso conviene revisar qué se gana, qué se aprende y qué opciones seguirán abiertas mañana.
-
-Y en una cita real hay dos personas tomando decisiones. Hay reciprocidad, consentimiento, preferencias que cambian y cosas que solo se descubren al volver a quedar. Hasta la distinción entre explorar y repetir se viene abajo.
-
-Vuelve ahora a la partida. Con tu 70 y una sola noche aún tienes un 30 % de posibilidades de batir el récord. Exactamente las mismas que cuando te quedaban nueve. Lo que ha caído a cero es el número de veces que podrás aprovechar después lo aprendido.
-
-**La probabilidad de descubrir algo mejor puede permanecer intacta mientras el valor futuro de descubrirlo desaparece.**
+La realidad, por supuesto, es más compleja que nuestro modelo. Las oportunidades desaparecen, las preferencias evolucionan y no todas las decisiones son reversibles. En el amor, además, repetir también es una forma de explorar, pues nunca terminamos de conocer a la otra persona. **Quizá sea esa la variable que faltaba en la servilleta de Feynman.**
 
 ---
 
