@@ -1,7 +1,7 @@
 ---
 title: Tinder, Feynman y las matemáticas de encontrar pareja
 author: Duvier Suárez-Fontanella
-date: 2026-12-22
+date: 2026-12-31
 category: Matemáticas
 layout: articles
 tags: probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica
