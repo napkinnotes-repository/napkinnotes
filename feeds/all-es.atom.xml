@@ -270,7 +270,340 @@ $$&lt;/div&gt;
     (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
     (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
 }
-&lt;/script&gt;</content><category term="Física"/><category term="óptica"/><category term="pantallas"/><category term="fotografía"/></entry><entry><title>Detectando falsificaciones… ¿con ayuda de fractales? (La rebelión de los fractales I I I)</title><link href="https://napkinnotes.es/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i" rel="alternate"/><published>2026-12-17T00:00:00+01:00</published><updated>2026-12-17T00:00:00+01:00</updated><author><name>Paz Albares Vicente</name></author><id>tag:napkinnotes.es,2026-12-17:/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i</id><summary type="html">&lt;p&gt;¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, los fractales han ayudado también a destapar casos de fraude artístico; en esta servilleta te contamos cómo. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson&amp;nbsp;Pollock.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+&lt;/script&gt;</content><category term="Física"/><category term="óptica"/><category term="pantallas"/><category term="fotografía"/></entry><entry><title>Tinder, Feynman y las matemáticas de encontrar pareja</title><link href="https://napkinnotes.es/tinder-feynman-problema-restaurante" rel="alternate"/><published>2026-12-22T00:00:00+01:00</published><updated>2026-12-22T00:00:00+01:00</updated><author><name>Duvier Suárez-Fontanella</name></author><id>tag:napkinnotes.es,2026-12-22:/tinder-feynman-problema-restaurante</id><summary type="html">&lt;p&gt;Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red&amp;nbsp;flags.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#diez-noches-y-un-pequeno-problema-de-optimizacion"&gt;Diez noches y un pequeño problema de optimización&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#todo-comenzo-en-un-restaurante"&gt;Todo comenzó en un&amp;nbsp;restaurante&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#lo-que-cuesta-averiguar-algo"&gt;Lo que cuesta averiguar&amp;nbsp;algo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#la-ultima-noche"&gt;La última&amp;nbsp;noche&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#con-dos-noches-un-55-se-vuelve-interesante"&gt;Con dos noches, un 55 se vuelve interesante&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#repetir-las-dos-noches"&gt;Repetir las dos&amp;nbsp;noches&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#explorar-hoy-y-repetir-manana"&gt;Explorar hoy y repetir&amp;nbsp;mañana&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#encontrando-el-nuevo-umbral"&gt;Encontrando el nuevo&amp;nbsp;umbral&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#resolver-diez-noches-empezando-por-el-final"&gt;Resolver diez noches empezando por el&amp;nbsp;final&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#la-estrategia-de-feynman-en-una-servilleta"&gt;La estrategia de Feynman en una servilleta&lt;/a&gt;&lt;ul&gt;
+&lt;li&gt;&lt;a href="#por-que-funciona"&gt;¿Por qué&amp;nbsp;funciona?&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="#cuando-la-suerte-tiene-otra-distribucion"&gt;Cuando la suerte tiene otra&amp;nbsp;distribución&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#somos-buenos-los-humanos-tomando-decisiones"&gt;¿Somos buenos los humanos tomando&amp;nbsp;decisiones?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#lo-que-se-queda-fuera-de-la-servilleta"&gt;Lo que se queda fuera de la&amp;nbsp;servilleta&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#referencias"&gt;Referencias&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;p&gt;Buscar una alternativa mejor parece razonable. Sin embargo, repetir indefinidamente ese razonamiento resulta algo más problemático, sobre todo si cada nueva cita consume parte del tiempo que podrías dedicar a disfrutar y forjar una relación mas sólida con la&amp;nbsp;anterior.&lt;/p&gt;
+&lt;p&gt;Richard Feynman se enfrentó a una versión de este dilema a finales de los años setenta. Afortunadamente para la física, su problema no tenía que ver con encontrar pareja, sino con elegir qué comer. La solución que escribió durante un almuerzo acabaría convirtiéndose, décadas después, en objeto de un estudio sobre cómo tomamos decisiones bajo&amp;nbsp;incertidumbre.&lt;/p&gt;
+&lt;h1 id="diez-noches-y-un-pequeno-problema-de-optimizacion"&gt;Diez noches y un pequeño problema de optimización&lt;a class="headerlink" href="#diez-noches-y-un-pequeno-problema-de-optimizacion" title="Permanent link"&gt; &lt;/a&gt;&lt;/h1&gt;
+&lt;p&gt;Antes de entrar en las matemáticas, probemos un experimento al que hemos bautizado &lt;strong&gt;Feynman Dating — Love, science &lt;span class="amp"&gt;&amp;amp;&lt;/span&gt; poor decisions&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;El contexto es el siguiente: digamos que te vas de vacaciones y dispones de diez noches para tener citas. Entre los posibles candidatos encontrarás a un astrofísico que necesita espacio, preferiblemente interestelar, una química que exige resultados reproducibles y un investigador posdoctoral que busca algo estable, aunque su contrato probablemente nunca lo&amp;nbsp;sea.&lt;/p&gt;
+&lt;p&gt;La primera noche conoces a alguien y en las siguientes debes decidir, puedes repetir cita con cualquiera de las personas conocidas o probar suerte con un perfil nuevo. Cada nueva cita revela una puntuación de compatibilidad aleatoria contigo, distribuida uniformemente entre 0 y 100, independiente de las anteriores y constante durante la partida; digamos que es cuán bien te lo pasas con esa persona. Tanto conocer a alguien como repetir con alguien ya conocido consume una&amp;nbsp;noche.&lt;/p&gt;
+&lt;p&gt;Tu objetivo es pasarlo lo mejor posible durante esa escapada, es decir, conseguir la mayor suma de puntos durante las diez noches. Encontrar a alguien con una compatibilidad de 99 en la última cita puede no servirte de mucho si las nueve anteriores han sido un desastre. También puedes encontrar a alguien la primera noche con el que te la pasas medianamente bien, digamos una compatibilidad de 70; no obstante, asumes que fuera existen personas con las que te la pasarás mejor y sin embargo cuando exploras, la mayoría está por debajo. Vamos, lo típico a lo que se refiere tu amiga cuando dice: &amp;#8220;es que las cosas están muy mal ahí&amp;nbsp;afuera&amp;#8221;. &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Juega una partida antes de seguir leyendo.&lt;/strong&gt; Fíjate en qué momento te cuesta más pulsar el botón de conocer a alguien nuevo. Recuerda, intentar alcanzar la mayor puntuación posible decidiendo si quieres conocer a alguien nuevo o repetir con uno de los&amp;nbsp;anteriores.&lt;/p&gt;
+&lt;p&gt;&lt;iframe
+    src="/interactive/feynman-dating.html"
+    width="100%"
+    height="540"
+    style="border:0; display:block; max-width:680px; margin:auto;"
+    loading="lazy"
+    title="Feynman Dating Simulator"&gt;
+&lt;/iframe&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Dispones de diez noches. En cada una puedes conocer a alguien nuevo y descubrir vuestra compatibilidad o repetir una cita anterior. Tu objetivo es maximizar la puntuación acumulada. Al finalizar, podrás comparar tu estrategia con la solución óptima de Feynman. ¿Puede tu intuición sentimental competir con las&amp;nbsp;matemáticas?&lt;/em&gt; &lt;/p&gt;
+&lt;p&gt;¿Te fijaste una puntuación mínima desde el principio? ¿La rebajaste al ver que se acababan las&amp;nbsp;noches?&lt;/p&gt;
+&lt;h2 id="todo-comenzo-en-un-restaurante"&gt;Todo comenzó en un restaurante&lt;a class="headerlink" href="#todo-comenzo-en-un-restaurante" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;A finales de los setenta, Richard Feynman y su amigo Ralph Leighton almorzaban en el Indra, un restaurante tailandés de Glendale, California. Según la reconstrucción publicada en &lt;em&gt;&lt;span class="caps"&gt;PNAS&lt;/span&gt;&lt;/em&gt;, Leighton dudaba entre pedir su favorito, el pollo al jengibre, y probar otro plato. Feynman hizo las cuentas y Leighton guardó las hojas manuscritas. Décadas después compartió copias con Michael A. Gottlieb, quien cuenta cómo intentó descifrarlas.&lt;sup&gt;&lt;a href="#ref-2"&gt;[2]&lt;/a&gt;&lt;/sup&gt; En 2026, Brian Christian, Evan M. Russek y Thomas L. Griffiths publicaron la reconstrucción y un experimento en el que los comensales elegían entre restaurantes de una ciudad.&lt;sup&gt;&lt;a href="#ref-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;!-- IMAGEN: manuscrito original de Richard Feynman sobre el problema del restaurante. Incluir pie de figura, procedencia, referencia y condiciones de reproducción verificadas. --&gt;
+&lt;!-- Antes de insertar la imagen, confirmar con los titulares la autorización para reproducirla por separado. PNAS publica el artículo bajo CC BY-NC-ND 4.0 y acredita la figura 1 por separado. Mientras tanto, mantener el enlace al facsímil de Caltech. --&gt;
+
+&lt;p&gt;&lt;img alt="Anotaciones de Richard Feynman" src="images/261228-duvier-feynman-tynder/pnas.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anotaciones de Richard Feynman. En la primera hoja, según la interpretación recogida por Gottlieb, Feynman compara la&amp;nbsp;calidad &lt;span class="math"&gt;\(X\)&lt;/span&gt; de la primera elección con un&amp;nbsp;umbral &lt;span class="math"&gt;\(S\)&lt;/span&gt; para decidir si repite en la segunda comida. Cortesía de Ralph Leighton. Crédito de imagen: Richard P. Feynman (estate). Christian, Russek y Griffiths, &lt;span class="caps"&gt;PNAS&lt;/span&gt; (2026), fig.&amp;nbsp;1.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Cambiando el plato por un perfil y la comida por una cita, la pregunta sigue siendo la misma. La cuestión es que cada vez que pruebas algo nuevo, pagas por averiguar cuánto te gusta con una de las pocas ocasiones que tendrás para&amp;nbsp;disfrutarlo.&lt;/p&gt;
+&lt;h2 id="lo-que-cuesta-averiguar-algo"&gt;Lo que cuesta averiguar algo&lt;a class="headerlink" href="#lo-que-cuesta-averiguar-algo" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Llamaremos &lt;strong&gt;explorar&lt;/strong&gt; a probar una opción nueva y &lt;strong&gt;explotar&lt;/strong&gt; a aprovechar lo aprendido. En el juego, si decides repetir, conviene elegir tu mejor cita. Volver a una peor da menos puntos y no te enseña&amp;nbsp;nada.&lt;/p&gt;
+&lt;p&gt;La puntuación&amp;nbsp;desconocida &lt;span class="math"&gt;\(X\)&lt;/span&gt; es una &lt;strong&gt;variable aleatoria&lt;/strong&gt;, una cantidad cuyo resultado depende del azar. Imaginemos que cada perfil se sortea de forma independiente con la misma distribución uniforme continua, dos intervalos de igual longitud tienen la misma probabilidad, es decir tan probable es sacar entre 12 y 17 como entre 90 y 95 dado que ambos intervalos ocupan un 5 % de la&amp;nbsp;escala.&lt;/p&gt;
+&lt;p&gt;Tras muchísimos sorteos, la media se acercaría a 50 dado que por cada resultado posible a cierta distancia por debajo de 50 hay otro igual de probable a la misma distancia por encima. A ese promedio teórico lo llamamos &lt;strong&gt;esperanza matemática&lt;/strong&gt;, y lo escribiremos&amp;nbsp;como &lt;span class="math"&gt;\(\mathbb E[X]\)&lt;/span&gt;.&lt;/p&gt;
+&lt;p&gt;Si la primera noche optienes un 70, entonces explorar la próxima te dará en promedio 20 puntos menos, estos 70 a los que renunciarías son el &lt;strong&gt;coste de oportunidad&lt;/strong&gt; de salir con alguien nuevo. Lo que compras con esa renuncia es la posibilidad de mejorar tus próximas noches. Importa, por tanto, cuántas noches quedan y ese es tu &lt;strong&gt;horizonte temporal&lt;/strong&gt;.&lt;/p&gt;
+&lt;h2 id="la-ultima-noche"&gt;La última noche&lt;a class="headerlink" href="#la-ultima-noche" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Imagina que solamente te queda una noche libre y que, entre todas las personas con las que has salido, la mayor compatibilidad ha sido de 70 puntos. Puedes volver a quedar con esa persona y obtener nuevamente 70 puntos o conocer a alguien nuevo, cuya compatibilidad esperada es de 50 puntos según nuestra distribución uniforme, como ya mencionamos. En este caso, por tanto, conviene&amp;nbsp;repetir. &lt;/p&gt;
+&lt;p&gt;Sin embargo, si tu mejor cita hubiera obtenido solamente 40 puntos, sería preferible conocer a alguien nuevo. Tenemos así nuestro primer umbral de decisión. Cuando queda una sola salida por debajo de 50 conviene explorar y por encima conviene&amp;nbsp;repetir.&lt;/p&gt;
+&lt;h2 id="con-dos-noches-un-55-se-vuelve-interesante"&gt;Con dos noches, un 55 se vuelve interesante&lt;a class="headerlink" href="#con-dos-noches-un-55-se-vuelve-interesante" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Supongamos ahora que todavía nos quedan dos noches y que nuestra mejor cita tiene una puntuación de&amp;nbsp;55.&lt;/p&gt;
+&lt;p&gt;Siguiendo el razonamiento anterior, parecería que deberíamos repetir, pues 55 es superior a la puntuación media de una cita desconocida. Sin embargo, ahora existe una diferencia fundamental. Si descubrimos a alguien mejor esta noche, podremos regresar a esa cita mañana. Comparemos ambas&amp;nbsp;estrategias.&lt;/p&gt;
+&lt;h3 id="repetir-las-dos-noches"&gt;Repetir las dos noches&lt;a class="headerlink" href="#repetir-las-dos-noches" title="Permanent link"&gt; &lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Si decidimos regresar a alguien conocido tanto hoy como mañana, nuestra satisfacción acumulada&amp;nbsp;será:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+R_{\mathrm{repetir}}=55+55=110.
+$$&lt;/div&gt;
+&lt;p&gt;Es una estrategia segura, sabemos exactamente qué recompensa obtendremos, pero renunciamos a la posibilidad de descubrir algo&amp;nbsp;mejor.&lt;/p&gt;
+&lt;h3 id="explorar-hoy-y-repetir-manana"&gt;Explorar hoy y repetir mañana&lt;a class="headerlink" href="#explorar-hoy-y-repetir-manana" title="Permanent link"&gt; &lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Si salimos con alguien desconocido esta noche, nuestra satisfacción esperada será de 50 puntos. Al día siguiente tendremos dos&amp;nbsp;posibilidades:&lt;/p&gt;
+&lt;p&gt;Con una probabilidad del 55 %, la nueva cita será peor que la anterior. En ese caso, regresaremos y salimos nuevamente con nuestro match de 55 puntos. Con una probabilidad del 45 %, descubriremos una cita mejor, cuya puntuación estará comprendida entre 55 y 100. La puntuación media de esas alternativas mejores&amp;nbsp;será:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\frac{55+100}{2}=77.5.
+$$&lt;/div&gt;
+&lt;p&gt;Por tanto, la satisfacción esperada de la segunda noche se obtiene multiplicando la recompensa de cada posibilidad por su correspondiente probabilidad y sumando los&amp;nbsp;resultados:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\langle R_{\mathrm{mañana}}\rangle
+=0.55\times55+0.45\times77.5
+=65.125.
+$$&lt;/div&gt;
+&lt;p&gt;Sumando las recompensas esperadas de ambas noches,&amp;nbsp;obtenemos:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+R_{\mathrm{explorar}}=50+65.125=115.125.
+$$&lt;/div&gt;
+&lt;p&gt;¡Explorar resulta ahora más rentable! Aunque esta noche renunciamos, en promedio, a 5 puntos de satisfacción, la información adquirida nos permite ganar 10.125 puntos adicionales mañana. El balance final es favorable en 5.125&amp;nbsp;puntos.&lt;/p&gt;
+&lt;p&gt;Esta es la esencia del problema de Feynman; explorar no solamente proporciona una recompensa inmediata, sino también información que puede mejorar nuestras decisiones&amp;nbsp;futuras.&lt;/p&gt;
+&lt;h2 id="encontrando-el-nuevo-umbral"&gt;Encontrando el nuevo umbral&lt;a class="headerlink" href="#encontrando-el-nuevo-umbral" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Podemos repetir el razonamiento anterior para cualquier puntuación conocida, a la que llamaremos&amp;nbsp;b.&lt;/p&gt;
+&lt;p&gt;Si esta puntuación es igual o superior a 50, sabemos que la última noche siempre convendrá regresar a la cita mejor puntuada descubierta hasta ese momento, y repetir durante las dos noches&amp;nbsp;proporciona:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+R_{\mathrm{repetir}}=2b.
+$$&lt;/div&gt;
+&lt;p&gt;Mientras que explorar la primera noche y regresar mañana a la mejor puntuación proporciona, en&amp;nbsp;promedio:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+R_{\mathrm{explorar}}
+=50+\frac{b}{100}b+
+\frac{100-b}{100}\frac{100+b}{2}.
+$$&lt;/div&gt;
+&lt;p&gt;El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si la nueva cita resulta peor o mejor que la conocida. Simplificando la expresión,&amp;nbsp;obtenemos:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+R_{\mathrm{explorar}}=100+\frac{b^2}{200}.
+$$&lt;/div&gt;
+&lt;p&gt;El punto en el que ambas estrategias resultan igualmente rentables se encuentra igualando sus&amp;nbsp;recompensas:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+2b=100+\frac{b^2}{200}.
+$$&lt;/div&gt;
+&lt;p&gt;La solución físicamente relevante, comprendida entre 0 y 100,&amp;nbsp;es:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+b=200-\sqrt{20000}\approx58.6.
+$$&lt;/div&gt;
+&lt;p&gt;Nuestro nuevo umbral es, por tanto, de 58.6 puntos. Cuando nos quedaba una sola noche, estábamos dispuestos a aceptar un restaurante de 50 puntos. Ahora que tenemos dos, exigimos al menos 58.6. La razón es sencilla. Cuanto más tiempo tenemos por delante, más valiosa resulta la posibilidad de descubrir algo&amp;nbsp;mejor.&lt;/p&gt;
+&lt;h2 id="resolver-diez-noches-empezando-por-el-final"&gt;Resolver diez noches empezando por el final&lt;a class="headerlink" href="#resolver-diez-noches-empezando-por-el-final" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Aunque resulte poco intuitivo, la manera más sencilla de resolver este problema consiste en comenzar por la última noche. Conocida su solución, podemos determinar qué hacer cuando quedan dos noches, después tres y así sucesivamente hasta completar las diez. Esta técnica matemática se conoce como &lt;strong&gt;programación dinámica&lt;/strong&gt;.&lt;sup&gt;&lt;a href="#ref-3"&gt;[3]&lt;/a&gt;&lt;/sup&gt;.&lt;/p&gt;
+&lt;p&gt;Para determinar cuál es nuestra mejor decisión en cada momento, solamente necesitamos conocer dos&amp;nbsp;cantidades:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;span class="math"&gt;\(n\)&lt;/span&gt;: el número de noches que todavía tenemos disponibles, incluida la de&amp;nbsp;hoy.&lt;/li&gt;
+&lt;li&gt;&lt;span class="math"&gt;\(b\)&lt;/span&gt;: la mayor compatibilidad descubierta hasta el&amp;nbsp;momento.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Los puntos acumulados anteriormente no influyen en las decisiones futuras, pues ya los hemos conseguido. Tampoco necesitamos recordar todas las citas anteriores, sino únicamente la mejor. Estas dos cantidades definen lo que matemáticamente denominamos el &lt;strong&gt;estado del sistema&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Introducimos entonces una&amp;nbsp;función &lt;span class="math"&gt;\(V_n(b)\)&lt;/span&gt; que representa la máxima recompensa que podemos esperar acumular durante las noches restantes si seguimos una estrategia óptima. Naturalmente, cuando no quedan noches, tampoco podemos conseguir más&amp;nbsp;puntos, &lt;span class="math"&gt;\(V_0(b)=0.\)&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;En cualquier otro momento debemos elegir entre dos&amp;nbsp;posibilidades:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Repetir:&lt;/strong&gt;&amp;nbsp;obtenemos &lt;span class="math"&gt;\(b\)&lt;/span&gt; puntos esta noche y nos quedan&amp;nbsp;otras &lt;span class="math"&gt;\(n-1\)&lt;/span&gt; noches con la misma compatibilidad&amp;nbsp;máxima.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explorar:&lt;/strong&gt; obtenemos una compatibilidad&amp;nbsp;desconocida &lt;span class="math"&gt;\(X\)&lt;/span&gt;. Si esta supera nuestro récord anterior, tendremos una alternativa mejor para las noches&amp;nbsp;siguientes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;La decisión óptima será aquella que maximice la suma de la recompensa inmediata y las recompensas futuras esperadas.&amp;nbsp;Matemáticamente:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+V_n(b)=\max\left\{
+\begin{aligned}
+&amp;amp;b+V_{n-1}(b),\\
+&amp;amp;\mathbb{E}_X\left[X+V_{n-1}(\max(b,X))\right]
+\end{aligned}
+\right\}.
+$$&lt;/div&gt;
+&lt;p&gt;Esta expresión se conoce como &lt;strong&gt;ecuación de Bellman&lt;/strong&gt; y constituye una de las herramientas fundamentales de la teoría de la optimización. La primera línea representa las consecuencias de repetir una cita conocida. La segunda incorpora tanto la incertidumbre de conocer a alguien nuevo como la posibilidad de mejorar nuestras futuras elecciones. La esperanza matemática aparece porque debemos tomar la decisión antes de conocer el resultado de la nueva&amp;nbsp;cita.&lt;/p&gt;
+&lt;p&gt;Si pudiéramos conocer de antemano nuestra compatibilidad con cada persona, el problema sería mucho más sencillo, aunque probablemente estaríamos hablando de una prestación bastante ambiciosa para Tinder&amp;nbsp;Premium.&lt;/p&gt;
+&lt;h2 id="la-estrategia-de-feynman-en-una-servilleta"&gt;La estrategia de Feynman en una servilleta&lt;a class="headerlink" href="#la-estrategia-de-feynman-en-una-servilleta" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Ya tenemos una ecuación que permite resolver el problema noche a noche, pero ¿podemos encontrar una regla general sin necesidad de resolver todas esas&amp;nbsp;ecuaciones?&lt;/p&gt;
+&lt;p&gt;Para facilitar las cuentas, dividamos las puntuaciones por 100. Así, una compatibilidad de 70 puntos corresponde&amp;nbsp;a &lt;span class="math"&gt;\(b=0{,}7\)&lt;/span&gt;, y la puntuación de una nueva&amp;nbsp;cita, &lt;span class="math"&gt;\(X\)&lt;/span&gt;, puede tomar cualquier valor entre 0 y 1 con una distribución&amp;nbsp;uniforme.&lt;/p&gt;
+&lt;p&gt;Supongamos que nos&amp;nbsp;quedan &lt;span class="math"&gt;\(n\)&lt;/span&gt; noches y comparemos dos&amp;nbsp;estrategias:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Repetir hasta el final.&lt;/strong&gt; Obtendremos una puntuación total&amp;nbsp;de &lt;span class="math"&gt;\(nb\)&lt;/span&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Explorar una vez más.&lt;/strong&gt; Obtendremos, en&amp;nbsp;promedio, &lt;span class="math"&gt;\(1/2\)&lt;/span&gt; esta noche y podremos repetir nuestra mejor cita durante&amp;nbsp;las &lt;span class="math"&gt;\(n-1\)&lt;/span&gt; noches&amp;nbsp;restantes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;La clave de la segunda estrategia es que una nueva cita puede mejorar nuestro récord de compatibilidad. Si obtenemos una puntuación inferior&amp;nbsp;a &lt;span class="math"&gt;\(b\)&lt;/span&gt;, conservamos la mejor opción anterior. Si obtenemos una superior, actualizamos nuestro récord.  El valor esperado de ese nuevo récord se calcula&amp;nbsp;como:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\begin{aligned}
+\mathbb E[\max(b,X)]
+&amp;amp;=\int_0^b b\,dx+\int_b^1 x\,dx\\
+&amp;amp;=\frac{1+b^2}{2}.
+\end{aligned}
+$$&lt;/div&gt;
+&lt;p&gt;La primera integral recoge todas las situaciones en las que no mejoramos nuestro récord; la segunda, aquellas en las que descubrimos una compatibilidad superior. Ambas estrategias serán igualmente atractivas cuando sus puntuaciones totales esperadas&amp;nbsp;coincidan:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+nb=\frac12+(n-1)\frac{1+b^2}{2}.
+$$&lt;/div&gt;
+&lt;p&gt;Reordenando los&amp;nbsp;términos,&lt;/p&gt;
+&lt;div class="math"&gt;$$
+n(1-b)^2=b^2.
+$$&lt;/div&gt;
+&lt;p&gt;Y&amp;nbsp;despejando &lt;span class="math"&gt;\(b\)&lt;/span&gt;, encontramos nuestro umbral&amp;nbsp;óptimo:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\boxed{b_n^*=\frac{\sqrt n}{1+\sqrt n}}.
+$$&lt;/div&gt;
+&lt;p&gt;La regla es sorprendentemente sencilla. Si tu mejor compatibilidad está por debajo de este umbral, sigue conociendo gente. Si está por encima, deja de explorar y disfruta de las citas&amp;nbsp;restantes.&lt;/p&gt;
+&lt;h3 id="por-que-funciona"&gt;¿Por qué funciona?&lt;a class="headerlink" href="#por-que-funciona" title="Permanent link"&gt; &lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;La ventaja esperada de explorar una vez más frente a repetir hasta el final&amp;nbsp;es:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+\Delta_n(b)=\underbrace{\frac12-b}_{\text{beneficio inmediato}}
++\underbrace{\frac{n-1}{2}(1-b)^2}_{\text{beneficio futuro}}.
+$$&lt;/div&gt;
+&lt;p&gt;Esta expresión contiene toda la esencia del problema. Explorar puede costarnos puntos esta noche, pero también puede proporcionarnos una mejor compañía para todas las noches&amp;nbsp;siguientes.&lt;/p&gt;
+&lt;p&gt;A medida que pasan las noches, tenemos menos oportunidades de aprovechar un nuevo descubrimiento. Además, cuanto mejor sea nuestra opción actual, más difícil será encontrar otra que la&amp;nbsp;supere.&lt;/p&gt;
+&lt;p&gt;Por eso, una vez que repetir se convierte en la mejor decisión, seguirá siéndolo durante el resto de la partida. Y si merece la pena explorar, es preferible hacerlo cuanto antes para disponer de más tiempo para aprovechar cualquier&amp;nbsp;descubrimiento.&lt;/p&gt;
+&lt;p&gt;Este argumento permite demostrar, mediante inducción, que el umbral obtenido es óptimo incluso cuando tenemos la posibilidad de explorar varias veces consecutivas.&lt;sup&gt;&lt;a href="#ref-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: right;"&gt;Noches restantes&lt;/th&gt;
+&lt;th style="text-align: right;"&gt;Compatibilidad mínima para dejar de explorar&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;100&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;90,9 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;20&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;81,7 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;9&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;75,0 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;5&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;69,1 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;4&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;66,7 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;2&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;58,6 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: right;"&gt;1&lt;/td&gt;
+&lt;td style="text-align: right;"&gt;50,0 %&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Volvamos a nuestra primera cita, aquella con una compatibilidad de 70 puntos. Si todavía nos quedan nueve noches, conviene seguir explorando. Si solamente nos quedan cuatro, conviene&amp;nbsp;repetir.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;La persona no ha cambiado. Lo que ha cambiado es el tiempo del que disponemos para encontrar una alternativa mejor y disfrutar de&amp;nbsp;ella.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="cuando-la-suerte-tiene-otra-distribucion"&gt;Cuando la suerte tiene otra distribución&lt;a class="headerlink" href="#cuando-la-suerte-tiene-otra-distribucion" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Hasta ahora hemos supuesto que todas las puntuaciones de compatibilidad son igualmente probables. Sin embargo, la realidad podría ser bastante menos generosa, quizá las citas mediocres sean frecuentes y las extraordinarias, una rareza estadística. Afortunadamente, podemos generalizar nuestra estrategia. Para cualquier distribución de probabilidad conocida, con resultados independientes y compatibilidades que permanecen constantes, el umbral óptimo viene determinado&amp;nbsp;por:&lt;/p&gt;
+&lt;div class="math"&gt;$$
+nb=\mathbb E[X]+(n-1)\mathbb E[\max(b,X)].
+$$&lt;/div&gt;
+&lt;p&gt;La diferencia es que ahora debemos calcular los valores esperados utilizando las probabilidades de cada resultado.&lt;sup&gt;&lt;a href="#ref-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt; Imagina dos escenarios en los que la compatibilidad media de una nueva cita es de 58&amp;nbsp;puntos:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;En el primero, todas las citas tienen una compatibilidad de&amp;nbsp;58.&lt;/li&gt;
+&lt;li&gt;En el segundo, el 80 % tiene una compatibilidad de 50 y el 20 % de&amp;nbsp;90.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Aunque ambos escenarios tienen la misma media, explorar resulta más interesante en el segundo. Si tu récord es de 70 puntos, solamente en este escenario existe la posibilidad de mejorarlo. &lt;strong&gt;La incertidumbre también puede tener valor&lt;/strong&gt;, siempre que podamos conservar los buenos descubrimientos y evitar repetir los&amp;nbsp;malos.&lt;/p&gt;
+&lt;p&gt;¿Qué ocurre si tampoco conocemos las probabilidades o si la calidad de una misma opción cambia cada vez que la&amp;nbsp;elegimos?&lt;/p&gt;
+&lt;p&gt;Entramos entonces en el terreno del &lt;strong&gt;problema del bandido multibrazo&lt;/strong&gt; (&lt;em&gt;multi-armed bandit&lt;/em&gt;).&lt;sup&gt;&lt;a href="#ref-4"&gt;[4]&lt;/a&gt;&lt;/sup&gt;. Su nombre proviene de las máquinas tragaperras: disponemos de varias máquinas con premios aleatorios y debemos descubrir cuáles son las más rentables mientras intentamos maximizar nuestras&amp;nbsp;ganancias.&lt;/p&gt;
+&lt;p&gt;Esta misma tensión entre aprender y aprovechar lo aprendido constituye uno de los fundamentos del &lt;strong&gt;aprendizaje por refuerzo&lt;/strong&gt; (&lt;em&gt;reinforcement learning&lt;/em&gt;), donde, además, nuestras decisiones pueden modificar el entorno y las oportunidades disponibles en el futuro.&lt;sup&gt;&lt;a href="#ref-5"&gt;[5]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;h2 id="somos-buenos-los-humanos-tomando-decisiones"&gt;¿Somos buenos los humanos tomando decisiones?&lt;a class="headerlink" href="#somos-buenos-los-humanos-tomando-decisiones" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Una cosa es encontrar la estrategia óptima sobre una servilleta y otra muy distinta es descubrir cómo decidimos los seres&amp;nbsp;humanos.&lt;/p&gt;
+&lt;p&gt;Para investigarlo, Christian, Russek y Griffiths (2026) realizaron un experimento con 2 520 participantes. Cada uno debía resolver una versión del problema de Feynman durante una estancia de 7, 14 o 28 noches, bajo cuatro distribuciones de probabilidad diferentes.&lt;sup&gt;&lt;a href="#ref-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;Los investigadores encontraron algo interesante. Aunque el umbral óptimo sigue una curva, el comportamiento humano podía describirse mediante una regla mucho más sencilla: &lt;strong&gt;un umbral que disminuye linealmente con la proporción de noches restantes&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;En otras palabras, comenzamos siendo exigentes y vamos reduciendo nuestras expectativas conforme se acerca el&amp;nbsp;final.&lt;/p&gt;
+&lt;p&gt;Pero ¿cuánto perdemos al utilizar esta&amp;nbsp;simplificación?&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Comparación entre las estrategias óptimas y las estrategias humanas" src="/images/261228-duvier-feynman-tynder/pnas-plot.jpg" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Comparación de las puntuaciones acumuladas para distintas estrategias, distribuciones de probabilidad y duraciones de la estancia. Las barras representan la solución óptima, distintas aproximaciones lineales y los resultados experimentales de los participantes, estos últimos con intervalos de confianza del 95 %. Fuente: figura 4 de Christian, Russek y Griffiths (2026), &lt;span class="caps"&gt;PNAS&lt;/span&gt;.&lt;sup&gt;&lt;a href="#ref-1"&gt;[1]&lt;/a&gt;&lt;/sup&gt;  Licencia &lt;span class="caps"&gt;CC&lt;/span&gt; &lt;span class="caps"&gt;BY&lt;/span&gt;-&lt;span class="caps"&gt;NC&lt;/span&gt;-&lt;span class="caps"&gt;ND&lt;/span&gt;&amp;nbsp;4.0.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Como podemos observar en la figura, las estrategias lineales óptimas apenas se distinguen de la solución matemática exacta. Incluso las reglas lineales deducidas del comportamiento de los participantes consiguen puntuaciones esperadas relativamente próximas al óptimo, aunque las decisiones individuales presentan una mayor&amp;nbsp;variabilidad.&lt;/p&gt;
+&lt;p&gt;Estas reglas simplificadas reciben el nombre de &lt;strong&gt;heurísticas&lt;/strong&gt;, digamos que son atajos que nos permiten tomar decisiones razonablemente buenas sin necesidad de realizar cálculos&amp;nbsp;complicados.&lt;/p&gt;
+&lt;p&gt;Aquí aparece un concepto fundamental de la ciencia cognitiva, la &lt;strong&gt;racionalidad limitada&lt;/strong&gt;. Nuestro tiempo, información y capacidad de cálculo son recursos finitos. Encontrar la decisión perfecta también tiene un coste, y en ocasiones resulta más eficiente conformarse con una buena&amp;nbsp;aproximación.&lt;/p&gt;
+&lt;p&gt;Al fin y al cabo, tampoco queremos pasar toda la cita resolviendo ecuaciones de&amp;nbsp;Bellman.&lt;/p&gt;
+&lt;h2 id="lo-que-se-queda-fuera-de-la-servilleta"&gt;Lo que se queda fuera de la servilleta&lt;a class="headerlink" href="#lo-que-se-queda-fuera-de-la-servilleta" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Elegir entre explorar y repetir es un dilema que trasciende los restaurantes y las aplicaciones de citas. Está presente cuando un astrónomo decide hacia dónde apuntar su telescopio, cuando buscamos trabajo o cuando nos preguntamos si merece la pena abandonar lo conocido por algo todavía&amp;nbsp;incierto.&lt;/p&gt;
+&lt;p&gt;La realidad, por supuesto, es más compleja que nuestro modelo. Las oportunidades desaparecen, las preferencias evolucionan y no todas las decisiones son reversibles. En el amor, además, repetir también es una forma de explorar, pues nunca terminamos de conocer a la otra persona. &lt;strong&gt;Quizá sea esa la variable que faltaba en la servilleta de&amp;nbsp;Feynman.&lt;/strong&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id="referencias"&gt;Referencias&lt;a class="headerlink" href="#referencias" title="Permanent link"&gt; &lt;/a&gt;&lt;/h2&gt;
+&lt;ol class="nn-references"&gt;
+  &lt;li id="ref-1"&gt;
+    B. Christian, &lt;span class="caps"&gt;E. M.&lt;/span&gt; Russek y &lt;span class="caps"&gt;T. L.&lt;/span&gt; Griffiths, &lt;em&gt;Resolving Feynman’s Restaurant Problem Reveals Optimal Solutions and Human Strategies&lt;/em&gt;, Proceedings of the National Academy of Sciences &lt;strong&gt;123&lt;/strong&gt;, e2509612123 (2026). &lt;a href="https://doi.org/10.1073/pnas.2509612123" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.1073/pnas.2509612123&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="ref-2"&gt;
+    &lt;span class="caps"&gt;M. A.&lt;/span&gt; Gottlieb, &lt;em&gt;Feynman’s Restaurant Problem Revealed&lt;/em&gt;, The Feynman Lectures on Physics, California Institute of Technology. &lt;a href="https://www.feynmanlectures.caltech.edu/info/other/Feynmans_Restaurant_Problem_Revealed.html" target="_blank" rel="noopener noreferrer"&gt;Consultar el manuscrito original y su&amp;nbsp;interpretación.&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="ref-3"&gt;
+    R. Bellman, &lt;em&gt;Dynamic Programming&lt;/em&gt;, Science &lt;strong&gt;153&lt;/strong&gt;, 34–37 (1966). &lt;a href="https://doi.org/10.1126/science.153.3731.34" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.1126/science.153.3731.34&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="ref-4"&gt;
+    T. Lattimore y C. Szepesvári, &lt;em&gt;Bandit Algorithms&lt;/em&gt;, Cambridge University Press (2020). &lt;a href="https://doi.org/10.1017/9781108571401" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.1017/9781108571401&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="ref-5"&gt;
+    &lt;span class="caps"&gt;R. S.&lt;/span&gt; Sutton y &lt;span class="caps"&gt;A. G.&lt;/span&gt; Barto, &lt;em&gt;Reinforcement Learning: An Introduction&lt;/em&gt;, segunda edición, &lt;span class="caps"&gt;MIT&lt;/span&gt; Press (2018). &lt;a href="https://mitpress.mit.edu/9780262039246/reinforcement-learning/" target="_blank" rel="noopener noreferrer"&gt;https://mitpress.mit.edu/9780262039246/reinforcement-learning/&lt;/a&gt;
+  &lt;/li&gt;
+
+  &lt;li id="ref-6"&gt;
+    &lt;span class="caps"&gt;H. A.&lt;/span&gt; Simon, &lt;em&gt;A Behavioral Model of Rational Choice&lt;/em&gt;, The Quarterly Journal of Economics &lt;strong&gt;69&lt;/strong&gt;, 99–118 (1955). &lt;a href="https://doi.org/10.2307/1884852" target="_blank" rel="noopener noreferrer"&gt;https://doi.org/10.2307/1884852&lt;/a&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;script type="text/javascript"&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
+    var align = "center",
+        indent = "0em",
+        linebreak = "false";
+
+    if (false) {
+        align = (screen.width &lt; 768) ? "left" : align;
+        indent = (screen.width &lt; 768) ? "0em" : indent;
+        linebreak = (screen.width &lt; 768) ? 'true' : linebreak;
+    }
+
+    var mathjaxscript = document.createElement('script');
+    mathjaxscript.id = 'mathjaxscript_pelican_#%@#$@#';
+    mathjaxscript.type = 'text/javascript';
+    mathjaxscript.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.3/latest.js?config=TeX-AMS-MML_HTMLorMML';
+
+    var configscript = document.createElement('script');
+    configscript.type = 'text/x-mathjax-config';
+    configscript[(window.opera ? "innerHTML" : "text")] =
+        "MathJax.Hub.Config({" +
+        "    config: ['MMLorHTML.js']," +
+        "    TeX: { extensions: ['AMSmath.js','AMSsymbols.js','noErrors.js','noUndefined.js'], equationNumbers: { autoNumber: 'none' } }," +
+        "    jax: ['input/TeX','input/MathML','output/HTML-CSS']," +
+        "    extensions: ['tex2jax.js','mml2jax.js','MathMenu.js','MathZoom.js']," +
+        "    displayAlign: '"+ align +"'," +
+        "    displayIndent: '"+ indent +"'," +
+        "    showMathMenu: true," +
+        "    messageStyle: 'normal'," +
+        "    tex2jax: { " +
+        "        inlineMath: [ ['\\\\(','\\\\)'] ], " +
+        "        displayMath: [ ['$$','$$'] ]," +
+        "        processEscapes: true," +
+        "        preview: 'TeX'," +
+        "    }, " +
+        "    'HTML-CSS': { " +
+        "        availableFonts: ['STIX', 'TeX']," +
+        "        preferredFont: 'STIX'," +
+        "        styles: { '.MathJax_Display, .MathJax .mo, .MathJax .mi, .MathJax .mn': {color: 'inherit ! important'} }," +
+        "        linebreaks: { automatic: "+ linebreak +", width: '90% container' }," +
+        "    }, " +
+        "}); " +
+        "if ('default' !== 'default') {" +
+            "MathJax.Hub.Register.StartupHook('HTML-CSS Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax['HTML-CSS'].FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+            "MathJax.Hub.Register.StartupHook('SVG Jax Ready',function () {" +
+                "var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;" +
+                "VARIANT['normal'].fonts.unshift('MathJax_default');" +
+                "VARIANT['bold'].fonts.unshift('MathJax_default-bold');" +
+                "VARIANT['italic'].fonts.unshift('MathJax_default-italic');" +
+                "VARIANT['-tex-mathit'].fonts.unshift('MathJax_default-italic');" +
+            "});" +
+        "}";
+
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(configscript);
+    (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
+}
+&lt;/script&gt;</content><category term="Matemáticas"/><category term="probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica"/></entry><entry><title>Detectando falsificaciones… ¿con ayuda de fractales? (La rebelión de los fractales I I I)</title><link href="https://napkinnotes.es/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i" rel="alternate"/><published>2026-12-17T00:00:00+01:00</published><updated>2026-12-17T00:00:00+01:00</updated><author><name>Paz Albares Vicente</name></author><id>tag:napkinnotes.es,2026-12-17:/detectando-falsificaciones-con-ayuda-de-fractales-la-rebelion-de-los-fractales-i-i-i</id><summary type="html">&lt;p&gt;¡Bienvenidos a la tercera entrega sobre fractales! Además de aparecer continuamente en la naturaleza, los fractales han ayudado también a destapar casos de fraude artístico; en esta servilleta te contamos cómo. Acompáñanos a estudiar la huella fractal en la obra del pintor Jackson&amp;nbsp;Pollock.&lt;/p&gt;</summary><content type="html">&lt;div class="toc"&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="#la-huella-fractal-de-pollock"&gt;La huella fractal de&amp;nbsp;Pollock&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="#la-evolucion-de-una-firma-matematica"&gt;La evolución de una firma&amp;nbsp;matemática&lt;/a&gt;&lt;/li&gt;
