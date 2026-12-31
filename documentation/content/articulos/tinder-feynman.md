@@ -1,6 +1,6 @@
 ---
 title: Tinder, Feynman y las matemáticas de encontrar pareja
-author: Duvier Suárez-Fontanella
+author: Duvier Suárez Fontanella
 date: 2026-12-31
 category: Matemáticas
 layout: articles
