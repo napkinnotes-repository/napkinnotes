@@ -7,7 +7,7 @@ layout: articles
 tags: probabilidad, Richard Feynman, teoría de la decisión, parada óptima, programación dinámica
 slug: tinder-feynman-problema-restaurante
 summary: Has encontrado a alguien que comparte tus intereses, entiende tus chistes y, contra todo pronóstico, también utiliza LaTeX. La primera cita ha ido bastante bien, sin embargo, al llegar a casa abres Tinder y descubres que todavía quedan cientos de perfiles por explorar. ¿Y si la siguiente persona es aún más compatible? Quizás  este tiene algunas red flags.
-status: hidden
+status: published
 image: images/261228-duvier-feynman-tynder/compatibilidad.png
 ---
 
@@ -66,9 +66,9 @@ Si la primera noche optienes un 70, entonces explorar la próxima te dará en pr
 
 ## La última noche
 
-Imagina que solamente te queda una noche libre y que, entre todas las personas con las que has salido, la mayor compatibilidad ha sido de 70 puntos. Puedes volver a quedar con esa persona y obtener nuevamente 70 puntos o conocer a alguien nuevo, cuya compatibilidad esperada es de 50 puntos según nuestra distribución uniforme, como ya mencionamos.
+Imagina que solamente te queda una noche libre y que, entre todas las personas con las que has salido, la mayor compatibilidad ha sido de 70 puntos. Puedes volver a quedar con esa persona y obtener nuevamente 70 puntos o conocer a alguien nuevo, cuya compatibilidad esperada es de 50 puntos según nuestra distribución uniforme, como ya mencionamos. En este caso, por tanto, conviene repetir. 
 
-En este caso conviene repetir, sin embargo, si tu mejor cita hubiera obtenido solamente 40 puntos; sería preferible conocer a alguien nuevo. Tenemos así nuestro primer umbral de decisión. Cuando queda una sola salida por debajo de 50 conviene explorar y por encima conviene repetir.
+Sin embargo, si tu mejor cita hubiera obtenido solamente 40 puntos, sería preferible conocer a alguien nuevo. Tenemos así nuestro primer umbral de decisión. Cuando queda una sola salida por debajo de 50 conviene explorar y por encima conviene repetir.
 
 ## Con dos noches, un 55 se vuelve interesante
 
@@ -132,7 +132,7 @@ R_{\mathrm{explorar}}
 \frac{100-b}{100}\frac{100+b}{2}.
 $$
 
-El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si l nueva cita resulta peor o mejor que la conocida. Simplificando la expresión, obtenemos:
+El primer término representa la satisfacción esperada de esta noche. Los dos términos restantes representan las posibles recompensas de mañana, dependiendo de si la nueva cita resulta peor o mejor que la conocida. Simplificando la expresión, obtenemos:
 
 $$
 R_{\mathrm{explorar}}=100+\frac{b^2}{200}.
