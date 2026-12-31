@@ -37,6 +37,7 @@ Tu objetivo es pasarlo lo mejor posible durante esa escapada, es decir, consegui
     loading="lazy"
     title="Feynman Dating Simulator">
 </iframe>
+*Dispones de diez noches. En cada una puedes conocer a alguien nuevo y descubrir vuestra compatibilidad o repetir una cita anterior. Tu objetivo es maximizar la puntuación acumulada. Al finalizar, podrás comparar tu estrategia con la solución óptima de Feynman. ¿Puede tu intuición sentimental competir con las matemáticas?* 
 
 ¿Te fijaste una puntuación mínima desde el principio? ¿La rebajaste al ver que se acababan las noches?
 
